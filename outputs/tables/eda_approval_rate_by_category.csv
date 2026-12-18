@@ -1,0 +1,11 @@
+﻿feature,value,approval_rate
+education,Graduate,0.6245335820895522
+education,Not Graduate,0.619764705882353
+self_employed,No,0.6219915054270883
+self_employed,Yes,0.6223255813953489
+no_of_dependents,0,0.6418539325842697
+no_of_dependents,1,0.6169296987087518
+no_of_dependents,2,0.6228813559322034
+no_of_dependents,3,0.6286107290233838
+no_of_dependents,4,0.6183510638297872
+no_of_dependents,5,0.6032689450222882

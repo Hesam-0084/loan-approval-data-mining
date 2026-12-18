@@ -1,0 +1,28 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 42,
+  "args": {
+    "data": "E:\\Data Mining\\loan_project\\data\\loan_approval_dataset.csv",
+    "output": "E:\\Data Mining\\loan_project\\outputs",
+    "seed": 42,
+    "test_size": 0.3,
+    "min_support": 0.05,
+    "min_confidence": 0.6,
+    "min_lift": 1.1,
+    "min_improvement": 0.02,
+    "max_len": 4,
+    "bins": 3,
+    "k_max": 10,
+    "k": null,
+    "negative_assets": "clip"
+  },
+  "runtime_seconds": 15.6,
+  "pandas": "3.0.2",
+  "numpy": "2.5.5",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "seaborn": "0.13.2",
+  "mlxtend": "0.25.0",
+  "scipy": "1.17.1"
+}

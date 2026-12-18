@@ -1,0 +1,58 @@
+{
+  "run_a": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 42,
+    "args": {
+      "data": "/home/claude/loan_project/data/loan_approval_dataset.csv",
+      "output": "/tmp/loan_sanity_wvqldwpb/run_a",
+      "seed": 42,
+      "test_size": 0.3,
+      "min_support": 0.05,
+      "min_confidence": 0.6,
+      "min_lift": 1.1,
+      "min_improvement": 0.02,
+      "max_len": 4,
+      "bins": 3,
+      "k_max": 10,
+      "k": null,
+      "negative_assets": "clip"
+    },
+    "runtime_seconds": 20.5,
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "mlxtend": "0.25.0",
+    "scipy": "1.18.1"
+  },
+  "run_b": {
+    "python": "3.12.3",
+    "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+    "seed": 42,
+    "args": {
+      "data": "/home/claude/loan_project/data/loan_approval_dataset.csv",
+      "output": "/tmp/loan_sanity_wvqldwpb/run_b",
+      "seed": 42,
+      "test_size": 0.3,
+      "min_support": 0.05,
+      "min_confidence": 0.6,
+      "min_lift": 1.1,
+      "min_improvement": 0.02,
+      "max_len": 4,
+      "bins": 3,
+      "k_max": 10,
+      "k": null,
+      "negative_assets": "clip"
+    },
+    "runtime_seconds": 20.9,
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "mlxtend": "0.25.0",
+    "scipy": "1.18.1"
+  }
+}

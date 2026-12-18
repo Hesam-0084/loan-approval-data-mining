@@ -1,0 +1,15 @@
+﻿n_test_rows_decided,test_accuracy,rule,confidence,support,lift
+425,1.0,cibil_score=High  =>  loan_status=Approved,0.9930000000000001,0.33232931726907633,1.5960645508337818
+176,1.0,cibil_score=Low & loan_term=High  =>  loan_status=Rejected,1.0,0.12349397590361445,2.646589902568645
+131,1.0,cibil_score=Low & loan_term=Medium  =>  loan_status=Rejected,1.0,0.10274431057563588,2.646589902568645
+98,0.7857142857142857,cibil_score=Medium & education=Graduate & self_employed=Yes  =>  loan_status=Approved,0.8101265822784809,0.0642570281124498,1.3021292242324374
+91,0.7582417582417582,cibil_score=Medium  =>  loan_status=Approved,0.7590361445783133,0.25301204819277107,1.220010758472297
+88,0.8181818181818182,cibil_score=Medium & commercial_assets_value=High & loan_amount=High  =>  loan_status=Approved,0.8115942028985508,0.05622489959839357,1.3044881539864819
+77,0.8311688311688312,cibil_score=Medium & loan_term=Low  =>  loan_status=Approved,0.8090614886731392,0.08366800535475234,1.300417282493459
+53,0.7924528301886793,cibil_score=Medium & residential_assets_value=Medium  =>  loan_status=Approved,0.7828571428571428,0.09170013386880857,1.2582986244524705
+47,0.851063829787234,cibil_score=Low & loan_amount=Medium  =>  loan_status=Rejected,0.9127906976744186,0.10508701472556894,2.415782643623705
+43,0.6511627906976745,cibil_score=Low  =>  loan_status=Rejected,0.8891129032258064,0.29518072289156627,2.353117231920912
+22,0.5909090909090909,cibil_score=Low & no_of_dependents=4  =>  loan_status=Rejected,0.9107142857142857,0.05120481927710843,2.4102872326964446
+15,0.4,cibil_score=Low & education=Graduate & residential_assets_value=High  =>  loan_status=Rejected,0.9096045197740112,0.053882195448460506,2.4073501373646997
+8,0.625,bank_asset_value=High & cibil_score=Medium & commercial_assets_value=High  =>  loan_status=Approved,0.7989690721649485,0.05187416331994645,1.2841955823716333
+7,0.5714285714285714,bank_asset_value=High & cibil_score=Low & education=Not Graduate  =>  loan_status=Rejected,0.9096385542168675,0.05053547523427041,2.4074402125775025

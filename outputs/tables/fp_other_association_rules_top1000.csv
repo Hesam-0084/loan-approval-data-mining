@@ -1,0 +1,1001 @@
+﻿rule,antecedent_len,support,confidence,lift,antecedent support,consequent support
+commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.1606425702811245,0.759493670886076,3.6251870425041455,0.21151271753681392,0.20950468540829986
+bank_asset_value=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.1606425702811245,0.7667731629392971,3.625187042504145,0.20950468540829986,0.21151271753681392
+bank_asset_value=Low & commercial_assets_value=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.1606425702811245,0.7655502392344498,3.6136873852014784,0.20983935742971888,0.21184738955823293
+luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.1606425702811245,0.7582938388625592,3.6136873852014784,0.21184738955823293,0.20983935742971888
+bank_asset_value=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.16131191432396252,0.7699680511182109,3.594788338658147,0.20950468540829986,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.16131191432396252,0.753125,3.594788338658147,0.214190093708166,0.20950468540829986
+bank_asset_value=Low & commercial_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.1606425702811245,0.7655502392344498,3.590995470694719,0.20983935742971888,0.21318607764390896
+loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.1606425702811245,0.7535321821036107,3.590995470694719,0.21318607764390896,0.20983935742971888
+commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.16164658634538154,0.764240506329114,3.5848518570037564,0.21151271753681392,0.21318607764390896
+loan_amount=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.16164658634538154,0.7582417582417583,3.5848518570037564,0.21318607764390896,0.21151271753681392
+luxury_assets_value=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.16265060240963855,0.7677725118483413,3.584537914691943,0.21184738955823293,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.16265060240963855,0.759375,3.584537914691943,0.214190093708166,0.21184738955823293
+loan_amount=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.16331994645247658,0.7660910518053375,3.5766875981161697,0.21318607764390896,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.16331994645247658,0.7625,3.5766875981161697,0.214190093708166,0.21318607764390896
+commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.16265060240963855,0.7689873417721519,3.5679102130670652,0.21151271753681392,0.21552878179384202
+income_annum=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.16265060240963855,0.7546583850931677,3.5679102130670652,0.21552878179384202,0.21151271753681392
+income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.16131191432396252,0.7484472049689441,3.566762756694107,0.21552878179384202,0.20983935742971888
+bank_asset_value=Low & commercial_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.16131191432396252,0.7687400318979266,3.5667627566941067,0.20983935742971888,0.21552878179384202
+bank_asset_value=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.1606425702811245,0.7667731629392971,3.5521212571513487,0.20950468540829986,0.21586345381526104
+commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.1606425702811245,0.7441860465116279,3.5521212571513487,0.21586345381526104,0.20950468540829986
+luxury_assets_value=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.16164658634538154,0.7630331753554503,3.5347955472280397,0.21184738955823293,0.21586345381526104
+commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.16164658634538154,0.7488372093023257,3.5347955472280397,0.21586345381526104,0.21184738955823293
+income_annum=Low & residential_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.16331994645247658,0.7577639751552795,3.5103856709518997,0.21552878179384202,0.21586345381526104
+commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.16331994645247658,0.7565891472868217,3.5103856709518997,0.21586345381526104,0.21552878179384202
+bank_asset_value=Low & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.19076305220883535,0.7054455445544555,3.3299704378020745,0.27041499330655955,0.21184738955823293
+luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.19076305220883535,0.9004739336492891,3.329970437802074,0.21184738955823293,0.27041499330655955
+bank_asset_value=Low & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.19377510040160642,0.7165841584158417,3.324772461718222,0.27041499330655955,0.21552878179384202
+income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.19377510040160642,0.8990683229813664,3.3247724617182217,0.21552878179384202,0.27041499330655955
+commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.19009370816599733,0.8987341772151899,3.323536784058153,0.21151271753681392,0.27041499330655955
+bank_asset_value=Low & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.19009370816599733,0.702970297029703,3.323536784058153,0.27041499330655955,0.21151271753681392
+bank_asset_value=Low & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.1924364123159304,0.7116336633663367,3.3224396658415847,0.27041499330655955,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.1924364123159304,0.8984375,3.3224396658415842,0.214190093708166,0.27041499330655955
+bank_asset_value=Low & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.1931057563587684,0.7019464720194648,3.313453488774346,0.2751004016064257,0.21184738955823293
+luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.1931057563587684,0.9115323854660348,3.3134534887743454,0.21184738955823293,0.2751004016064257
+bank_asset_value=Low & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.1931057563587684,0.7132262051915946,3.309192393031809,0.27074966532797856,0.21552878179384202
+income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.1931057563587684,0.8959627329192547,3.3091923930318083,0.21552878179384202,0.27074966532797856
+bank_asset_value=Low & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.19076305220883535,0.7045735475896169,3.3049697962288467,0.27074966532797856,0.21318607764390896
+loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.19076305220883535,0.8948194662480377,3.3049697962288462,0.21318607764390896,0.27074966532797856
+bank_asset_value=Low & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.19377510040160642,0.7043795620437957,3.304059860889893,0.2751004016064257,0.21318607764390896
+loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.19377510040160642,0.9089481946624803,3.3040598608898923,0.21318607764390896,0.2751004016064257
+bank_asset_value=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.19109772423025434,0.7058096415327566,3.2952487639060575,0.27074966532797856,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.19109772423025434,0.8921875,3.295248763906057,0.214190093708166,0.27074966532797856
+commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.19109772423025434,0.9034810126582279,3.284186454772245,0.21151271753681392,0.2751004016064257
+bank_asset_value=Low & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.19109772423025434,0.6946472019464721,3.284186454772245,0.2751004016064257,0.21151271753681392
+commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.19009370816599733,0.8806201550387597,3.2525253686722055,0.21586345381526104,0.27074966532797856
+bank_asset_value=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.19009370816599733,0.7021013597033375,3.2525253686722055,0.27074966532797856,0.21586345381526104
+bank_asset_value=Low & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.1924364123159304,0.6995133819951339,3.2405364114751323,0.2751004016064257,0.21586345381526104
+commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.1924364123159304,0.8914728682170543,3.240536411475132,0.21586345381526104,0.2751004016064257
+income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.2001338688085676,0.9285714285714286,3.207597027250207,0.21552878179384202,0.2894912985274431
+loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.2001338688085676,0.6913294797687861,3.2075970272502063,0.2894912985274431,0.21552878179384202
+commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.19879518072289157,0.928125,3.2060549132947975,0.214190093708166,0.2894912985274431
+loan_amount=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.19879518072289157,0.6867052023121387,3.2060549132947975,0.2894912985274431,0.214190093708166
+luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.2001338688085676,0.9447077409162717,3.178813884975023,0.21184738955823293,0.2971887550200803
+income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.2001338688085676,0.6734234234234235,3.178813884975023,0.2971887550200803,0.21184738955823293
+bank_asset_value=Low & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.25267737617135205,0.9184914841849149,3.172777519935868,0.2751004016064257,0.2894912985274431
+loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.25267737617135205,0.8728323699421964,3.172777519935867,0.2894912985274431,0.2751004016064257
+commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.19879518072289157,0.939873417721519,3.162547040711598,0.21151271753681392,0.2971887550200803
+income_annum=Low & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.19879518072289157,0.668918918918919,3.162547040711598,0.2971887550200803,0.21151271753681392
+bank_asset_value=Low & residential_assets_value=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.19076305220883535,0.9105431309904153,3.1453212432362556,0.20950468540829986,0.2894912985274431
+loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.19076305220883535,0.6589595375722543,3.1453212432362556,0.2894912985274431,0.20950468540829986
+income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.25267737617135205,0.8502252252252253,3.140263254601945,0.2971887550200803,0.27074966532797856
+bank_asset_value=Low & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.25267737617135205,0.9332509270704573,3.1402632546019444,0.27074966532797856,0.2971887550200803
+bank_asset_value=Low & commercial_assets_value=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.19009370816599733,0.9059011164274322,3.129286168653373,0.20983935742971888,0.2894912985274431
+loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.19009370816599733,0.6566473988439306,3.1292861686533726,0.2894912985274431,0.20983935742971888
+loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.2001338688085676,0.9387755102040817,3.1271585557299844,0.21318607764390896,0.3002008032128514
+income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.2001338688085676,0.6666666666666666,3.1271585557299844,0.3002008032128514,0.21318607764390896
+commercial_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.1606425702811245,0.8450704225352113,3.1250871566029845,0.19009370816599733,0.27041499330655955
+commercial_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.1606425702811245,0.8450704225352113,3.121224255296924,0.19009370816599733,0.27074966532797856
+income_annum=Low & loan_term=Medium  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.0639223560910308,0.6586206896551724,3.1138585770405935,0.09705488621151272,0.21151271753681392
+income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.25267737617135205,0.8416945373467112,3.1126030663266997,0.3002008032128514,0.27041499330655955
+bank_asset_value=Low & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.25267737617135205,0.9344059405940593,3.1126030663266993,0.27041499330655955,0.3002008032128514
+bank_asset_value=Low & residential_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.19377510040160642,0.9249201277955271,3.11223124082549,0.20950468540829986,0.2971887550200803
+income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.19377510040160642,0.6520270270270271,3.11223124082549,0.2971887550200803,0.20950468540829986
+cibil_score=High & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.07764390896921017,0.6705202312138727,3.1110472839550494,0.11579651941097724,0.21552878179384202
+income_annum=Low & no_of_dependents=0  =>  loan_amount=Low & luxury_assets_value=Low,2,0.05120481927710843,0.9,3.1089017341040464,0.05689424364123159,0.2894912985274431
+income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.1924364123159304,0.6475225225225226,3.085801112116902,0.2971887550200803,0.20983935742971888
+bank_asset_value=Low & commercial_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.1924364123159304,0.9170653907496013,3.0858011121169016,0.20983935742971888,0.2971887550200803
+commercial_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.16131191432396252,0.8485915492957746,3.084661252184641,0.19009370816599733,0.2751004016064257
+income_annum=Low & loan_term=Medium  =>  commercial_assets_value=Low & loan_amount=Low,2,0.0645917001338688,0.6655172413793103,3.0830473135525263,0.09705488621151272,0.21586345381526104
+income_annum=Low & no_of_dependents=1  =>  loan_amount=Low & luxury_assets_value=Low,2,0.05254350736278447,0.8920454545454546,3.0814240672622177,0.058902275769745646,0.2894912985274431
+luxury_assets_value=Low & no_of_dependents=1  =>  income_annum=Low & loan_amount=Low,2,0.05254350736278447,0.9127906976744186,3.0714173475801383,0.05756358768406961,0.2971887550200803
+bank_asset_value=Low & residential_assets_value=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.1931057563587684,0.9217252396166135,3.070362336649321,0.20950468540829986,0.3002008032128514
+income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.1931057563587684,0.6432552954292085,3.070362336649321,0.3002008032128514,0.20950468540829986
+income_annum=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.19879518072289157,0.6622073578595318,3.0677140857120637,0.3002008032128514,0.21586345381526104
+commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.19879518072289157,0.9209302325581395,3.0677140857120633,0.21586345381526104,0.3002008032128514
+cibil_score=Low & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.09036144578313253,0.8852459016393442,3.057936131905619,0.10207496653279786,0.2894912985274431
+cibil_score=High & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.07764390896921017,0.6572237960339943,3.0493551281825697,0.1181392235609103,0.21552878179384202
+cibil_score=High & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.07697456492637215,0.6515580736543909,3.0419617563739374,0.1181392235609103,0.214190093708166
+cibil_score=High & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.0749665327978581,0.6473988439306358,3.0367782506510834,0.11579651941097724,0.21318607764390896
+cibil_score=High & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.07530120481927711,0.6502890173410405,3.0360368497109826,0.11579651941097724,0.214190093708166
+loan_amount=Low & loan_term=Medium  =>  commercial_assets_value=Low & income_annum=Low,2,0.0645917001338688,0.6498316498316499,3.0339015151515154,0.09939759036144578,0.214190093708166
+cibil_score=High & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.07764390896921017,0.6426592797783933,3.0335954628401884,0.12081659973226239,0.21184738955823293
+bank_asset_value=Low & commercial_assets_value=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.19109772423025434,0.9106858054226475,3.033588836792498,0.20983935742971888,0.3002008032128514
+income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.19109772423025434,0.6365663322185061,3.033588836792498,0.3002008032128514,0.20983935742971888
+cibil_score=Low & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08366800535475234,0.819672131147541,3.0274169689355412,0.10207496653279786,0.27074966532797856
+loan_amount=Low & loan_term=Medium  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06358768406961178,0.6397306397306397,3.024549290372075,0.09939759036144578,0.21151271753681392
+income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10140562248995984,0.6405919661733616,3.023836958808854,0.15829986613119143,0.21184738955823293
+loan_amount=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.2001338688085676,0.9917081260364843,3.0236978373438927,0.20180722891566266,0.3279785809906292
+income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low & residential_assets_value=Low,1,0.2001338688085676,0.6102040816326529,3.023697837343892,0.3279785809906292,0.20180722891566266
+income_annum=Low & loan_term=Medium  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.06157965194109773,0.6344827586206897,3.0236594621349613,0.09705488621151272,0.20983935742971888
+loan_term=High & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.07965194109772424,0.9916666666666668,3.0235714285714286,0.08032128514056225,0.3279785809906292
+bank_asset_value=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.1931057563587684,0.9914089347079038,3.0227856090889964,0.19477911646586346,0.3279785809906292
+income_annum=Low & loan_term=Medium  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.07931726907630522,0.8172413793103448,3.0184391117173184,0.09705488621151272,0.27074966532797856
+commercial_assets_value=Low & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.16331994645247658,0.9898580121703854,3.018056877923583,0.16499330655957162,0.3279785809906292
+commercial_assets_value=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.16265060240963855,0.989816700610998,3.017930919822104,0.1643239625167336,0.3279785809906292
+cibil_score=High & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.07764390896921017,0.6426592797783933,3.014546197767409,0.12081659973226239,0.21318607764390896
+loan_amount=Low & luxury_assets_value=Low & no_of_dependents=1  =>  income_annum=Low,3,0.05254350736278447,0.9874213836477987,3.010627647285329,0.05321285140562249,0.3279785809906292
+income_annum=Low & loan_term=Medium  =>  bank_asset_value=Low & loan_amount=Low,2,0.07898259705488621,0.8137931034482758,3.009423011266644,0.09705488621151272,0.27041499330655955
+income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low & luxury_assets_value=Low,1,0.25267737617135205,0.7704081632653059,3.009123649459783,0.3279785809906292,0.2560240963855422
+bank_asset_value=Low & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.25267737617135205,0.9869281045751631,3.0091236494597826,0.2560240963855422,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.19377510040160642,0.9863713798977853,3.007426207280186,0.1964524765729585,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low,3,0.1924364123159304,0.9862778730703259,3.0071411068715648,0.19511378848728247,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.16131191432396252,0.9856850715746421,3.005333667209215,0.1636546184738956,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.19879518072289157,0.9850746268656716,3.003472433749619,0.20180722891566266,0.3279785809906292
+income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low & luxury_assets_value=Low,1,0.19879518072289157,0.6061224489795918,3.003472433749619,0.3279785809906292,0.20180722891566266
+cibil_score=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.0645917001338688,0.9846938775510204,3.002311536859642,0.06559571619812583,0.3279785809906292
+income_annum=Low & loan_term=Medium  =>  loan_amount=Low & luxury_assets_value=Low,2,0.08433734939759036,0.8689655172413792,3.0016982260314924,0.09705488621151272,0.2894912985274431
+bank_asset_value=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.19109772423025434,0.9844827586206897,3.001667839549613,0.19410977242302543,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.16265060240963855,0.9838056680161943,2.9996034041146817,0.16532797858099063,0.3279785809906292
+cibil_score=High & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.07764390896921017,0.983050847457627,2.997301971636112,0.07898259705488621,0.3279785809906292
+commercial_assets_value=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.1606425702811245,0.9775967413441956,2.9959580134732886,0.1643239625167336,0.32630522088353414
+cibil_score=High & commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.07530120481927711,0.9825327510917031,2.995722306389805,0.07663989290495314,0.3279785809906292
+cibil_score=High & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0749665327978581,0.6345609065155807,2.995368070566438,0.1181392235609103,0.21184738955823293
+income_annum=Low & self_employed=Yes  =>  loan_amount=Low & residential_assets_value=Low,2,0.10107095046854082,0.638477801268499,2.994931978320683,0.15829986613119143,0.21318607764390896
+bank_asset_value=Low & loan_term=Medium  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06124497991967871,0.6332179930795848,2.99375848626867,0.0967202141900937,0.21151271753681392
+commercial_assets_value=Low & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.16331994645247658,0.9878542510121457,2.993619170410032,0.16532797858099063,0.32998661311914324
+education=Not Graduate & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.1358768406961178,0.810379241516966,2.993094157790723,0.1676706827309237,0.27074966532797856
+bank_asset_value=Low & commercial_assets_value=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.1606425702811245,0.9815950920245399,2.9928634030299235,0.1636546184738956,0.3279785809906292
+loan_term=High & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.07965194109772424,0.6449864498644987,2.9925768822905625,0.12349397590361445,0.21552878179384202
+cibil_score=Medium & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.08500669344042838,0.8089171974522293,2.99139181434067,0.10508701472556894,0.27041499330655955
+income_annum=Low & loan_term=High  =>  loan_amount=Low & residential_assets_value=Low,2,0.08065595716198126,0.6375661375661376,2.990655602900501,0.12650602409638553,0.21318607764390896
+commercial_assets_value=Low & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.16131191432396252,0.9757085020242915,2.9901712862036747,0.16532797858099063,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.16164658634538154,0.9797160243407709,2.9871341640104316,0.16499330655957162,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & loan_term=Medium  =>  income_annum=Low,3,0.0645917001338688,0.9796954314720813,2.9870713767740598,0.06593038821954485,0.3279785809906292
+education=Graduate & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10140562248995984,0.6325678496868476,2.985960086673461,0.16030789825970548,0.21184738955823293
+bank_asset_value=Low & cibil_score=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.09471218206157965,0.9792387543252595,2.985678977473342,0.0967202141900937,0.3279785809906292
+education=Not Graduate & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.14491298527443106,0.8642714570858283,2.9854833685230693,0.1676706827309237,0.2894912985274431
+education=Graduate & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.10207496653279786,0.639412997903564,2.9852594339622645,0.15963855421686746,0.214190093708166
+cibil_score=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.08400267737617136,0.8070739549839229,2.984575467193022,0.10408299866131192,0.27041499330655955
+commercial_assets_value=Low & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.1606425702811245,0.973630831643002,2.9838040255890155,0.16499330655957162,0.32630522088353414
+cibil_score=Low & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.06492637215528782,0.6360655737704918,2.9836168515325423,0.10207496653279786,0.21318607764390896
+income_annum=Low & loan_term=Medium & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06091030789825971,0.978494623655914,2.9834101382488476,0.06224899598393574,0.3279785809906292
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.10475234270414993,0.978125,2.982283163265306,0.107095046854083,0.3279785809906292
+commercial_assets_value=Low & education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.10341365461847389,0.9778481012658228,2.981438904675794,0.10575635876840696,0.3279785809906292
+commercial_assets_value=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.16164658634538154,0.9837067209775969,2.9810503877089856,0.1643239625167336,0.32998661311914324
+cibil_score=High & luxury_assets_value=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.07228915662650602,0.6242774566473989,2.9797780199080317,0.11579651941097724,0.20950468540829986
+cibil_score=High & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.10040160642570281,0.9771986970684039,2.979458884531011,0.10274431057563588,0.3279785809906292
+bank_asset_value=Low & loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.1000669344042838,0.9771241830065359,2.9792316926770703,0.10240963855421686,0.3279785809906292
+loan_amount=Low & loan_term=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.06659973226238286,0.6378205128205128,2.977824519230769,0.10441767068273092,0.214190093708166
+income_annum=Low & self_employed=Yes  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10174029451137885,0.642706131078224,2.977373518855401,0.15829986613119143,0.21586345381526104
+education=Not Graduate & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.10642570281124498,0.6347305389221557,2.9773545530602847,0.1676706827309237,0.21318607764390896
+income_annum=Low & loan_term=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.06626506024096386,0.6346153846153847,2.9768143943968126,0.10441767068273092,0.21318607764390896
+education=Graduate & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.13520749665327977,0.9758454106280192,2.9753327417923687,0.13855421686746988,0.3279785809906292
+cibil_score=High & loan_amount=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.07362784471218206,0.623229461756374,2.9747757695336188,0.1181392235609103,0.20950468540829986
+education=Not Graduate & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.1348728246318608,0.8043912175648704,2.9746546510938527,0.1676706827309237,0.27041499330655955
+bank_asset_value=Low & commercial_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.1606425702811245,0.9815950920245399,2.9746512525043864,0.1636546184738956,0.32998661311914324
+loan_amount=Low & loan_term=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06626506024096386,0.975369458128079,2.973881572333367,0.0679384203480589,0.3279785809906292
+cibil_score=High & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.07429718875502007,0.6288951841359772,2.9733209022125,0.1181392235609103,0.21151271753681392
+cibil_score=High & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.09471218206157965,0.8179190751445087,2.973165689211426,0.11579651941097724,0.2751004016064257
+bank_asset_value=Low & loan_term=Medium  =>  commercial_assets_value=Low & income_annum=Low,2,0.06157965194109773,0.6366782006920415,2.972491349480969,0.0967202141900937,0.214190093708166
+income_annum=Low & self_employed=Yes  =>  loan_amount=Low & luxury_assets_value=Low,2,0.13621151271753681,0.8604651162790697,2.9723349912622665,0.15829986613119143,0.2894912985274431
+cibil_score=High & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.07429718875502007,0.6416184971098265,2.9723349912622665,0.11579651941097724,0.21586345381526104
+income_annum=Low & self_employed=No  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.13654618473895583,0.8047337278106509,2.9722427425194375,0.16967871485943775,0.27074966532797856
+cibil_score=High & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.07764390896921017,0.9747899159663863,2.972114560109757,0.07965194109772424,0.3279785809906292
+income_annum=Low & loan_term=High  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.07965194109772424,0.6296296296296297,2.972090573986309,0.12650602409638553,0.21184738955823293
+bank_asset_value=Low & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.1931057563587684,0.9746621621621622,2.971725041367898,0.19812583668005354,0.3279785809906292
+cibil_score=Medium & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.0642570281124498,0.9746192893401013,2.9715943230083903,0.06593038821954485,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & loan_term=Low  =>  loan_amount=Low,3,0.06659973226238286,0.9802955665024631,2.9707131366220687,0.0679384203480589,0.32998661311914324
+education=Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.10140562248995984,0.9742765273311897,2.970549248638362,0.10408299866131192,0.3279785809906292
+cibil_score=Low & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.0819946452476573,0.8032786885245903,2.9705404966726188,0.10207496653279786,0.27041499330655955
+bank_asset_value=Low & commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.19009370816599733,0.9742710120068611,2.9705324325270412,0.19511378848728247,0.3279785809906292
+loan_amount=Low & residential_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.10107095046854082,0.9741935483870968,2.9702962475312704,0.1037483266398929,0.3279785809906292
+bank_asset_value=Low & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.13654618473895583,0.9737470167064439,2.968934781549851,0.14022757697456492,0.3279785809906292
+income_annum=Low & self_employed=Yes  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.09939759036144578,0.627906976744186,2.9686488077715634,0.15829986613119143,0.21151271753681392
+bank_asset_value=Low & commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low,3,0.1924364123159304,0.979557069846678,2.968475177182428,0.1964524765729585,0.32998661311914324
+loan_amount=Low & loan_term=Medium  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.06191432396251673,0.622895622895623,2.9684403847083276,0.09939759036144578,0.20983935742971888
+bank_asset_value=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.19076305220883535,0.979381443298969,2.967942953932373,0.19477911646586346,0.32998661311914324
+bank_asset_value=Low & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.13453815261044177,0.9733656174334141,2.967771902950042,0.13821954484605087,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.19009370816599733,0.9793103448275862,2.9677274952787296,0.19410977242302543,0.32998661311914324
+luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,2,0.20615796519410978,0.9731437598736177,2.967095463777928,0.21184738955823293,0.3279785809906292
+income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,1,0.20615796519410978,0.6285714285714284,2.9670954637779277,0.3279785809906292,0.21184738955823293
+loan_amount=Low & loan_term=High  =>  income_annum=Low & residential_assets_value=Low,2,0.08065595716198126,0.6392572944297084,2.9659950244657898,0.12617135207496652,0.21552878179384202
+bank_asset_value=Low & cibil_score=Low & income_annum=Low  =>  luxury_assets_value=Low,3,0.08366800535475234,0.9727626459143969,2.9659334550940994,0.08601070950468541,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low,3,0.19109772423025434,0.9727427597955707,2.9658728227236377,0.1964524765729585,0.3279785809906292
+bank_asset_value=Low & loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.08333333333333333,0.97265625,2.9656090561224486,0.0856760374832664,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06191432396251673,0.6401384083044983,2.9654783938199087,0.0967202141900937,0.21586345381526104
+bank_asset_value=Low & cibil_score=High  =>  loan_amount=Low & residential_assets_value=Low,2,0.07362784471218206,0.632183908045977,2.9654089752611923,0.11646586345381527,0.21318607764390896
+income_annum=Low & loan_term=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.06559571619812583,0.6282051282051282,2.965366387167335,0.10441767068273092,0.21184738955823293
+loan_amount=Low & loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.10642570281124498,0.9724770642201835,2.965062722336641,0.10943775100401607,0.3279785809906292
+bank_asset_value=Low & cibil_score=Low & loan_amount=Low  =>  income_annum=Low,3,0.0819946452476573,0.9722222222222224,2.964285714285715,0.08433734939759036,0.3279785809906292
+cibil_score=Medium & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08433734939759036,0.8025477707006369,2.964169022068607,0.10508701472556894,0.27074966532797856
+bank_asset_value=Low & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.19377510040160642,0.9780405405405406,2.963879447398717,0.19812583668005354,0.32998661311914324
+education=Not Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.10475234270414993,0.9720496894409938,2.9637596653568257,0.10776439089692101,0.3279785809906292
+loan_amount=Low & loan_term=High & residential_assets_value=Low  =>  income_annum=Low,3,0.08065595716198126,0.971774193548387,2.9629196840026326,0.08299866131191433,0.3279785809906292
+loan_term=Medium & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.0639223560910308,0.6345514950166113,2.9625622923588044,0.10073627844712182,0.214190093708166
+income_annum=Low & loan_term=Medium  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.06091030789825971,0.6275862068965518,2.9624448439287465,0.09705488621151272,0.21184738955823293
+bank_asset_value=Low & income_annum=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.07931726907630522,0.9713114754098361,2.9615088658414184,0.08165997322623829,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.1358768406961178,0.9712918660287081,2.9614490772385507,0.1398929049531459,0.3279785809906292
+education=Graduate & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.10040160642570281,0.6263048016701461,2.961073967389868,0.16030789825970548,0.21151271753681392
+cibil_score=Low & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.0639223560910308,0.6262295081967213,2.9607179912844988,0.10207496653279786,0.21151271753681392
+bank_asset_value=Low & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.19076305220883535,0.9710391822827938,2.9606786496540693,0.1964524765729585,0.3279785809906292
+loan_amount=Low & loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.0893574297188755,0.9709090909090909,2.960282003710575,0.09203480589022758,0.3279785809906292
+education=Graduate & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.10040160642570281,0.970873786407767,2.9601743610065383,0.10341365461847389,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.13420348058902276,0.8003992015968064,2.959892096994131,0.1676706827309237,0.27041499330655955
+bank_asset_value=Low & cibil_score=High  =>  income_annum=Low & residential_assets_value=Low,2,0.07429718875502007,0.6379310344827586,2.9598415078175195,0.11646586345381527,0.21552878179384202
+luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low & residential_assets_value=Low,2,0.10140562248995984,0.6378947368421053,2.959673095782936,0.15896921017402946,0.21552878179384202
+loan_amount=Low & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.14390896921017404,0.9706546275395034,2.9595061500898323,0.14825970548862116,0.3279785809906292
+bank_asset_value=Low & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.25267737617135205,0.9704370179948585,2.9588426630292215,0.2603748326639893,0.3279785809906292
+luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low & loan_amount=Low,1,0.25267737617135205,0.7704081632653059,2.958842663029221,0.3279785809906292,0.2603748326639893
+bank_asset_value=Low & luxury_assets_value=Low  =>  income_annum=Low,2,0.26271753681392235,0.9703337453646479,2.958527786887314,0.27074966532797856,0.3279785809906292
+income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,1,0.26271753681392235,0.8010204081632653,2.9585277868873137,0.3279785809906292,0.27074966532797856
+loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,2,0.20682730923694778,0.9701726844583988,2.958036715471118,0.21318607764390896,0.3279785809906292
+income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,1,0.20682730923694778,0.6306122448979591,2.9580367154711174,0.3279785809906292,0.21318607764390896
+income_annum=Low & self_employed=Yes  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.09805890227576974,0.6194503171247357,2.9567372964356395,0.15829986613119143,0.20950468540829986
+income_annum=Low & loan_term=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.0893574297188755,0.8557692307692307,2.9561138283681636,0.10441767068273092,0.2894912985274431
+cibil_score=Low & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0639223560910308,0.6262295081967213,2.956040711677414,0.10207496653279786,0.21184738955823293
+education=Not Graduate & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.10642570281124498,0.9695121951219512,2.9560228969636633,0.10977242302543508,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.19879518072289157,0.9753694581280788,2.955784929905375,0.20381526104417672,0.32998661311914324
+loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low & luxury_assets_value=Low,1,0.19879518072289157,0.6024340770791075,2.9557849299053744,0.32998661311914324,0.20381526104417672
+bank_asset_value=Low & education=Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.12684069611780455,0.9693094629156012,2.9554047706038937,0.13085676037483265,0.3279785809906292
+loan_amount=Low & loan_term=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06526104417670683,0.6250000000000001,2.95490506329114,0.10441767068273092,0.21151271753681392
+income_annum=Low & loan_term=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06659973226238286,0.6378205128205128,2.95474060822898,0.10441767068273092,0.21586345381526104
+bank_asset_value=Low & education=Graduate & loan_amount=Low  =>  income_annum=Low,3,0.12550200803212852,0.9689922480620154,2.9544375889890837,0.12951807228915663,0.3279785809906292
+bank_asset_value=Low & cibil_score=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.08366800535475234,0.9689922480620154,2.9544375889890837,0.08634538152610442,0.3279785809906292
+cibil_score=Low & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.06492637215528782,0.9748743718592965,2.95428460762229,0.06659973226238286,0.32998661311914324
+cibil_score=Low & commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low,3,0.06492637215528782,0.9748743718592965,2.95428460762229,0.06659973226238286,0.32998661311914324
+commercial_assets_value=Low & income_annum=Low & self_employed=Yes  =>  loan_amount=Low,3,0.10174029451137885,0.9743589743589743,2.9527227336557966,0.10441767068273092,0.32998661311914324
+education=Graduate & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.10140562248995984,0.9680511182108626,2.9515681032796506,0.10475234270414993,0.3279785809906292
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.10140562248995984,0.9680511182108626,2.9515681032796506,0.10475234270414993,0.3279785809906292
+cibil_score=High & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.07697456492637215,0.6371191135734072,2.951491335437738,0.12081659973226239,0.21586345381526104
+cibil_score=Low & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.09036144578313253,0.967741935483871,2.9506254114549044,0.09337349397590361,0.3279785809906292
+income_annum=Low & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.2001338688085676,0.9676375404530745,2.9503071131365166,0.20682730923694778,0.3279785809906292
+luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low & residential_assets_value=Low,1,0.2001338688085676,0.6102040816326529,2.950307113136516,0.3279785809906292,0.20682730923694778
+loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,2,0.28012048192771083,0.9676300578034682,2.9502842986905744,0.2894912985274431,0.3279785809906292
+income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,1,0.28012048192771083,0.8540816326530611,2.9502842986905744,0.3279785809906292,0.2894912985274431
+education=Graduate & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10207496653279786,0.6367432150313153,2.9497499635869304,0.16030789825970548,0.21586345381526104
+education=Not Graduate & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10475234270414993,0.624750499001996,2.9490592275165306,0.1676706827309237,0.21184738955823293
+income_annum=Low & loan_term=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08333333333333333,0.7980769230769231,2.9476561757155086,0.10441767068273092,0.27074966532797856
+bank_asset_value=Low & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.12617135207496652,0.9666666666666663,2.947346938775509,0.13052208835341367,0.3279785809906292
+cibil_score=High & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.07530120481927711,0.6232686980609419,2.9467197307058455,0.12081659973226239,0.21151271753681392
+cibil_score=Low & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06492637215528782,0.6360655737704918,2.946610751048418,0.10207496653279786,0.21586345381526104
+loan_amount=Low & residential_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.10575635876840696,0.9663608562691132,2.946414529114398,0.10943775100401607,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.1358768406961178,0.810379241516966,2.945758118798899,0.1676706827309237,0.2751004016064257
+commercial_assets_value=Low & education=Not Graduate & income_annum=Low  =>  loan_amount=Low,3,0.10475234270414993,0.9720496894409938,2.945724616683255,0.10776439089692101,0.32998661311914324
+loan_term=High & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.1000669344042838,0.8102981029810298,2.94546317725951,0.12349397590361445,0.2751004016064257
+cibil_score=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.08433734939759036,0.810289389067524,2.9454315018658903,0.10408299866131192,0.2751004016064257
+loan_amount=Low & loan_term=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.06626506024096386,0.6346153846153847,2.944457716196847,0.10441767068273092,0.21552878179384202
+commercial_assets_value=Low & education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.10274431057563588,0.9715189873417721,2.9441163632628955,0.10575635876840696,0.32998661311914324
+loan_term=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06559571619812583,0.9655172413793104,2.9438423645320198,0.0679384203480589,0.3279785809906292
+income_annum=Low & self_employed=Yes  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.12617135207496652,0.7970401691331923,2.9438269782076376,0.15829986613119143,0.27074966532797856
+bank_asset_value=Low & cibil_score=High & loan_amount=Low  =>  income_annum=Low,3,0.09337349397590361,0.9653979238754326,2.9434785678977473,0.0967202141900937,0.3279785809906292
+bank_asset_value=Low & cibil_score=High & residential_assets_value=Low  =>  income_annum=Low,3,0.07429718875502007,0.9652173913043477,2.9429281277728476,0.07697456492637215,0.3279785809906292
+commercial_assets_value=Low & loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.06492637215528782,0.9651741293532339,2.9427962229667988,0.06726907630522089,0.3279785809906292
+cibil_score=Low & commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low,3,0.06492637215528782,0.9651741293532339,2.9427962229667988,0.06726907630522089,0.3279785809906292
+cibil_score=Medium & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0645917001338688,0.965,2.9422653061224486,0.06693440428380187,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & loan_term=Low  =>  income_annum=Low,3,0.08299866131191433,0.9649805447470818,2.942205987453347,0.08601070950468541,0.3279785809906292
+income_annum=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.2001338688085676,0.9707792207792207,2.941874555464819,0.20615796519410978,0.32998661311914324
+loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low & residential_assets_value=Low,1,0.2001338688085676,0.6064908722109533,2.941874555464819,0.32998661311914324,0.20615796519410978
+commercial_assets_value=Low & loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low,3,0.0639223560910308,0.9646464646464645,2.941187384044526,0.06626506024096386,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.06358768406961178,0.9644670050761421,2.9406402154770537,0.06593038821954485,0.3279785809906292
+loan_amount=Low & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.13621151271753681,0.9644549763033176,2.9406035399941968,0.14123159303882196,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.1358768406961178,0.9643705463182898,2.940346114692908,0.14089692101740295,0.3279785809906292
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.09939759036144578,0.9642857142857143,2.9400874635568512,0.10307898259705489,0.3279785809906292
+commercial_assets_value=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.06526104417670683,0.9701492537313434,2.939965486966789,0.06726907630522089,0.32998661311914324
+bank_asset_value=Low & income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.12617135207496652,0.9641943734015346,2.939808967065087,0.13085676037483265,0.3279785809906292
+income_annum=Low & loan_term=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06492637215528782,0.6217948717948718,2.9397517039922105,0.10441767068273092,0.21151271753681392
+income_annum=Low & self_employed=Yes  =>  bank_asset_value=Low & loan_amount=Low,2,0.12583668005354753,0.7949260042283299,2.9396521047453588,0.15829986613119143,0.27041499330655955
+income_annum=Low & loan_term=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.08299866131191433,0.7948717948717949,2.93945163747144,0.10441767068273092,0.27041499330655955
+commercial_assets_value=Medium & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.08065595716198126,0.964,2.939216326530612,0.08366800535475234,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & loan_term=Medium  =>  loan_amount=Low,3,0.0645917001338688,0.9698492462311558,2.9390563364489792,0.06659973226238286,0.32998661311914324
+bank_asset_value=Low & cibil_score=Medium & residential_assets_value=Low  =>  income_annum=Low,3,0.06258366800535475,0.9639175257731959,2.9389648642962336,0.06492637215528782,0.3279785809906292
+loan_amount=Low & no_of_dependents=1  =>  income_annum=Low & luxury_assets_value=Low,2,0.05254350736278447,0.8820224719101124,2.9381083010785014,0.059571619812583666,0.3002008032128514
+commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low,2,0.20381526104417672,0.9636075949367089,2.938019891500904,0.21151271753681392,0.3279785809906292
+income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,1,0.20381526104417672,0.6214285714285713,2.938019891500904,0.3279785809906292,0.21151271753681392
+education=Graduate & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.10040160642570281,0.6263048016701461,2.937831628556353,0.16030789825970548,0.21318607764390896
+cibil_score=High & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.07429718875502007,0.9694323144104803,2.9377928554345996,0.07663989290495314,0.32998661311914324
+commercial_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.16164658634538154,0.8503521126760565,2.9374012863307017,0.19009370816599733,0.2894912985274431
+cibil_score=Medium & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.0893574297188755,0.8503184713375797,2.9372850778690034,0.10508701472556894,0.2894912985274431
+bank_asset_value=Low & loan_amount=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.07898259705488621,0.9632653061224489,2.9369762598917113,0.0819946452476573,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & loan_term=Medium  =>  income_annum=Low,3,0.07898259705488621,0.9632653061224489,2.9369762598917113,0.0819946452476573,0.3279785809906292
+luxury_assets_value=Low & self_employed=No  =>  bank_asset_value=Low & income_annum=Low,2,0.13654618473895583,0.807920792079208,2.936821565368216,0.16900937081659972,0.2751004016064257
+loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.07730923694779117,0.6260162601626016,2.936478155990351,0.12349397590361445,0.21318607764390896
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.10441767068273092,0.9629629629629629,2.936054421768707,0.10843373493975904,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low  =>  income_annum=Low,2,0.2603748326639893,0.9628712871287131,2.935774904021015,0.27041499330655955,0.3279785809906292
+income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,1,0.2603748326639893,0.793877551020408,2.935774904021014,0.3279785809906292,0.27041499330655955
+cibil_score=High & income_annum=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.07429718875502007,0.6149584487534625,2.9352968767976773,0.12081659973226239,0.20950468540829986
+education=Graduate & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.10140562248995984,0.6325678496868476,2.9349576628327654,0.16030789825970548,0.21552878179384202
+loan_amount=Low & loan_term=Medium  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.07898259705488621,0.7946127946127947,2.934861594935761,0.09939759036144578,0.27074966532797856
+income_annum=Low & luxury_assets_value=Low & no_of_dependents=0  =>  loan_amount=Low,3,0.05120481927710843,0.9683544303797469,2.934526407682235,0.05287817938420348,0.32998661311914324
+loan_amount=Low & loan_term=Medium & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.05990629183400268,0.9623655913978495,2.9342330480579326,0.06224899598393574,0.3279785809906292
+loan_amount=Low & loan_term=Medium & residential_assets_value=Low  =>  income_annum=Low,3,0.05990629183400268,0.9623655913978495,2.9342330480579326,0.06224899598393574,0.3279785809906292
+loan_amount=Low & luxury_assets_value=Low & no_of_dependents=0  =>  income_annum=Low,3,0.05120481927710843,0.9622641509433962,2.933923758182518,0.05321285140562249,0.3279785809906292
+income_annum=Low & loan_amount=Low & no_of_dependents=0  =>  luxury_assets_value=Low,3,0.05120481927710843,0.9622641509433962,2.933923758182518,0.05321285140562249,0.3279785809906292
+education=Graduate & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.09906291834002677,0.6205450733752621,2.9338428469070936,0.15963855421686746,0.21151271753681392
+loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.06559571619812583,0.632258064516129,2.9335203366058904,0.1037483266398929,0.21552878179384202
+bank_asset_value=Low & cibil_score=Medium & luxury_assets_value=Low  =>  income_annum=Low,3,0.08433734939759036,0.9618320610687022,2.9326063249727365,0.08768406961178045,0.3279785809906292
+loan_amount=Low & self_employed=No  =>  income_annum=Low & residential_assets_value=Low,2,0.10575635876840696,0.632,2.9323229813664597,0.16733601070950468,0.21552878179384202
+income_annum=Low & self_employed=No  =>  bank_asset_value=Low & loan_amount=Low,2,0.13453815261044177,0.7928994082840237,2.932157712812702,0.16967871485943775,0.27041499330655955
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.0997322623828648,0.9675324675324676,2.9320355101288165,0.10307898259705489,0.32998661311914324
+loan_amount=Low & self_employed=No  =>  commercial_assets_value=Low & income_annum=Low,2,0.10508701472556894,0.628,2.931975,0.16733601070950468,0.214190093708166
+commercial_assets_value=Low & loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.0749665327978581,0.9613733905579399,2.931207847946045,0.07797858099062918,0.3279785809906292
+bank_asset_value=Low & income_annum=Low & loan_term=Medium  =>  loan_amount=Low,3,0.07898259705488621,0.9672131147540983,2.931067735177734,0.08165997322623829,0.32998661311914324
+commercial_assets_value=Low & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.19879518072289157,0.9611650485436893,2.930572617396473,0.20682730923694778,0.3279785809906292
+luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low & loan_amount=Low,1,0.19879518072289157,0.6061224489795918,2.930572617396473,0.3279785809906292,0.20682730923694778
+bank_asset_value=Low & cibil_score=High  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.07228915662650602,0.6206896551724138,2.9298905049844746,0.11646586345381527,0.21184738955823293
+income_annum=Low & self_employed=No  =>  loan_amount=Low & luxury_assets_value=Low,2,0.14390896921017404,0.8481262327416175,2.929712350788385,0.16967871485943775,0.2894912985274431
+bank_asset_value=Low & loan_amount=Low & loan_term=High  =>  income_annum=Low,3,0.09839357429718876,0.9607843137254902,2.929411764705882,0.10240963855421686,0.3279785809906292
+loan_amount=Low & no_of_dependents=0  =>  income_annum=Low & luxury_assets_value=Low,2,0.05120481927710843,0.8793103448275862,2.929073924576173,0.05823293172690763,0.3002008032128514
+cibil_score=High & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.09170013386880857,0.791907514450867,2.9284896697762264,0.11579651941097724,0.27041499330655955
+cibil_score=Low & loan_amount=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06492637215528782,0.9603960396039606,2.9282279248333,0.06760374832663989,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.10508701472556894,0.9602446483180428,2.9277663358921546,0.10943775100401607,0.3279785809906292
+cibil_score=Medium & commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.0645917001338688,0.9601990049751243,2.927627170271093,0.06726907630522089,0.3279785809906292
+education=Not Graduate & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.14491298527443106,0.960088691796009,2.92729082763926,0.15093708165997322,0.3279785809906292
+bank_asset_value=Low & loan_term=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.0639223560910308,0.9597989949748744,2.9264075479438008,0.06659973226238286,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.0639223560910308,0.9597989949748744,2.9264075479438008,0.06659973226238286,0.3279785809906292
+cibil_score=Low & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0639223560910308,0.9597989949748744,2.9264075479438008,0.06659973226238286,0.3279785809906292
+cibil_score=Low & commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low,3,0.0639223560910308,0.9597989949748744,2.9264075479438008,0.06659973226238286,0.3279785809906292
+loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,1,0.20682730923694778,0.6267748478701826,2.926255070993915,0.32998661311914324,0.214190093708166
+commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low,2,0.20682730923694778,0.965625,2.9262550709939146,0.214190093708166,0.32998661311914324
+commercial_assets_value=Low & education=Not Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.10341365461847389,0.9596273291925466,2.9258841424768662,0.10776439089692101,0.3279785809906292
+cibil_score=High & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.05555555555555555,0.9595375722543352,2.925610475404034,0.05789825970548862,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low,3,0.07931726907630522,0.9595141700404858,2.925539122531603,0.08266398929049532,0.3279785809906292
+commercial_assets_value=Low & education=Graduate & loan_amount=Low  =>  income_annum=Low,3,0.10207496653279786,0.9591194968553459,2.9243357720446665,0.10642570281124498,0.3279785809906292
+loan_term=Medium & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06358768406961178,0.6312292358803987,2.924206134590126,0.10073627844712182,0.21586345381526104
+education=Graduate & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.10040160642570281,0.6263048016701461,2.924060542797495,0.16030789825970548,0.214190093708166
+income_annum=Low & self_employed=No  =>  loan_amount=Low & residential_assets_value=Low,2,0.10575635876840696,0.6232741617357002,2.9236156911558435,0.16967871485943775,0.21318607764390896
+income_annum=Low & residential_assets_value=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.10140562248995984,0.9588607594936709,2.923546887109274,0.10575635876840696,0.3279785809906292
+luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low & residential_assets_value=Low,2,0.09906291834002677,0.6231578947368421,2.9230703131455016,0.15896921017402946,0.21318607764390896
+loan_amount=Low & self_employed=No  =>  bank_asset_value=Low & income_annum=Low,2,0.13453815261044177,0.804,2.922569343065694,0.16733601070950468,0.2751004016064257
+education=Graduate & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.12684069611780455,0.791231732776618,2.9223738164852096,0.16030789825970548,0.27074966532797856
+income_annum=Low & loan_term=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.0639223560910308,0.6121794871794872,2.9220324404030475,0.10441767068273092,0.20950468540829986
+cibil_score=High & commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low,3,0.07697456492637215,0.9583333333333334,2.921938775510204,0.08032128514056225,0.3279785809906292
+loan_term=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.06492637215528782,0.6258064516129033,2.921733870967742,0.1037483266398929,0.214190093708166
+income_annum=Low & loan_term=High  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.1000669344042838,0.791005291005291,2.9215374654188007,0.12650602409638553,0.27074966532797856
+loan_amount=Low & loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low,3,0.08433734939759036,0.9581749049429656,2.9214557305812052,0.08801874163319946,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low,2,0.20682730923694778,0.958139534883721,2.921347887992406,0.21586345381526104,0.3279785809906292
+income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,1,0.20682730923694778,0.6306122448979591,2.9213478879924057,0.3279785809906292,0.21586345381526104
+bank_asset_value=Low & self_employed=Yes  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0967202141900937,0.6188436830835118,2.921176816830226,0.15629183400267738,0.21184738955823293
+loan_term=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06091030789825971,0.9578947368421052,2.920601503759398,0.06358768406961178,0.3279785809906292
+loan_amount=Low & self_employed=Yes  =>  commercial_assets_value=Low & income_annum=Low,2,0.10174029451137885,0.6255144032921811,2.9203703703703705,0.16265060240963855,0.214190093708166
+loan_term=Low & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.0645917001338688,0.6225806451612903,2.920362586722034,0.1037483266398929,0.21318607764390896
+loan_amount=Low & loan_term=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0645917001338688,0.6185897435897436,2.919978126139264,0.10441767068273092,0.21184738955823293
+loan_term=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.08333333333333333,0.8032258064516129,2.9197551212620674,0.1037483266398929,0.2751004016064257
+income_annum=Low & residential_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.10575635876840696,0.9634146341463414,2.919556720922179,0.10977242302543508,0.32998661311914324
+luxury_assets_value=Low & self_employed=Yes  =>  commercial_assets_value=Low & income_annum=Low,2,0.09939759036144578,0.6252631578947369,2.919197368421053,0.15896921017402946,0.214190093708166
+bank_asset_value=Low & education=Not Graduate & loan_amount=Low  =>  income_annum=Low,3,0.1348728246318608,0.9572446555819478,2.9186194192641426,0.14089692101740295,0.3279785809906292
+commercial_assets_value=Low & education=Not Graduate & loan_amount=Low  =>  income_annum=Low,3,0.10475234270414993,0.9571865443425076,2.918442239281033,0.10943775100401607,0.3279785809906292
+education=Graduate & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.10040160642570281,0.628930817610063,2.9180827376069383,0.15963855421686746,0.21552878179384202
+cibil_score=Medium & loan_amount=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.0893574297188755,0.956989247311828,2.9178406846609612,0.09337349397590361,0.3279785809906292
+cibil_score=High & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.10040160642570281,0.8670520231213873,2.9175128886111548,0.11579651941097724,0.2971887550200803
+commercial_assets_value=Low & loan_amount=Low & loan_term=Low  =>  income_annum=Low,3,0.06659973226238286,0.956730769230769,2.9170525902668754,0.06961178045515395,0.3279785809906292
+loan_term=High & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.07730923694779117,0.9625,2.9167849898580123,0.08032128514056225,0.32998661311914324
+income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,2,0.20615796519410978,0.9565217391304348,2.9164152617568764,0.21552878179384202,0.3279785809906292
+luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,1,0.20615796519410978,0.6285714285714284,2.9164152617568764,0.3279785809906292,0.21552878179384202
+income_annum=Low & loan_term=Medium & residential_assets_value=Low  =>  loan_amount=Low,3,0.05990629183400268,0.9623655913978495,2.916377674540339,0.06224899598393574,0.32998661311914324
+cibil_score=High & commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low,3,0.07697456492637215,0.9623430962343096,2.916309504612695,0.07998661311914324,0.32998661311914324
+education=Not Graduate & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.10341365461847389,0.6167664670658682,2.915978170241795,0.1676706827309237,0.21151271753681392
+education=Not Graduate & income_annum=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.10240963855421686,0.6107784431137725,2.915345028792256,0.1676706827309237,0.20950468540829986
+commercial_assets_value=Low & loan_amount=Low & self_employed=Yes  =>  income_annum=Low,3,0.10174029451137885,0.9559748427672956,2.9147477859068154,0.10642570281124498,0.3279785809906292
+bank_asset_value=Low & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.25267737617135205,0.9617834394904458,2.9146135062854484,0.26271753681392235,0.32998661311914324
+loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low & luxury_assets_value=Low,1,0.25267737617135205,0.7657200811359025,2.914613506285448,0.32998661311914324,0.26271753681392235
+bank_asset_value=Low & income_annum=Low & self_employed=Yes  =>  loan_amount=Low,3,0.12583668005354753,0.9616368286445016,2.91416921297137,0.13085676037483265,0.32998661311914324
+income_annum=Low & self_employed=No  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10475234270414993,0.6173570019723866,2.914159118315152,0.16967871485943775,0.21184738955823293
+loan_term=Low & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06526104417670683,0.6290322580645162,2.9140285071267824,0.1037483266398929,0.21586345381526104
+commercial_assets_value=Low & income_annum=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.06492637215528782,0.9556650246305419,2.9138031567306726,0.0679384203480589,0.3279785809906292
+education=Graduate & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.13520749665327977,0.8434237995824634,2.9134685701183822,0.16030789825970548,0.2894912985274431
+cibil_score=Medium & commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low,3,0.0645917001338688,0.9554455445544556,2.913133966457871,0.06760374832663989,0.3279785809906292
+bank_asset_value=Low & self_employed=Yes  =>  loan_amount=Low & residential_assets_value=Low,2,0.09705488621151272,0.6209850107066381,2.9128778838170093,0.15629183400267738,0.21318607764390896
+bank_asset_value=Low & income_annum=Low  =>  luxury_assets_value=Low,2,0.26271753681392235,0.9549878345498785,2.9117384179949353,0.2751004016064257,0.3279785809906292
+luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,1,0.26271753681392235,0.8010204081632653,2.9117384179949353,0.3279785809906292,0.2751004016064257
+luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low & loan_amount=Low,2,0.1251673360107095,0.7873684210526316,2.9117040125065143,0.15896921017402946,0.27041499330655955
+education=Not Graduate & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.10642570281124498,0.9607250755287009,2.9114062126569555,0.1107764390896921,0.32998661311914324
+loan_amount=Low & residential_assets_value=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.09906291834002677,0.9548387096774194,2.9112837393021724,0.1037483266398929,0.3279785809906292
+bank_asset_value=Low & self_employed=Yes  =>  income_annum=Low & residential_assets_value=Low,2,0.09805890227576974,0.6274089935760171,2.9110218521818934,0.15629183400267738,0.21552878179384202
+cibil_score=Medium & commercial_assets_value=Low & income_annum=Low  =>  loan_amount=Low,3,0.06492637215528782,0.9603960396039606,2.910409093647702,0.06760374832663989,0.32998661311914324
+education=Not Graduate & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.13420348058902276,0.787819253438114,2.9097699991014645,0.17034805890227578,0.27074966532797856
+income_annum=Low & loan_term=High & residential_assets_value=Low  =>  loan_amount=Low,3,0.08065595716198126,0.9601593625498008,2.9096918613578144,0.08400267737617136,0.32998661311914324
+cibil_score=Medium & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06291834002677377,0.9543147208121829,2.9096861079457166,0.06593038821954485,0.3279785809906292
+income_annum=Low & residential_assets_value=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.10475234270414993,0.9542682926829268,2.9095445495271277,0.10977242302543508,0.3279785809906292
+income_annum=Low & self_employed=No  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.10441767068273092,0.6153846153846154,2.909444985394353,0.16967871485943775,0.21151271753681392
+education=Graduate & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.09839357429718876,0.6163522012578617,2.909416077975499,0.15963855421686746,0.21184738955823293
+cibil_score=Medium & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.0642570281124498,0.9599999999999999,2.9092089249492896,0.06693440428380187,0.32998661311914324
+cibil_score=Low & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.09036144578313253,0.9540636042402827,2.908920458642821,0.09471218206157965,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.14491298527443106,0.8642714570858283,2.908156659653666,0.1676706827309237,0.2971887550200803
+income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,2,0.20682730923694778,0.9596273291925466,2.908079573658549,0.21552878179384202,0.32998661311914324
+education=Not Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.10341365461847389,0.9596273291925466,2.908079573658549,0.10776439089692101,0.32998661311914324
+loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,1,0.20682730923694778,0.6267748478701826,2.908079573658549,0.32998661311914324,0.21552878179384202
+commercial_assets_value=Low & loan_term=Medium & luxury_assets_value=Low  =>  loan_amount=Low,3,0.06358768406961178,0.9595959595959594,2.9079845104185873,0.06626506024096386,0.32998661311914324
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.10274431057563588,0.959375,2.9073149087221095,0.107095046854083,0.32998661311914324
+bank_asset_value=Low & education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.13420348058902276,0.9593301435406698,2.9071789745431253,0.1398929049531459,0.32998661311914324
+luxury_assets_value=Low & no_of_dependents=1  =>  income_annum=Low,2,0.05488621151271754,0.9534883720930233,2.9071665875652584,0.05756358768406961,0.3279785809906292
+cibil_score=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.06291834002677377,0.9591836734693879,2.9067351078362385,0.06559571619812583,0.32998661311914324
+commercial_assets_value=Low & education=Graduate & income_annum=Low  =>  loan_amount=Low,3,0.10207496653279786,0.9591194968553459,2.906540625358797,0.10642570281124498,0.32998661311914324
+luxury_assets_value=Low & self_employed=Yes  =>  commercial_assets_value=Low & loan_amount=Low,2,0.0997322623828648,0.6273684210526316,2.9063206854345167,0.15896921017402946,0.21586345381526104
+cibil_score=High & luxury_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.07061579651941098,0.6098265895953757,2.9061592499377715,0.11579651941097724,0.20983935742971888
+cibil_score=Medium & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08400267737617136,0.786833855799373,2.906130483471603,0.10676037483266398,0.27074966532797856
+bank_asset_value=Low & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.1251673360107095,0.9589743589743588,2.9061007957559677,0.13052208835341367,0.32998661311914324
+income_annum=Low & loan_term=High  =>  loan_amount=Low & luxury_assets_value=Low,2,0.10642570281124498,0.8412698412698413,2.906028075970273,0.12650602409638553,0.2894912985274431
+cibil_score=Medium & income_annum=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.0645917001338688,0.6146496815286624,2.9059703297589294,0.10508701472556894,0.21151271753681392
+bank_asset_value=Low & cibil_score=High & income_annum=Low  =>  luxury_assets_value=Low,3,0.09471218206157965,0.9528619528619529,2.9052566481137907,0.09939759036144578,0.3279785809906292
+education=Graduate & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.10040160642570281,0.9584664536741214,2.9045616263471348,0.10475234270414993,0.32998661311914324
+bank_asset_value=Low & education=Not Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.13420348058902276,0.9524940617577197,2.9041349556449654,0.14089692101740295,0.3279785809906292
+luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.0967202141900937,0.608421052631579,2.904092819909198,0.15896921017402946,0.20950468540829986
+bank_asset_value=Low & cibil_score=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.08032128514056225,0.9523809523809524,2.9037900874635567,0.08433734939759036,0.3279785809906292
+bank_asset_value=Low & cibil_score=Medium & luxury_assets_value=Low  =>  loan_amount=Low,3,0.08400267737617136,0.9580152671755725,2.9031943390675563,0.08768406961178045,0.32998661311914324
+cibil_score=High & loan_amount=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.07195448460508702,0.6090651558073655,2.902530598967158,0.1181392235609103,0.20983935742971888
+commercial_assets_value=Low & income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.09939759036144578,0.9519230769230769,2.9023940345368913,0.10441767068273092,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & self_employed=Yes  =>  income_annum=Low,3,0.12583668005354753,0.9518987341772154,2.9023198140015505,0.1321954484605087,0.3279785809906292
+cibil_score=Medium & income_annum=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0645917001338688,0.6146496815286624,2.9013795393485675,0.10508701472556894,0.21184738955823293
+commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low,2,0.20381526104417672,0.9515625,2.9012946428571427,0.214190093708166,0.3279785809906292
+luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,1,0.20381526104417672,0.6214285714285713,2.9012946428571422,0.3279785809906292,0.214190093708166
+commercial_assets_value=Low & income_annum=Low & self_employed=No  =>  loan_amount=Low,3,0.10508701472556894,0.9573170731707317,2.9010785138277346,0.10977242302543508,0.32998661311914324
+income_annum=Low & luxury_assets_value=Low & no_of_dependents=1  =>  loan_amount=Low,3,0.05254350736278447,0.9573170731707317,2.9010785138277346,0.05488621151271754,0.32998661311914324
+education=Graduate & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.09839357429718876,0.9514563106796117,2.9009708737864077,0.10341365461847389,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate & income_annum=Low  =>  loan_amount=Low,3,0.1348728246318608,0.9572446555819478,2.900859057686471,0.14089692101740295,0.32998661311914324
+bank_asset_value=Low & cibil_score=Medium & loan_amount=Low  =>  income_annum=Low,3,0.08500669344042838,0.951310861423221,2.9005274019720244,0.0893574297188755,0.3279785809906292
+bank_asset_value=Low & residential_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.09805890227576974,0.9512987012987013,2.9004903260005297,0.10307898259705489,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.10441767068273092,0.9512195121951219,2.9002488800398205,0.10977242302543508,0.3279785809906292
+income_annum=Low & loan_term=Medium & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.058902275769745646,0.946236559139785,2.8998511166253103,0.06224899598393574,0.32630522088353414
+loan_term=High & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.10642570281124498,0.8617886178861789,2.899802241265656,0.12349397590361445,0.2971887550200803
+cibil_score=Medium & commercial_assets_value=Low & loan_amount=Low  =>  income_annum=Low,3,0.06492637215528782,0.9509803921568627,2.899519807923169,0.06827309236947791,0.3279785809906292
+loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.07898259705488621,0.7840531561461794,2.899444097233644,0.10073627844712182,0.27041499330655955
+loan_amount=Low & self_employed=Yes  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.0997322623828648,0.6131687242798354,2.8989685888420067,0.16265060240963855,0.21151271753681392
+loan_amount=Low & loan_term=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0645917001338688,0.9507389162561576,2.8987835528299986,0.0679384203480589,0.3279785809906292
+loan_term=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.08132530120481928,0.7838709677419354,2.8987703609070583,0.1037483266398929,0.27041499330655955
+education=Not Graduate & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.10642570281124498,0.6247544204322201,2.898705292315953,0.17034805890227578,0.21552878179384202
+education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.10475234270414993,0.624750499001996,2.8986870978539816,0.1676706827309237,0.21552878179384202
+income_annum=Low & loan_term=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.06626506024096386,0.9565217391304349,2.8986683129023727,0.06927710843373494,0.32998661311914324
+bank_asset_value=Low & cibil_score=High & residential_assets_value=Low  =>  loan_amount=Low,3,0.07362784471218206,0.9565217391304348,2.8986683129023723,0.07697456492637215,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Medium & luxury_assets_value=Low  =>  income_annum=Low,3,0.07095046854082998,0.9506726457399102,2.8985814953784197,0.07463186077643909,0.3279785809906292
+loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10274431057563588,0.614,2.898312796208531,0.16733601070950468,0.21184738955823293
+loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.0893574297188755,0.8612903225806452,2.898125544899739,0.1037483266398929,0.2971887550200803
+bank_asset_value=Low & cibil_score=High  =>  commercial_assets_value=Low & income_annum=Low,2,0.07228915662650602,0.6206896551724138,2.897844827586207,0.11646586345381527,0.214190093708166
+loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.06124497991967871,0.6079734219269103,2.8973278863119742,0.10073627844712182,0.20983935742971888
+cibil_score=Medium & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.0645917001338688,0.6205787781350482,2.8973271704180066,0.10408299866131192,0.214190093708166
+cibil_score=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.0639223560910308,0.9502487562189055,2.897289064879683,0.06726907630522089,0.3279785809906292
+income_annum=Low & loan_amount=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.0893574297188755,0.9501779359430605,2.8970731353039434,0.09404283801874164,0.3279785809906292
+bank_asset_value=Low & education=Graduate & residential_assets_value=Low  =>  income_annum=Low,3,0.09571619812583668,0.9501661129568106,2.897037087260153,0.10073627844712182,0.3279785809906292
+loan_amount=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.19076305220883535,0.945273631840796,2.8969001148105624,0.20180722891566266,0.32630522088353414
+income_annum=Low & loan_term=Medium  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.058902275769745646,0.6068965517241379,2.8968161286768757,0.09705488621151272,0.20950468540829986
+income_annum=Low & residential_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.10107095046854082,0.9556962025316456,2.896166585359591,0.10575635876840696,0.32998661311914324
+bank_asset_value=Low & loan_term=Medium & luxury_assets_value=Low  =>  loan_amount=Low,3,0.07898259705488621,0.9554655870445344,2.895467722199867,0.08266398929049532,0.32998661311914324
+bank_asset_value=Low & self_employed=Yes  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.09571619812583668,0.6124197002141327,2.895427316835172,0.15629183400267738,0.21151271753681392
+cibil_score=High & income_annum=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.09471218206157965,0.7839335180055401,2.895418234611315,0.12081659973226239,0.27074966532797856
+income_annum=Low & loan_term=Medium  =>  loan_amount=Low & residential_assets_value=Low,2,0.05990629183400268,0.6172413793103448,2.895317490391382,0.09705488621151272,0.21318607764390896
+education=Graduate & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.12550200803212852,0.7828810020876826,2.8951094483143516,0.16030789825970548,0.27041499330655955
+commercial_assets_value=Low & education=Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.10040160642570281,0.9493670886075949,2.8946008783260138,0.10575635876840696,0.3279785809906292
+cibil_score=Medium & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.08500669344042838,0.7962382445141066,2.8943550785987235,0.10676037483266398,0.2751004016064257
+education=Not Graduate & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10475234270414993,0.624750499001996,2.8941930093301766,0.1676706827309237,0.21586345381526104
+bank_asset_value=Low & income_annum=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.1000669344042838,0.9492063492063492,2.894110787172011,0.10542168674698796,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.10341365461847389,0.6167664670658682,2.8930898015585784,0.1676706827309237,0.21318607764390896
+loan_amount=Low & loan_term=High  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.07730923694779117,0.6127320954907163,2.8923278062026228,0.12617135207496652,0.21184738955823293
+luxury_assets_value=Low & no_of_dependents=0  =>  income_annum=Low & loan_amount=Low,2,0.05120481927710843,0.8595505617977528,2.8922714849681146,0.059571619812583666,0.2971887550200803
+bank_asset_value=Low & cibil_score=Medium & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06157965194109773,0.9484536082474226,2.8918156953503047,0.06492637215528782,0.3279785809906292
+loan_amount=Low & loan_term=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.06325301204819277,0.6057692307692307,2.8914352420742198,0.10441767068273092,0.20950468540829986
+loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,1,0.20180722891566266,0.6115618661257607,2.891371607569261,0.32998661311914324,0.21151271753681392
+commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,2,0.20180722891566266,0.9541139240506329,2.8913716075692606,0.21151271753681392,0.32998661311914324
+income_annum=Low & loan_term=High & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.07965194109772424,0.9482071713147412,2.891064314171884,0.08400267737617136,0.3279785809906292
+commercial_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.16331994645247658,0.8591549295774648,2.8909402360106586,0.19009370816599733,0.2971887550200803
+bank_asset_value=Low & cibil_score=High & loan_amount=Low  =>  luxury_assets_value=Low,3,0.09170013386880857,0.9480968858131488,2.8907280559282533,0.0967202141900937,0.3279785809906292
+cibil_score=Low & income_annum=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.06191432396251673,0.6065573770491803,2.890579653306142,0.10207496653279786,0.20983935742971888
+loan_amount=Low & loan_term=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.08299866131191433,0.7948717948717949,2.8893879842784957,0.10441767068273092,0.2751004016064257
+bank_asset_value=Low & cibil_score=Low & income_annum=Low  =>  loan_amount=Low,3,0.0819946452476573,0.9533073929961091,2.888927474921272,0.08601070950468541,0.32998661311914324
+cibil_score=Medium & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.0893574297188755,0.8585209003215434,2.8888068132441123,0.10408299866131192,0.2971887550200803
+loan_amount=Low & loan_term=Medium  =>  bank_asset_value=Low & income_annum=Low,2,0.07898259705488621,0.7946127946127947,2.8884465088844653,0.09939759036144578,0.2751004016064257
+loan_amount=Low & self_employed=No  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.13085676037483265,0.7819999999999999,2.8882768850432634,0.16733601070950468,0.27074966532797856
+cibil_score=High & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.07764390896921017,0.9469387755102039,2.8871970012494788,0.0819946452476573,0.3279785809906292
+income_annum=Low & loan_term=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06559571619812583,0.9468599033816425,2.88695652173913,0.06927710843373494,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.1251673360107095,0.9468354430379747,2.886881942650478,0.1321954484605087,0.3279785809906292
+loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,1,0.20180722891566266,0.6115618661257607,2.8868038799111737,0.32998661311914324,0.21184738955823293
+luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,2,0.20180722891566266,0.95260663507109,2.8868038799111733,0.21184738955823293,0.32998661311914324
+cibil_score=Medium & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.0893574297188755,0.9468085106382979,2.8867998263135037,0.09437751004016064,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.19009370816599733,0.9419568822553898,2.88673555300421,0.20180722891566266,0.32630522088353414
+bank_asset_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,2,0.2560240963855422,0.9467821782178221,2.8867195393008696,0.27041499330655955,0.3279785809906292
+luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,1,0.2560240963855422,0.7806122448979592,2.886719539300869,0.3279785809906292,0.27041499330655955
+bank_asset_value=Low & income_annum=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.08333333333333333,0.9467680608365019,2.886676495693334,0.08801874163319946,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.13085676037483265,0.946731234866828,2.8865642140633487,0.13821954484605087,0.3279785809906292
+bank_asset_value=Low & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.13654618473895583,0.9466357308584687,2.8862730242909227,0.14424364123159303,0.3279785809906292
+loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,2,0.20180722891566266,0.9466248037676609,2.8862397078140516,0.21318607764390896,0.3279785809906292
+luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,1,0.20180722891566266,0.6153061224489795,2.8862397078140516,0.3279785809906292,0.21318607764390896
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.10073627844712182,0.9465408805031447,2.8859838274932614,0.10642570281124498,0.3279785809906292
+education=Graduate & income_annum=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.09705488621151272,0.605427974947808,2.885197430851755,0.16030789825970548,0.20983935742971888
+luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low & income_annum=Low,2,0.12617135207496652,0.7936842105263157,2.885071071840184,0.15896921017402946,0.2751004016064257
+education=Graduate & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.13520749665327977,0.9461358313817329,2.8847488409883852,0.142904953145917,0.3279785809906292
+luxury_assets_value=Low & no_of_dependents=4  =>  income_annum=Low,2,0.05287817938420348,0.9461077844311377,2.8846633264084076,0.055890227576974566,0.3279785809906292
+cibil_score=Low & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.06492637215528782,0.6178343949044586,2.884514331210191,0.10508701472556894,0.214190093708166
+luxury_assets_value=Low & self_employed=No  =>  commercial_assets_value=Low & income_annum=Low,2,0.10441767068273092,0.6178217821782178,2.8844554455445546,0.16900937081659972,0.214190093708166
+loan_amount=Low & self_employed=No  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.10207496653279786,0.61,2.8839873417721518,0.16733601070950468,0.21151271753681392
+bank_asset_value=Low & residential_assets_value=Low  =>  income_annum=Low,2,0.19812583668005354,0.9456869009584664,2.8833800612896914,0.20950468540829986,0.3279785809906292
+income_annum=Low  =>  bank_asset_value=Low & residential_assets_value=Low,1,0.19812583668005354,0.6040816326530611,2.8833800612896914,0.3279785809906292,0.20950468540829986
+loan_amount=Low & loan_term=Medium & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.05856760374832664,0.9408602150537635,2.8833746898263026,0.06224899598393574,0.32630522088353414
+education=Not Graduate & income_annum=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.10475234270414993,0.945619335347432,2.8831740551205374,0.1107764390896921,0.3279785809906292
+luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low & loan_amount=Low,2,0.13621151271753681,0.8568421052631578,2.883157894736842,0.15896921017402946,0.2971887550200803
+loan_amount=Low & self_employed=Yes  =>  income_annum=Low & residential_assets_value=Low,2,0.10107095046854082,0.6213991769547325,2.8831377961812743,0.16265060240963855,0.21552878179384202
+cibil_score=Low & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0639223560910308,0.9455445544554457,2.882946049707012,0.06760374832663989,0.3279785809906292
+cibil_score=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.0639223560910308,0.9455445544554457,2.882946049707012,0.06760374832663989,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.08132530120481928,0.9455252918287937,2.882887318351465,0.08601070950468541,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate  =>  loan_amount=Low & residential_assets_value=Low,2,0.10240963855421686,0.6144578313253012,2.882260596546311,0.16666666666666666,0.21318607764390896
+cibil_score=Low & commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.06358768406961178,0.945273631840796,2.882120012183978,0.06726907630522089,0.3279785809906292
+bank_asset_value=Low & education=Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.12684069611780455,0.9451371571072319,2.8817039035065393,0.13420348058902276,0.3279785809906292
+income_annum=Low & self_employed=Yes  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.09571619812583668,0.6046511627906976,2.8814954934905974,0.15829986613119143,0.20983935742971888
+income_annum=Low & loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.14390896921017404,0.9450549450549451,2.881453240636914,0.15227576974564927,0.3279785809906292
+loan_term=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.0645917001338688,0.9507389162561576,2.8811438963219054,0.0679384203480589,0.32998661311914324
+cibil_score=Low & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.09036144578313253,0.9507042253521126,2.881038768105591,0.09504685408299866,0.32998661311914324
+loan_term=High & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.06291834002677377,0.9447236180904524,2.88044303148395,0.06659973226238286,0.3279785809906292
+cibil_score=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.0639223560910308,0.9502487562189055,2.879658502618752,0.06726907630522089,0.32998661311914324
+cibil_score=Medium & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.0639223560910308,0.9502487562189055,2.879658502618752,0.06726907630522089,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Low  =>  income_annum=Low,3,0.06258366800535475,0.9444444444444443,2.879591836734693,0.06626506024096386,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.10341365461847389,0.6167664670658682,2.8795284431137724,0.1676706827309237,0.214190093708166
+cibil_score=Medium & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.0645917001338688,0.6205787781350482,2.879331349483733,0.10408299866131192,0.21552878179384202
+education=Graduate & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.09839357429718876,0.6137787056367432,2.8790749959852255,0.16030789825970548,0.21318607764390896
+bank_asset_value=Low & cibil_score=Medium & commercial_assets_value=Low  =>  income_annum=Low,3,0.06224899598393574,0.9441624365482234,2.878732000414379,0.06593038821954485,0.3279785809906292
+cibil_score=High & education=Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.056559571619812586,0.9441340782122905,2.878645536426861,0.05990629183400268,0.3279785809906292
+bank_asset_value=Low & loan_term=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.06325301204819277,0.6136363636363636,2.878407306978736,0.10307898259705489,0.21318607764390896
+bank_asset_value=Low & loan_term=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.06325301204819277,0.949748743718593,2.878143251755736,0.06659973226238286,0.32998661311914324
+education=Not Graduate & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.1348728246318608,0.7917485265225934,2.8780347898412524,0.17034805890227578,0.2751004016064257
+commercial_assets_value=Low & loan_amount=Low & loan_term=Medium  =>  bank_asset_value=Low,3,0.06191432396251673,0.9390862944162437,2.877938305349473,0.06593038821954485,0.32630522088353414
+income_annum=Low & loan_amount=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.08433734939759036,0.943820224719101,2.8776886035312996,0.0893574297188755,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & loan_term=High  =>  loan_amount=Low,3,0.07563587684069611,0.949579831932773,2.8776313770944477,0.07965194109772424,0.32998661311914324
+education=Not Graduate & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.14491298527443106,0.9495614035087718,2.8775755311198887,0.15261044176706828,0.32998661311914324
+bank_asset_value=Low & loan_term=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.0639223560910308,0.6201298701298701,2.877248527869646,0.10307898259705489,0.21552878179384202
+cibil_score=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06157965194109773,0.9387755102040817,2.8769858712715854,0.06559571619812583,0.32630522088353414
+bank_asset_value=Low & education=Graduate & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.09504685408299866,0.9435215946843853,2.876778086649942,0.10073627844712182,0.3279785809906292
+loan_amount=Low & loan_term=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08132530120481928,0.7788461538461539,2.8766283160597133,0.10441767068273092,0.27074966532797856
+bank_asset_value=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.08132530120481928,0.94921875,2.876537145030426,0.0856760374832664,0.32998661311914324
+commercial_assets_value=Low & education=Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.10040160642570281,0.9433962264150944,2.87639584135541,0.10642570281124498,0.3279785809906292
+cibil_score=High & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.0749665327978581,0.9491525423728814,2.8763365077182246,0.07898259705488621,0.32998661311914324
+income_annum=Low & loan_term=High  =>  bank_asset_value=Low & loan_amount=Low,2,0.09839357429718876,0.7777777777777778,2.8762376237623766,0.12650602409638553,0.27041499330655955
+education=Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.12684069611780455,0.791231732776618,2.8761562257135456,0.16030789825970548,0.2751004016064257
+luxury_assets_value=Low & self_employed=No  =>  income_annum=Low & residential_assets_value=Low,2,0.10475234270414993,0.6198019801980198,2.8757272000491976,0.16900937081659972,0.21552878179384202
+income_annum=Low & no_of_dependents=1  =>  loan_amount=Low,2,0.055890227576974566,0.9488636363636364,2.875460999446801,0.058902275769745646,0.32998661311914324
+loan_amount=Low & self_employed=Yes  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.09906291834002677,0.6090534979423868,2.8749634310455794,0.16265060240963855,0.21184738955823293
+bank_asset_value=Low & loan_term=Medium  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.058902275769745646,0.6089965397923875,2.874694566982076,0.0967202141900937,0.21184738955823293
+bank_asset_value=Low & cibil_score=Medium & residential_assets_value=Low  =>  loan_amount=Low,3,0.06157965194109773,0.9484536082474226,2.874218439597666,0.06492637215528782,0.32998661311914324
+income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,2,0.28012048192771083,0.9425675675675677,2.873869277440706,0.2971887550200803,0.3279785809906292
+luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,1,0.28012048192771083,0.8540816326530611,2.873869277440706,0.3279785809906292,0.2971887550200803
+commercial_assets_value=Low & income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.19109772423025434,0.9376026272577996,2.8733914361500568,0.20381526104417672,0.32630522088353414
+bank_asset_value=Low & cibil_score=High & luxury_assets_value=Low  =>  loan_amount=Low,3,0.09170013386880857,0.9480968858131488,2.873137418671084,0.0967202141900937,0.32998661311914324
+cibil_score=High & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.09337349397590361,0.7903682719546742,2.8730175141126115,0.1181392235609103,0.2751004016064257
+cibil_score=High & luxury_assets_value=Low  =>  income_annum=Low,2,0.10910307898259705,0.9421965317919075,2.872737996932877,0.11579651941097724,0.3279785809906292
+education=Not Graduate & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.10341365461847389,0.9420731707317073,2.872361871577899,0.10977242302543508,0.3279785809906292
+bank_asset_value=Low & cibil_score=Medium & income_annum=Low  =>  loan_amount=Low,3,0.08500669344042838,0.9477611940298507,2.872120129575247,0.08969210174029452,0.32998661311914324
+cibil_score=Low & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.0639223560910308,0.60828025477707,2.87131343013252,0.10508701472556894,0.21184738955823293
+income_annum=Low & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.19377510040160642,0.9368932038834952,2.8712173263629577,0.20682730923694778,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & loan_term=High  =>  income_annum=Low,3,0.07563587684069611,0.9416666666666667,2.8711224489795915,0.08032128514056225,0.3279785809906292
+education=Not Graduate & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.10475234270414993,0.6149312377210217,2.87096021611002,0.17034805890227578,0.214190093708166
+bank_asset_value=Low & education=Not Graduate & residential_assets_value=Low  =>  income_annum=Low,3,0.10240963855421686,0.9415384615384615,2.8707315541601255,0.10876840696117805,0.3279785809906292
+commercial_assets_value=Low & education=Not Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.09906291834002677,0.9367088607594937,2.870652385589094,0.10575635876840696,0.32630522088353414
+cibil_score=High & income_annum=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.10040160642570281,0.8310249307479224,2.870638720317679,0.12081659973226239,0.2894912985274431
+income_annum=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.1931057563587684,0.9366883116883117,2.8705894105894103,0.20615796519410978,0.32630522088353414
+cibil_score=High & commercial_assets_value=Low & income_annum=Low  =>  luxury_assets_value=Low,3,0.07530120481927711,0.9414225941422595,2.8703782768337462,0.07998661311914324,0.3279785809906292
+bank_asset_value=Low & loan_term=High & residential_assets_value=Low  =>  income_annum=Low,3,0.07530120481927711,0.9414225941422595,2.8703782768337462,0.07998661311914324,0.3279785809906292
+cibil_score=High & income_annum=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.07764390896921017,0.9469387755102039,2.869627851140456,0.0819946452476573,0.32998661311914324
+cibil_score=High & loan_amount=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0749665327978581,0.9411764705882352,2.8696278511404554,0.07965194109772424,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.0749665327978581,0.9411764705882352,2.8696278511404554,0.07965194109772424,0.3279785809906292
+education=Not Graduate & loan_amount=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.10240963855421686,0.6011787819253438,2.869524281777839,0.17034805890227578,0.20950468540829986
+luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.09571619812583668,0.6021052631578947,2.869362880886426,0.15896921017402946,0.20983935742971888
+income_annum=Low & self_employed=No  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10508701472556894,0.6193293885601578,2.869079400027522,0.16967871485943775,0.21586345381526104
+cibil_score=Medium & income_annum=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.0642570281124498,0.6114649681528661,2.868221860032597,0.10508701472556894,0.21318607764390896
+bank_asset_value=Low & income_annum=Low  =>  loan_amount=Low,2,0.2603748326639893,0.9464720194647204,2.868213381501607,0.2751004016064257,0.32998661311914324
+loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,1,0.2603748326639893,0.7890466531440162,2.8682133815016067,0.32998661311914324,0.2751004016064257
+bank_asset_value=Low & education=Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.12182061579651941,0.9405684754521964,2.8677740863787373,0.12951807228915663,0.3279785809906292
+cibil_score=Low & education=Not Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.05287817938420348,0.9404761904761905,2.867492711370262,0.05622489959839357,0.3279785809906292
+education=Graduate & loan_amount=Low  =>  bank_asset_value=Low & commercial_assets_value=Low,2,0.09605087014725569,0.6016771488469602,2.867322680629533,0.15963855421686746,0.20983935742971888
+bank_asset_value=Low & cibil_score=Medium & income_annum=Low  =>  luxury_assets_value=Low,3,0.08433734939759036,0.9402985074626865,2.8669509594882725,0.08969210174029452,0.3279785809906292
+loan_amount=Low & residential_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.09705488621151272,0.9354838709677419,2.866898263027295,0.1037483266398929,0.32630522088353414
+cibil_score=High & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.09170013386880857,0.7762039660056658,2.8668695308095544,0.1181392235609103,0.27074966532797856
+bank_asset_value=Low & self_employed=Yes  =>  commercial_assets_value=Low & loan_amount=Low,2,0.0967202141900937,0.6188436830835118,2.866829341168269,0.15629183400267738,0.21586345381526104
+bank_asset_value=Low & residential_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.1000669344042838,0.940251572327044,2.8668078552175587,0.10642570281124498,0.3279785809906292
+cibil_score=Low & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.06492637215528782,0.6178343949044586,2.86659809312814,0.10508701472556894,0.21552878179384202
+bank_asset_value=Low & cibil_score=High  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.07061579651941098,0.6063218390804598,2.866597555652554,0.11646586345381527,0.21151271753681392
+cibil_score=High & education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.05254350736278447,0.9401197604790419,2.8664059635830377,0.055890227576974566,0.3279785809906292
+income_annum=Low & loan_amount=Low & no_of_dependents=1  =>  luxury_assets_value=Low,3,0.05254350736278447,0.9401197604790419,2.8664059635830377,0.055890227576974566,0.3279785809906292
+bank_asset_value=Low & cibil_score=Medium & loan_amount=Low  =>  luxury_assets_value=Low,3,0.08400267737617136,0.9400749063670412,2.8662692043109375,0.0893574297188755,0.3279785809906292
+loan_term=High & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.09571619812583668,0.7750677506775068,2.8662158898816714,0.12349397590361445,0.27041499330655955
+income_annum=Low & loan_amount=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.13621151271753681,0.9399538106235565,2.8658999858603944,0.14491298527443106,0.3279785809906292
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.09906291834002677,0.9456869009584664,2.8658341379958396,0.10475234270414993,0.32998661311914324
+education=Not Graduate & loan_amount=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.10341365461847389,0.6070726915520629,2.8656132738666096,0.17034805890227578,0.21184738955823293
+bank_asset_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,2,0.2560240963855422,0.9456118665018544,2.865606751630366,0.27074966532797856,0.32998661311914324
+loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,1,0.2560240963855422,0.7758620689655173,2.865606751630366,0.32998661311914324,0.27074966532797856
+cibil_score=Medium & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06258366800535475,0.935,2.865415384615385,0.06693440428380187,0.32630522088353414
+luxury_assets_value=Low & self_employed=No  =>  income_annum=Low & loan_amount=Low,2,0.14390896921017404,0.8514851485148516,2.865132459191866,0.16900937081659972,0.2971887550200803
+education=Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.09839357429718876,0.9453376205787781,2.8647756696646947,0.10408299866131192,0.32998661311914324
+loan_amount=Low & self_employed=No  =>  income_annum=Low & luxury_assets_value=Low,2,0.14390896921017404,0.8600000000000001,2.864749163879599,0.16733601070950468,0.3002008032128514
+cibil_score=Low & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.09036144578313253,0.8598726114649682,2.8643248194619004,0.10508701472556894,0.3002008032128514
+loan_term=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.06224899598393574,0.6,2.8638977635782745,0.1037483266398929,0.20950468540829986
+cibil_score=Low & income_annum=Low  =>  bank_asset_value=Low & residential_assets_value=Low,2,0.06124497991967871,0.6,2.8638977635782745,0.10207496653279786,0.20950468540829986
+education=Not Graduate & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.14491298527443106,0.9392624728850325,2.8637921112045683,0.15428380187416332,0.3279785809906292
+bank_asset_value=Low & cibil_score=High & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.07228915662650602,0.9391304347826087,2.8633895297249334,0.07697456492637215,0.3279785809906292
+bank_asset_value=Low & cibil_score=High & commercial_assets_value=Low  =>  income_annum=Low,3,0.07228915662650602,0.9391304347826087,2.8633895297249334,0.07697456492637215,0.3279785809906292
+luxury_assets_value=Low & self_employed=No  =>  bank_asset_value=Low & loan_amount=Low,2,0.13085676037483265,0.7742574257425742,2.863219292226252,0.16900937081659972,0.27041499330655955
+education=Graduate & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.09906291834002677,0.6179540709812108,2.8627081613827254,0.16030789825970548,0.21586345381526104
+cibil_score=High & education=Graduate & income_annum=Low  =>  luxury_assets_value=Low,3,0.056559571619812586,0.9388888888888889,2.8626530612244894,0.060240963855421686,0.3279785809906292
+loan_amount=Low & residential_assets_value=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.10274431057563588,0.9388379204892966,2.862497659614304,0.10943775100401607,0.3279785809906292
+commercial_assets_value=Low & education=Not Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.10274431057563588,0.9388379204892966,2.862497659614304,0.10943775100401607,0.3279785809906292
+cibil_score=Medium & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06157965194109773,0.934010152284264,2.8623818820773135,0.06593038821954485,0.32630522088353414
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Medium  =>  income_annum=Low,3,0.06157965194109773,0.9387755102040817,2.862307371928363,0.06559571619812583,0.3279785809906292
+cibil_score=Medium & income_annum=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06492637215528782,0.6178343949044586,2.8621537549992593,0.10508701472556894,0.21586345381526104
+loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.07931726907630522,0.7873754152823921,2.8621383708805204,0.10073627844712182,0.2751004016064257
+bank_asset_value=Low & cibil_score=High  =>  commercial_assets_value=Low & loan_amount=Low,2,0.07195448460508702,0.6178160919540231,2.862068965517242,0.11646586345381527,0.21586345381526104
+income_annum=Low & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.13621151271753681,0.9443155452436196,2.861678346032389,0.14424364123159303,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & education=Graduate  =>  income_annum=Low,3,0.09705488621151272,0.9385113268608414,2.86150188230632,0.10341365461847389,0.3279785809906292
+bank_asset_value=Low & residential_assets_value=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.0967202141900937,0.9383116883116883,2.8608931884442086,0.10307898259705489,0.3279785809906292
+cibil_score=Low & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06358768406961178,0.6050955414012739,2.8607998064984277,0.10508701472556894,0.21151271753681392
+loan_amount=Low & no_of_dependents=1  =>  income_annum=Low,2,0.055890227576974566,0.9382022471910112,2.860559504700756,0.059571619812583666,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Medium  =>  loan_amount=Low,3,0.06191432396251673,0.9438775510204082,2.860351036966511,0.06559571619812583,0.32998661311914324
+income_annum=Low & loan_term=Medium & luxury_assets_value=Low  =>  loan_amount=Low,3,0.08433734939759036,0.943820224719101,2.860177313854639,0.0893574297188755,0.32998661311914324
+bank_asset_value=Low & self_employed=Yes  =>  commercial_assets_value=Low & income_annum=Low,2,0.09571619812583668,0.6124197002141327,2.8592344753747323,0.15629183400267738,0.214190093708166
+education=Not Graduate & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.10240963855421686,0.9329268292682927,2.85906191369606,0.10977242302543508,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.06526104417670683,0.9375,2.8584183673469385,0.06961178045515395,0.3279785809906292
+cibil_score=High & income_annum=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.09337349397590361,0.7728531855955678,2.8580263843558873,0.12081659973226239,0.27041499330655955
+education=Graduate & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.12550200803212852,0.7861635220125787,2.857733094615067,0.15963855421686746,0.2751004016064257
+bank_asset_value=Low & income_annum=Low & loan_term=Low  =>  loan_amount=Low,3,0.08299866131191433,0.9429657794676807,2.857587980780355,0.08801874163319946,0.32998661311914324
+commercial_assets_value=Low & loan_amount=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.0997322623828648,0.9371069182389937,2.857219869079707,0.10642570281124498,0.3279785809906292
+education=Graduate & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.07931726907630522,0.9367588932806324,2.856158748084214,0.08467202141900937,0.3279785809906292
+bank_asset_value=Low & luxury_assets_value=Low & residential_assets_value=Medium  =>  income_annum=Low,3,0.06927710843373494,0.9366515837104072,2.8558315633945885,0.07396251673360107,0.3279785809906292
+loan_term=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.05990629183400268,0.9421052631578948,2.854980249813174,0.06358768406961178,0.32998661311914324
+cibil_score=Medium & commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.0639223560910308,0.9362745098039216,2.8546818727490995,0.06827309236947791,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low  =>  income_annum=Low,2,0.1964524765729585,0.9362041467304625,2.854467337174104,0.20983935742971888,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium & residential_assets_value=Low  =>  income_annum=Low,3,0.058902275769745646,0.9361702127659574,2.8543638732088574,0.06291834002677377,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.058902275769745646,0.9361702127659574,2.8543638732088574,0.06291834002677377,0.3279785809906292
+bank_asset_value=Low & residential_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.09705488621151272,0.9415584415584416,2.8533231474407947,0.10307898259705489,0.32998661311914324
+bank_asset_value=Low & education=Not Graduate & residential_assets_value=Low  =>  loan_amount=Low,3,0.10240963855421686,0.9415384615384615,2.8532625994694962,0.10876840696117805,0.32998661311914324
+loan_amount=Low & loan_term=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06325301204819277,0.9310344827586207,2.853262599469496,0.0679384203480589,0.32630522088353414
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.10207496653279786,0.941358024691358,2.8527157989632634,0.10843373493975904,0.32998661311914324
+income_annum=Low & loan_amount=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.10642570281124498,0.9352941176470588,2.851692677070828,0.11378848728246319,0.3279785809906292
+luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low & residential_assets_value=Low,2,0.10274431057563588,0.6079207920792079,2.851597059234966,0.16900937081659972,0.21318607764390896
+education=Not Graduate & loan_amount=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.10274431057563588,0.6031434184675835,2.851570465792942,0.17034805890227578,0.21151271753681392
+commercial_assets_value=Low & income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.1924364123159304,0.93042071197411,2.851381628080657,0.20682730923694778,0.32630522088353414
+education=Graduate & loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.05789825970548862,0.9351351351351351,2.851207942636514,0.06191432396251673,0.3279785809906292
+education=Graduate & income_annum=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.05789825970548862,0.9351351351351351,2.851207942636514,0.06191432396251673,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate  =>  income_annum=Low & residential_assets_value=Low,2,0.10240963855421686,0.6144578313253012,2.8509316770186337,0.16666666666666666,0.21552878179384202
+loan_amount=Low & loan_term=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.0893574297188755,0.8557692307692307,2.85065603293028,0.10441767068273092,0.3002008032128514
+bank_asset_value=Low & loan_term=Low  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.06224899598393574,0.6038961038961039,2.8506185757370592,0.10307898259705489,0.21184738955823293
+income_annum=Low & no_of_dependents=4  =>  luxury_assets_value=Low,2,0.05287817938420348,0.9349112426035503,2.850525298876947,0.056559571619812586,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,2,0.20180722891566266,0.9348837209302325,2.850441385856668,0.21586345381526104,0.3279785809906292
+luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,1,0.20180722891566266,0.6153061224489795,2.850441385856668,0.3279785809906292,0.21586345381526104
+cibil_score=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.06358768406961178,0.9405940594059408,2.8504006587271307,0.06760374832663989,0.32998661311914324
+commercial_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.16265060240963855,0.8556338028169014,2.850204908380046,0.19009370816599733,0.3002008032128514
+bank_asset_value=Low & loan_term=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06224899598393574,0.9346733668341709,2.849800020510717,0.06659973226238286,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.09571619812583668,0.934640522875817,2.849699879951981,0.10240963855421686,0.3279785809906292
+cibil_score=Low & commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low,3,0.06191432396251673,0.9296482412060302,2.849014302280634,0.06659973226238286,0.32630522088353414
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.06191432396251673,0.9343434343434343,2.848794063079777,0.06626506024096386,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & residential_assets_value=Medium  =>  income_annum=Low,3,0.06626506024096386,0.9339622641509436,2.8476318829418563,0.07095046854082998,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & education=Not Graduate  =>  income_annum=Low,3,0.09939759036144578,0.9339622641509434,2.847631882941856,0.10642570281124498,0.3279785809906292
+bank_asset_value=Low & cibil_score=High & income_annum=Low  =>  loan_amount=Low,3,0.09337349397590361,0.9393939393939394,2.8467637838834596,0.09939759036144578,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Low  =>  loan_amount=Low,3,0.06224899598393574,0.9393939393939392,2.8467637838834587,0.06626506024096386,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=Medium  =>  luxury_assets_value=Low,3,0.06124497991967871,0.9336734693877551,2.846751353602665,0.06559571619812583,0.3279785809906292
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.09571619812583668,0.9285714285714286,2.8457142857142856,0.10307898259705489,0.32630522088353414
+cibil_score=Medium & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.0639223560910308,0.6141479099678456,2.8450758991998804,0.10408299866131192,0.21586345381526104
+loan_amount=Low & loan_term=Medium  =>  luxury_assets_value=Low & residential_assets_value=Low,2,0.05990629183400268,0.6026936026936027,2.844942314136627,0.09939759036144578,0.21184738955823293
+loan_amount=Low & luxury_assets_value=Low & residential_assets_value=Medium  =>  income_annum=Low,3,0.07931726907630522,0.9330708661417323,2.8449140286035672,0.08500669344042838,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.10207496653279786,0.9327217125382263,2.8438494663920615,0.10943775100401607,0.3279785809906292
+education=Not Graduate & income_annum=Low & loan_term=Low  =>  luxury_assets_value=Low,3,0.050870147255689425,0.9325153374233128,2.843220232878427,0.054551539491298526,0.3279785809906292
+loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,2,0.11512717536813923,0.9322493224932249,2.842409158785465,0.12349397590361445,0.3279785809906292
+loan_amount=Low & self_employed=Yes  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.1251673360107095,0.7695473251028807,2.842283569106808,0.16265060240963855,0.27074966532797856
+education=Not Graduate & income_annum=Low & loan_term=High  =>  loan_amount=Low,3,0.06057563587684069,0.9378238341968912,2.8420056963289158,0.0645917001338688,0.32998661311914324
+bank_asset_value=Low & residential_assets_value=Low  =>  loan_amount=Low,2,0.1964524765729585,0.9376996805111821,2.84162945777628,0.20950468540829986,0.32998661311914324
+income_annum=Low & residential_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.09805890227576974,0.9272151898734177,2.8415579357351506,0.10575635876840696,0.32630522088353414
+income_annum=Low & no_of_dependents=1  =>  luxury_assets_value=Low,2,0.05488621151271754,0.9318181818181818,2.841094619666048,0.058902275769745646,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium  =>  loan_amount=Low & residential_assets_value=Low,2,0.05856760374832664,0.6055363321799307,2.8404121829727367,0.0967202141900937,0.21318607764390896
+loan_amount=Low & loan_term=High & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.07730923694779117,0.9314516129032256,2.839976958525345,0.08299866131191433,0.3279785809906292
+bank_asset_value=Low & loan_term=Low  =>  commercial_assets_value=Low & luxury_assets_value=Low,2,0.06191432396251673,0.6006493506493507,2.839778891994082,0.10307898259705489,0.21151271753681392
+cibil_score=Medium & loan_amount=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.06492637215528782,0.6081504702194357,2.8393025078369902,0.10676037483266398,0.214190093708166
+cibil_score=Low & income_annum=Low  =>  luxury_assets_value=Low,2,0.09504685408299866,0.9311475409836065,2.8390498494479757,0.10207496653279786,0.3279785809906292
+loan_term=Medium & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.058902275769745646,0.9263157894736842,2.838801619433198,0.06358768406961178,0.32630522088353414
+education=Not Graduate & luxury_assets_value=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10274431057563588,0.6127744510978044,2.8387132711321543,0.1676706827309237,0.21586345381526104
+commercial_assets_value=Low & education=Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.09906291834002677,0.9367088607594937,2.8386268518756257,0.10575635876840696,0.32998661311914324
+bank_asset_value=Low & education=Graduate  =>  commercial_assets_value=Low & income_annum=Low,2,0.09705488621151272,0.6079664570230608,2.8384433962264155,0.15963855421686746,0.214190093708166
+commercial_assets_value=Low & education=Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.09906291834002677,0.9308176100628931,2.8380438968040043,0.10642570281124498,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & education=Not Graduate  =>  luxury_assets_value=Low,3,0.09906291834002677,0.9308176100628931,2.8380438968040043,0.10642570281124498,0.3279785809906292
+education=Graduate & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.13520749665327977,0.8434237995824634,2.8380071094058565,0.16030789825970548,0.2971887550200803
+income_annum=Low & loan_term=High & self_employed=No  =>  luxury_assets_value=Low,3,0.06291834002677377,0.930693069306931,2.837664174580724,0.06760374832663989,0.3279785809906292
+cibil_score=Low & loan_amount=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.0819946452476573,0.7802547770700637,2.8362545911013997,0.10508701472556894,0.2751004016064257
+education=Not Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.0997322623828648,0.9254658385093167,2.836196846631629,0.10776439089692101,0.32630522088353414
+cibil_score=Medium & luxury_assets_value=Low  =>  loan_amount=Low & residential_assets_value=Low,2,0.06291834002677377,0.6045016077170419,2.8355585617873174,0.10408299866131192,0.21318607764390896
+bank_asset_value=Low & cibil_score=Low & commercial_assets_value=Low  =>  luxury_assets_value=Low,3,0.06224899598393574,0.93,2.8355510204081633,0.06693440428380187,0.3279785809906292
+commercial_assets_value=Low & loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low,3,0.07295850066934405,0.9356223175965667,2.835334163264241,0.07797858099062918,0.32998661311914324
+loan_amount=Low & loan_term=High  =>  bank_asset_value=Low & income_annum=Low,2,0.09839357429718876,0.7798408488063662,2.8347499467559882,0.12617135207496652,0.2751004016064257
+bank_asset_value=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,2,0.19477911646586346,0.9297124600638977,2.834674317011149,0.20950468540829986,0.3279785809906292
+bank_asset_value=Low & loan_term=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.06258366800535475,0.6071428571428571,2.8345982142857142,0.10307898259705489,0.214190093708166
+income_annum=Low & no_of_dependents=0  =>  loan_amount=Low,2,0.05321285140562249,0.9352941176470588,2.8343395776160363,0.05689424364123159,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.0967202141900937,0.9352750809061489,2.8342818881821223,0.10341365461847389,0.32998661311914324
+loan_term=High & luxury_assets_value=Low  =>  commercial_assets_value=Low & income_annum=Low,2,0.0749665327978581,0.6070460704607046,2.8341463414634145,0.12349397590361445,0.214190093708166
+bank_asset_value=Low & education=Graduate & income_annum=Low  =>  loan_amount=Low,3,0.12550200803212852,0.9351620947630923,2.8339394920406895,0.13420348058902276,0.32998661311914324
+income_annum=Low & no_of_dependents=0  =>  luxury_assets_value=Low,2,0.05287817938420348,0.9294117647058824,2.8337575030012006,0.05689424364123159,0.3279785809906292
+education=Not Graduate & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.14491298527443106,0.8506876227897839,2.833728669895066,0.17034805890227578,0.3002008032128514
+commercial_assets_value=Low & income_annum=Low & loan_term=Medium  =>  bank_asset_value=Low,3,0.06157965194109773,0.9246231155778895,2.833614224971009,0.06659973226238286,0.32630522088353414
+education=Not Graduate & loan_term=High & luxury_assets_value=Low  =>  income_annum=Low,3,0.0572289156626506,0.9293478260869565,2.8335625554569654,0.06157965194109773,0.3279785809906292
+education=Not Graduate & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.10240963855421686,0.9244712990936556,2.8331489658377875,0.1107764390896921,0.32630522088353414
+cibil_score=High & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07362784471218206,0.9243697478991596,2.832837750484809,0.07965194109772424,0.32630522088353414
+bank_asset_value=Low & cibil_score=High & commercial_assets_value=Low  =>  loan_amount=Low,3,0.07195448460508702,0.9347826086956523,2.832789487609137,0.07697456492637215,0.32998661311914324
+cibil_score=Medium & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.05254350736278447,0.9289940828402367,2.8324839995169664,0.056559571619812586,0.3279785809906292
+commercial_assets_value=Low & loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.06124497991967871,0.9242424242424241,2.832447552447552,0.06626506024096386,0.32630522088353414
+bank_asset_value=Low & loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low,3,0.09571619812583668,0.934640522875817,2.8323589070516646,0.10240963855421686,0.32998661311914324
+bank_asset_value=Low & cibil_score=Medium & commercial_assets_value=Low  =>  luxury_assets_value=Low,3,0.06124497991967871,0.9289340101522843,2.8323008391173725,0.06593038821954485,0.3279785809906292
+cibil_score=Low & education=Not Graduate & income_annum=Low  =>  loan_amount=Low,3,0.05254350736278447,0.9345238095238095,2.8320052158794553,0.05622489959839357,0.32998661311914324
+cibil_score=High & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.10040160642570281,0.9287925696594427,2.831869589941239,0.10809906291834002,0.3279785809906292
+cibil_score=High & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.10040160642570281,0.8498583569405099,2.830966299373739,0.1181392235609103,0.3002008032128514
+bank_asset_value=Low & cibil_score=Medium & commercial_assets_value=Low  =>  loan_amount=Low,3,0.06157965194109773,0.934010152284264,2.8304486156444026,0.06593038821954485,0.32998661311914324
+bank_asset_value=Low & residential_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.09939759036144578,0.9339622641509434,2.8303034942018446,0.10642570281124498,0.32998661311914324
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.0967202141900937,0.9233226837060703,2.8296289014499876,0.10475234270414993,0.32630522088353414
+income_annum=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.0893574297188755,0.9335664335664335,2.829103958921403,0.09571619812583668,0.32998661311914324
+bank_asset_value=Low & education=Graduate & residential_assets_value=Low  =>  loan_amount=Low,3,0.09404283801874164,0.9335548172757475,2.8290687566125086,0.10073627844712182,0.32998661311914324
+bank_asset_value=Low & income_annum=Low & loan_term=High  =>  loan_amount=Low,3,0.09839357429718876,0.9333333333333333,2.828397565922921,0.10542168674698796,0.32998661311914324
+bank_asset_value=Low & luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.13085676037483265,0.9331742243436753,2.8279153979096368,0.14022757697456492,0.32998661311914324
+income_annum=Low & loan_term=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.0639223560910308,0.9227053140096618,2.827736900780379,0.06927710843373494,0.32630522088353414
+income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,2,0.28012048192771083,0.9331103678929766,2.8277218856635034,0.3002008032128514,0.32998661311914324
+loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,1,0.28012048192771083,0.8488843813387424,2.827721885663503,0.32998661311914324,0.3002008032128514
+bank_asset_value=Low & loan_term=High & residential_assets_value=Low  =>  loan_amount=Low,3,0.07463186077643909,0.9330543933054394,2.827552258820135,0.07998661311914324,0.32998661311914324
+education=Graduate & income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.06827309236947791,0.9272727272727272,2.8272356215213357,0.07362784471218206,0.3279785809906292
+commercial_assets_value=Low & education=Not Graduate & income_annum=Low  =>  bank_asset_value=Low,3,0.09939759036144578,0.922360248447205,2.8266794075489727,0.10776439089692101,0.32630522088353414
+bank_asset_value=Low & income_annum=Low & self_employed=No  =>  loan_amount=Low,3,0.13453815261044177,0.9327146171693736,2.8265225923956274,0.14424364123159303,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=High  =>  income_annum=Low,3,0.07228915662650602,0.927038626609442,2.8265218533765433,0.07797858099062918,0.3279785809906292
+loan_amount=Low & loan_term=Medium  =>  income_annum=Low & luxury_assets_value=Low,2,0.08433734939759036,0.8484848484848484,2.8263910003040436,0.09939759036144578,0.3002008032128514
+bank_asset_value=Low & loan_term=Medium  =>  income_annum=Low & residential_assets_value=Low,2,0.058902275769745646,0.6089965397923875,2.825592641148531,0.0967202141900937,0.21552878179384202
+bank_asset_value=Low & commercial_assets_value=Medium & loan_amount=Low  =>  income_annum=Low,3,0.06760374832663989,0.9266055045871557,2.8252012731698173,0.07295850066934405,0.3279785809906292
+loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,2,0.1964524765729585,0.9215070643642073,2.824064726482309,0.21318607764390896,0.32630522088353414
+bank_asset_value=Low  =>  loan_amount=Low & residential_assets_value=Low,1,0.1964524765729585,0.602051282051282,2.824064726482309,0.32630522088353414,0.21318607764390896
+cibil_score=High & commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.07061579651941098,0.9213973799126638,2.823728585824656,0.07663989290495314,0.32630522088353414
+cibil_score=Low & income_annum=High  =>  bank_asset_value=High & luxury_assets_value=High,2,0.07228915662650602,0.6605504587155964,2.8236405874709614,0.10943775100401607,0.23393574297188754
+commercial_assets_value=Low & income_annum=Low & loan_term=Low  =>  bank_asset_value=Low,3,0.06258366800535475,0.9211822660098522,2.8230693444486548,0.0679384203480589,0.32630522088353414
+cibil_score=Low & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.08032128514056225,0.7643312101910829,2.823018116255817,0.10508701472556894,0.27074966532797856
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.09571619812583668,0.9255663430420712,2.8220328908262333,0.10341365461847389,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.09571619812583668,0.9255663430420712,2.8220328908262333,0.10341365461847389,0.3279785809906292
+cibil_score=Medium & commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low,3,0.06224899598393574,0.9207920792079209,2.8218735719725823,0.06760374832663989,0.32630522088353414
+cibil_score=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.06224899598393574,0.9207920792079209,2.8218735719725823,0.06760374832663989,0.32630522088353414
+education=Graduate & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.13520749665327977,0.8469601677148847,2.8213121305820237,0.15963855421686746,0.3002008032128514
+bank_asset_value=Low & education=Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.12182061579651941,0.9309462915601024,2.8211638125573897,0.13085676037483265,0.32998661311914324
+bank_asset_value=Low & loan_term=Medium & residential_assets_value=Low  =>  loan_amount=Low,3,0.05856760374832664,0.9308510638297871,2.820875231970998,0.06291834002677377,0.32998661311914324
+bank_asset_value=Low & loan_term=Medium  =>  loan_amount=Low & luxury_assets_value=Low,2,0.07898259705488621,0.8166089965397924,2.8208412504750284,0.0967202141900937,0.2894912985274431
+bank_asset_value=Low & commercial_assets_value=Low & education=Not Graduate  =>  loan_amount=Low,3,0.09906291834002677,0.9308176100628931,2.8207738528072257,0.10642570281124498,0.32998661311914324
+commercial_assets_value=Low & loan_term=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.06191432396251673,0.9203980099502488,2.8206659012629163,0.06726907630522089,0.32630522088353414
+bank_asset_value=Low & commercial_assets_value=Low  =>  luxury_assets_value=Low,2,0.19410977242302543,0.9250398724082934,2.8204276926081433,0.20983935742971888,0.3279785809906292
+bank_asset_value=Low & cibil_score=Low & commercial_assets_value=Low  =>  income_annum=Low,3,0.06191432396251673,0.925,2.8203061224489794,0.06693440428380187,0.3279785809906292
+cibil_score=High & commercial_assets_value=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.07429718875502007,0.9249999999999999,2.8203061224489794,0.08032128514056225,0.3279785809906292
+cibil_score=Low & education=Not Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.0535475234270415,0.9248554913294798,2.81986551846172,0.05789825970548862,0.3279785809906292
+cibil_score=High & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.0535475234270415,0.9248554913294798,2.81986551846172,0.05789825970548862,0.3279785809906292
+cibil_score=Medium & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.0893574297188755,0.9303135888501742,2.8192464538380535,0.09605087014725569,0.32998661311914324
+bank_asset_value=Low & cibil_score=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.08032128514056225,0.9302325581395349,2.819000896268692,0.08634538152610442,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.09839357429718876,0.9245283018867925,2.818867924528302,0.10642570281124498,0.3279785809906292
+education=Graduate & loan_amount=Low  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.12182061579651941,0.7631027253668764,2.8184807705763,0.15963855421686746,0.27074966532797856
+cibil_score=Low & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06124497991967871,0.9195979899497487,2.818214147661384,0.06659973226238286,0.32630522088353414
+bank_asset_value=Low & commercial_assets_value=Low  =>  loan_amount=Low,2,0.19511378848728247,0.9298245614035088,2.8177644923668197,0.20983935742971888,0.32998661311914324
+luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,2,0.19477911646586346,0.919431279620853,2.8177032446226757,0.21184738955823293,0.32630522088353414
+bank_asset_value=Low  =>  income_annum=Low & residential_assets_value=Low,1,0.19812583668005354,0.6071794871794872,2.8171619684663165,0.32630522088353414,0.21552878179384202
+income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,2,0.19812583668005354,0.9192546583850931,2.817161968466316,0.21552878179384202,0.32630522088353414
+loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.08433734939759036,0.8372093023255813,2.8170961659333753,0.10073627844712182,0.2971887550200803
+education=Not Graduate & loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low,3,0.0572289156626506,0.9293478260869565,2.8163197812858276,0.06157965194109773,0.32998661311914324
+cibil_score=Medium & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.05254350736278447,0.9235294117647059,2.8158223289315725,0.05689424364123159,0.3279785809906292
+education=Not Graduate & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.07663989290495314,0.9233870967741934,2.815388413429887,0.08299866131191433,0.3279785809906292
+education=Not Graduate & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.07663989290495314,0.9233870967741934,2.815388413429887,0.08299866131191433,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & education=Graduate  =>  loan_amount=Low,3,0.09605087014725569,0.9288025889967637,2.8146674806514502,0.10341365461847389,0.32998661311914324
+cibil_score=Medium & luxury_assets_value=Low  =>  income_annum=Low,2,0.09605087014725569,0.9228295819935691,2.813688562241617,0.10408299866131192,0.3279785809906292
+luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,2,0.15595716198125836,0.9227722772277228,2.8135138411800362,0.16900937081659972,0.3279785809906292
+cibil_score=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & income_annum=Low,2,0.08366800535475234,0.7739938080495357,2.813495740209261,0.10809906291834002,0.2751004016064257
+loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low,2,0.09571619812583668,0.9225806451612903,2.812929558920342,0.1037483266398929,0.3279785809906292
+cibil_score=Low & luxury_assets_value=Low  =>  income_annum=Low & loan_amount=Low,2,0.09036144578313253,0.8359133126934984,2.8127353359551504,0.10809906291834002,0.2971887550200803
+commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,2,0.19410977242302543,0.9177215189873418,2.8124634858812074,0.21151271753681392,0.32630522088353414
+commercial_assets_value=Low & income_annum=Low & self_employed=No  =>  bank_asset_value=Low,3,0.10073627844712182,0.9176829268292683,2.81234521575985,0.10977242302543508,0.32630522088353414
+loan_amount=Low & self_employed=Yes  =>  bank_asset_value=Low & income_annum=Low,2,0.12583668005354753,0.7736625514403294,2.812291610345139,0.16265060240963855,0.2751004016064257
+cibil_score=Low & income_annum=Low  =>  loan_amount=Low,2,0.09471218206157965,0.9278688524590164,2.8118378612044026,0.10207496653279786,0.32998661311914324
+commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low,2,0.1964524765729585,0.9171875,2.8108269230769234,0.214190093708166,0.32630522088353414
+bank_asset_value=Low  =>  commercial_assets_value=Low & income_annum=Low,1,0.1964524765729585,0.602051282051282,2.810826923076923,0.32630522088353414,0.214190093708166
+education=Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.12182061579651941,0.7599164926931107,2.810186237830464,0.16030789825970548,0.27041499330655955
+loan_amount=Low & loan_term=High  =>  income_annum=Low & luxury_assets_value=Low,2,0.10642570281124498,0.8435013262599471,2.8097903710866463,0.12617135207496652,0.3002008032128514
+bank_asset_value=Low & residential_assets_value=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.09805890227576974,0.9213836477987422,2.8092799383904503,0.10642570281124498,0.3279785809906292
+commercial_assets_value=Low & income_annum=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.09571619812583668,0.9166666666666666,2.809230769230769,0.10441767068273092,0.32630522088353414
+loan_term=High & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07362784471218206,0.9166666666666666,2.809230769230769,0.08032128514056225,0.32630522088353414
+loan_term=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06224899598393574,0.916256157635468,2.807972716938234,0.0679384203480589,0.32630522088353414
+cibil_score=High & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.054551539491298526,0.9209039548022598,2.807817364233829,0.05923694779116466,0.3279785809906292
+income_annum=Low & loan_term=Medium  =>  luxury_assets_value=Low,2,0.0893574297188755,0.9206896551724137,2.80716396903589,0.09705488621151272,0.3279785809906292
+education=Graduate & luxury_assets_value=Low  =>  income_annum=Low,2,0.14759036144578314,0.9206680584551148,2.8070981210855948,0.16030789825970548,0.3279785809906292
+education=Graduate & income_annum=Low  =>  luxury_assets_value=Low,2,0.14759036144578314,0.9206680584551148,2.8070981210855948,0.16030789825970548,0.3279785809906292
+bank_asset_value=Low & loan_term=High & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.07362784471218206,0.9205020920502092,2.806592092904107,0.07998661311914324,0.3279785809906292
+luxury_assets_value=Low & residential_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.09805890227576974,0.915625,2.8060384615384617,0.107095046854083,0.32630522088353414
+loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.06091030789825971,0.6046511627906976,2.8054311714574607,0.10073627844712182,0.21552878179384202
+cibil_score=Low & commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.06157965194109773,0.9154228855721394,2.805419058553387,0.06726907630522089,0.32630522088353414
+cibil_score=High & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07228915662650602,0.9152542372881356,2.80490221642764,0.07898259705488621,0.32630522088353414
+commercial_assets_value=Medium & income_annum=Medium  =>  loan_amount=Medium & luxury_assets_value=Medium,2,0.08734939759036145,0.6098130841121495,2.8032638389647735,0.14323962516733602,0.2175368139223561
+income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,2,0.15595716198125836,0.9191321499013807,2.802415167250332,0.16967871485943775,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & education=Graduate  =>  luxury_assets_value=Low,3,0.09504685408299866,0.919093851132686,2.8022983950861895,0.10341365461847389,0.3279785809906292
+loan_amount=Low & loan_term=High  =>  bank_asset_value=Low & luxury_assets_value=Low,2,0.09571619812583668,0.7586206896551725,2.8019266015941353,0.12617135207496652,0.27074966532797856
+bank_asset_value=Low & commercial_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.09839357429718876,0.9245283018867925,2.801714570017988,0.10642570281124498,0.32998661311914324
+income_annum=Low & loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low,3,0.10642570281124498,0.9244186046511628,2.8013821406670125,0.11512717536813923,0.32998661311914324
+luxury_assets_value=Low & no_of_dependents=1  =>  loan_amount=Low,2,0.05321285140562249,0.9244186046511628,2.8013821406670125,0.05756358768406961,0.32998661311914324
+cibil_score=High & education=Graduate & loan_amount=Low  =>  income_annum=Low,3,0.05287817938420348,0.9186046511627907,2.8008068343616515,0.05756358768406961,0.3279785809906292
+education=Graduate & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.09571619812583668,0.9137380191693291,2.800255591054313,0.10475234270414993,0.32630522088353414
+education=Graduate & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.09504685408299866,0.9131832797427653,2.798555528073213,0.10408299866131192,0.32630522088353414
+education=Not Graduate & income_annum=Low & self_employed=No  =>  loan_amount=Low,3,0.07663989290495314,0.9233870967741934,2.7982562324151012,0.08299866131191433,0.32998661311914324
+loan_term=High & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.05220883534136546,0.9176470588235294,2.7978871548619444,0.05689424364123159,0.3279785809906292
+luxury_assets_value=Low & self_employed=No  =>  commercial_assets_value=Low & loan_amount=Low,2,0.10207496653279786,0.6039603960396039,2.7978816486299793,0.16900937081659972,0.21586345381526104
+bank_asset_value=Low & loan_term=Low  =>  commercial_assets_value=Low & loan_amount=Low,2,0.06224899598393574,0.6038961038961039,2.7975838115373,0.10307898259705489,0.21586345381526104
+bank_asset_value=Low & cibil_score=High & commercial_assets_value=Low  =>  luxury_assets_value=Low,3,0.07061579651941098,0.9173913043478261,2.7971073646850044,0.07697456492637215,0.3279785809906292
+loan_amount=Low & loan_term=Medium  =>  income_annum=Low & residential_assets_value=Low,2,0.05990629183400268,0.6026936026936027,2.796348578957275,0.09939759036144578,0.21552878179384202
+income_annum=Low & luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.14390896921017404,0.9227467811158799,2.79631580321932,0.15595716198125836,0.32998661311914324
+bank_asset_value=Low & education=Not Graduate & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.0997322623828648,0.916923076923077,2.795679748822606,0.10876840696117805,0.3279785809906292
+income_annum=Low & loan_term=Low  =>  luxury_assets_value=Low,2,0.09571619812583668,0.9166666666666666,2.794897959183673,0.10441767068273092,0.3279785809906292
+commercial_assets_value=Low & education=Graduate & income_annum=Low  =>  bank_asset_value=Low,3,0.09705488621151272,0.9119496855345912,2.79477503628447,0.10642570281124498,0.32630522088353414
+income_annum=Low & residential_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.1000669344042838,0.9115853658536586,2.793658536585366,0.10977242302543508,0.32630522088353414
+cibil_score=Medium & loan_amount=Low  =>  income_annum=Low & residential_assets_value=Low,2,0.0642570281124498,0.6018808777429466,2.792577737105473,0.10676037483266398,0.21552878179384202
+education=Not Graduate & loan_term=Low & luxury_assets_value=Low  =>  income_annum=Low,3,0.050870147255689425,0.9156626506024096,2.7918367346938773,0.05555555555555555,0.3279785809906292
+education=Not Graduate & loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.07597054886211513,0.9153225806451611,2.79079986833443,0.08299866131191433,0.3279785809906292
+luxury_assets_value=Low  =>  income_annum=Low,1,0.3002008032128514,0.9153061224489795,2.7907496876301536,0.3279785809906292,0.3279785809906292
+income_annum=Low  =>  luxury_assets_value=Low,1,0.3002008032128514,0.9153061224489795,2.7907496876301536,0.3279785809906292,0.3279785809906292
+cibil_score=Medium & commercial_assets_value=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.06124497991967871,0.9104477611940298,2.7901722158438576,0.06726907630522089,0.32630522088353414
+income_annum=Low & loan_term=Medium  =>  loan_amount=Low,2,0.0893574297188755,0.9206896551724137,2.7900818353500734,0.09705488621151272,0.32998661311914324
+education=Graduate & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.07931726907630522,0.915057915057915,2.789992908360255,0.08668005354752342,0.3279785809906292
+cibil_score=High & loan_amount=Low  =>  income_annum=Low,2,0.10809906291834002,0.9150141643059491,2.7898595132103834,0.1181392235609103,0.3279785809906292
+loan_amount=Low & self_employed=Yes  =>  income_annum=Low & luxury_assets_value=Low,2,0.13621151271753681,0.8374485596707819,2.789627978033775,0.16265060240963855,0.3002008032128514
+cibil_score=High & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.10040160642570281,0.9202453987730062,2.7887355492228627,0.10910307898259705,0.32998661311914324
+education=Not Graduate & income_annum=Low  =>  loan_amount=Low,2,0.15428380187416332,0.9201596806387226,2.7884757867631875,0.1676706827309237,0.32998661311914324
+commercial_assets_value=Low & loan_term=High & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.07095046854082998,0.909871244635193,2.7884054143281607,0.07797858099062918,0.32630522088353414
+cibil_score=Medium & loan_amount=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.0893574297188755,0.8369905956112853,2.788102452270368,0.10676037483266398,0.3002008032128514
+bank_asset_value=Low & cibil_score=Low & commercial_assets_value=Low  =>  loan_amount=Low,3,0.06157965194109773,0.92,2.7879918864097366,0.06693440428380187,0.32998661311914324
+bank_asset_value=Low & education=Graduate  =>  commercial_assets_value=Low & loan_amount=Low,2,0.09605087014725569,0.6016771488469602,2.7873043732631273,0.15963855421686746,0.21586345381526104
+education=Not Graduate & loan_amount=Low & loan_term=High  =>  income_annum=Low,3,0.06057563587684069,0.914141414141414,2.7871985157699437,0.06626506024096386,0.3279785809906292
+education=Graduate & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.09404283801874164,0.9093851132686084,2.786915608663181,0.10341365461847389,0.32630522088353414
+cibil_score=Medium & income_annum=Low  =>  luxury_assets_value=Low,2,0.09605087014725569,0.9140127388535032,2.78680618744313,0.10508701472556894,0.3279785809906292
+loan_amount=Low & no_of_dependents=0  =>  luxury_assets_value=Low,2,0.05321285140562249,0.9137931034482759,2.7861365235749473,0.05823293172690763,0.3279785809906292
+loan_amount=Low & no_of_dependents=0  =>  income_annum=Low,2,0.05321285140562249,0.9137931034482759,2.7861365235749473,0.05823293172690763,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.0967202141900937,0.9088050314465409,2.785137880986938,0.10642570281124498,0.32630522088353414
+loan_amount=Low & residential_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.09939759036144578,0.908256880733945,2.7834580098800283,0.10943775100401607,0.32630522088353414
+bank_asset_value=Low & education=Not Graduate  =>  loan_amount=Low & luxury_assets_value=Low,2,0.13420348058902276,0.8052208835341366,2.7815028901734107,0.16666666666666666,0.2894912985274431
+commercial_assets_value=Low & income_annum=Low & loan_term=High  =>  bank_asset_value=Low,3,0.07228915662650602,0.9075630252100839,2.7813316095669034,0.07965194109772424,0.32630522088353414
+commercial_assets_value=Low & luxury_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.09839357429718876,0.9074074074074074,2.780854700854701,0.10843373493975904,0.32630522088353414
+education=Not Graduate & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.07597054886211513,0.9116465863453815,2.779591836734694,0.08333333333333333,0.3279785809906292
+cibil_score=High & education=Not Graduate & loan_amount=Low  =>  income_annum=Low,3,0.055220883534136546,0.9116022099447514,2.7794565339948134,0.06057563587684069,0.3279785809906292
+education=Not Graduate & income_annum=Low & self_employed=Yes  =>  loan_amount=Low,3,0.07764390896921017,0.91699604743083,2.7788886305510343,0.08467202141900937,0.32998661311914324
+income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,2,0.14424364123159303,0.9112050739957716,2.7782456745911888,0.15829986613119143,0.3279785809906292
+cibil_score=High & income_annum=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07429718875502007,0.9061224489795916,2.776916797488225,0.0819946452476573,0.32630522088353414
+cibil_score=Low & loan_amount=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06124497991967871,0.9059405940594061,2.7763594821020567,0.06760374832663989,0.32630522088353414
+education=Graduate & income_annum=Low & luxury_assets_value=Low  =>  loan_amount=Low,3,0.13520749665327977,0.9160997732426303,2.776172537980709,0.14759036144578314,0.32998661311914324
+education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low,2,0.15261044176706828,0.9101796407185629,2.7751191494561898,0.1676706827309237,0.3279785809906292
+education=Not Graduate & income_annum=Low  =>  luxury_assets_value=Low,2,0.15261044176706828,0.9101796407185629,2.7751191494561898,0.1676706827309237,0.3279785809906292
+cibil_score=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06091030789825971,0.9054726368159204,2.7749253731343284,0.06726907630522089,0.32630522088353414
+income_annum=Low & loan_term=High  =>  luxury_assets_value=Low,2,0.11512717536813923,0.91005291005291,2.7747327502429537,0.12650602409638553,0.3279785809906292
+loan_amount=Low & self_employed=No  =>  income_annum=Low,2,0.15227576974564927,0.91,2.7745714285714285,0.16733601070950468,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.07095046854082998,0.909871244635193,2.774178856091792,0.07797858099062918,0.3279785809906292
+bank_asset_value=Low & commercial_assets_value=Medium & income_annum=Low  =>  luxury_assets_value=Low,3,0.07095046854082998,0.909871244635193,2.774178856091792,0.07797858099062918,0.3279785809906292
+income_annum=Low & self_employed=Yes  =>  loan_amount=Low,2,0.14491298527443106,0.9154334038054969,2.7741531547371445,0.15829986613119143,0.32998661311914324
+commercial_assets_value=Low & education=Not Graduate & loan_amount=Low  =>  bank_asset_value=Low,3,0.09906291834002677,0.9051987767584098,2.7740860973888495,0.10943775100401607,0.32630522088353414
+commercial_assets_value=Medium & income_annum=Low & loan_amount=Low  =>  luxury_assets_value=Low,3,0.08065595716198126,0.909433962264151,2.772845591066615,0.08868808567603749,0.3279785809906292
+cibil_score=High & loan_amount=Low & self_employed=Yes  =>  income_annum=Low,3,0.0535475234270415,0.9090909090909091,2.7717996289424858,0.058902275769745646,0.3279785809906292
+education=Not Graduate & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.07663989290495314,0.9087301587301588,2.7706997084548104,0.08433734939759036,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low,2,0.19511378848728247,0.9038759689922481,2.770032200357782,0.21586345381526104,0.32630522088353414
+cibil_score=High & income_annum=Medium  =>  loan_amount=Medium & luxury_assets_value=Medium,2,0.0639223560910308,0.6025236593059937,2.76975491385586,0.10609103078982597,0.2175368139223561
+cibil_score=High & commercial_assets_value=Low & income_annum=Low  =>  bank_asset_value=Low,3,0.07228915662650602,0.9037656903765691,2.769694238815578,0.07998661311914324,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.07295850066934405,0.9083333333333334,2.7694897959183673,0.08032128514056225,0.3279785809906292
+education=Graduate & income_annum=Low & self_employed=Yes  =>  loan_amount=Low,3,0.06726907630522089,0.9136363636363637,2.768707357551171,0.07362784471218206,0.32998661311914324
+cibil_score=Low & education=Not Graduate & loan_amount=Low  =>  income_annum=Low,3,0.05254350736278447,0.9075144508670521,2.7669930399905627,0.05789825970548862,0.3279785809906292
+luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,2,0.14424364123159303,0.9073684210526315,2.7665477980665947,0.15896921017402946,0.3279785809906292
+bank_asset_value=Low & self_employed=Yes  =>  loan_amount=Low & luxury_assets_value=Low,2,0.1251673360107095,0.8008565310492506,2.766426953497296,0.15629183400267738,0.2894912985274431
+commercial_assets_value=Low & education=Graduate & loan_amount=Low  =>  bank_asset_value=Low,3,0.09605087014725569,0.9025157232704403,2.7658635703918724,0.10642570281124498,0.32630522088353414
+cibil_score=High & income_annum=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.05555555555555555,0.907103825136612,2.765741050518568,0.06124497991967871,0.3279785809906292
+bank_asset_value=Low  =>  income_annum=Low & loan_amount=Low & luxury_assets_value=Low,1,0.25267737617135205,0.7743589743589743,2.764378274055693,0.32630522088353414,0.28012048192771083
+income_annum=Low & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.25267737617135205,0.9020310633213857,2.7643782740556926,0.28012048192771083,0.32630522088353414
+cibil_score=Medium & commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.06157965194109773,0.9019607843137255,2.7641628959276017,0.06827309236947791,0.32630522088353414
+bank_asset_value=High & income_annum=High  =>  loan_amount=High & luxury_assets_value=High,2,0.17336010709504684,0.7066848567530696,2.763840774840539,0.24531459170013387,0.2556894243641232
+loan_amount=High & luxury_assets_value=High  =>  bank_asset_value=High & income_annum=High,2,0.17336010709504684,0.6780104712041884,2.763840774840539,0.2556894243641232,0.24531459170013387
+cibil_score=High & education=Not Graduate & income_annum=Low  =>  loan_amount=Low,3,0.055220883534136546,0.9116022099447514,2.7625430053903823,0.06057563587684069,0.32998661311914324
+bank_asset_value=Low & cibil_score=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06124497991967871,0.9059405940594061,2.762194382703577,0.06760374832663989,0.3279785809906292
+education=Not Graduate & loan_amount=Low  =>  income_annum=Low,2,0.15428380187416332,0.9056974459724951,2.761453029148791,0.17034805890227578,0.3279785809906292
+bank_asset_value=Low & loan_amount=Low & residential_assets_value=Medium  =>  luxury_assets_value=Low,3,0.0642570281124498,0.9056603773584906,2.7613400077011936,0.07095046854082998,0.3279785809906292
+cibil_score=Medium & income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.08500669344042838,0.900709219858156,2.760327332242226,0.09437751004016064,0.32630522088353414
+cibil_score=High & education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.050870147255689425,0.9101796407185628,2.7582320146724806,0.055890227576974566,0.32998661311914324
+loan_amount=Low & loan_term=High & self_employed=No  =>  income_annum=Low,3,0.060240963855421686,0.9045226130653267,2.757870987591016,0.06659973226238286,0.3279785809906292
+income_annum=High & loan_amount=High  =>  bank_asset_value=High & luxury_assets_value=High,2,0.17336010709504684,0.6450809464508095,2.7575134019957352,0.26874163319946454,0.23393574297188754
+bank_asset_value=High & luxury_assets_value=High  =>  income_annum=High & loan_amount=High,2,0.17336010709504684,0.7410586552217453,2.7575134019957344,0.23393574297188754,0.26874163319946454
+bank_asset_value=Low & commercial_assets_value=Low & loan_term=High  =>  loan_amount=Low,3,0.07095046854082998,0.909871244635193,2.7572974431743984,0.07797858099062918,0.32998661311914324
+cibil_score=Medium & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.08400267737617136,0.899641577060932,2.7570554177005793,0.09337349397590361,0.32630522088353414
+bank_asset_value=Low & income_annum=Low & residential_assets_value=Medium  =>  luxury_assets_value=Low,3,0.06927710843373494,0.9039301310043668,2.75606452187862,0.07663989290495314,0.3279785809906292
+loan_amount=Low & loan_term=High & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07463186077643909,0.8991935483870966,2.7556823821339944,0.08299866131191433,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & self_employed=No  =>  bank_asset_value=Low,3,0.09839357429718876,0.8990825688073395,2.7553422724064927,0.10943775100401607,0.32630522088353414
+income_annum=Low & loan_term=High & self_employed=Yes  =>  loan_amount=Low,3,0.0535475234270415,0.9090909090909091,2.7549326940807672,0.058902275769745646,0.32998661311914324
+commercial_assets_value=Low & education=Graduate & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.09504685408299866,0.8987341772151899,2.75427458617332,0.10575635876840696,0.32630522088353414
+cibil_score=High & income_annum=Low  =>  luxury_assets_value=Low,2,0.10910307898259705,0.9030470914127424,2.7533721521849737,0.12081659973226239,0.3279785809906292
+education=Graduate & luxury_assets_value=Low & self_employed=Yes  =>  income_annum=Low,3,0.06827309236947791,0.9026548672566371,2.7521762687375833,0.07563587684069611,0.3279785809906292
+loan_amount=Low & loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.07898259705488621,0.8973384030418251,2.749997075168178,0.08801874163319946,0.32630522088353414
+loan_amount=Low & loan_term=High  =>  income_annum=Low,2,0.11378848728246319,0.9018567639257296,2.749742867969469,0.12617135207496652,0.3279785809906292
+cibil_score=Low & loan_amount=Low  =>  income_annum=Low,2,0.09471218206157965,0.9012738853503185,2.747965683088522,0.10508701472556894,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium  =>  income_annum=Low & loan_amount=Low,2,0.07898259705488621,0.8166089965397924,2.7477789207893015,0.0967202141900937,0.2971887550200803
+cibil_score=Low & luxury_assets_value=Low  =>  bank_asset_value=Low & loan_amount=Low,2,0.08032128514056225,0.7430340557275542,2.7477546516261535,0.10809906291834002,0.27041499330655955
+cibil_score=High & education=Graduate & loan_amount=Low  =>  luxury_assets_value=Low,3,0.05187416331994645,0.9011627906976745,2.747626957759848,0.05756358768406961,0.3279785809906292
+income_annum=Low & loan_term=High & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.07530120481927711,0.8964143426294822,2.7471651854121975,0.08400267737617136,0.32630522088353414
+bank_asset_value=Low & cibil_score=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06091030789825971,0.9009900990099011,2.7471004243281474,0.06760374832663989,0.3279785809906292
+loan_amount=Low & loan_term=Low  =>  income_annum=Low,2,0.09404283801874164,0.9006410256410257,2.7460361067503922,0.10441767068273092,0.3279785809906292
+loan_amount=Low  =>  income_annum=Low,1,0.2971887550200803,0.9006085192697768,2.74593699548785,0.32998661311914324,0.3279785809906292
+income_annum=Low  =>  loan_amount=Low,1,0.2971887550200803,0.9061224489795916,2.7459369954878494,0.3279785809906292,0.32998661311914324
+bank_asset_value=Low & cibil_score=Low & residential_assets_value=Low  =>  loan_amount=Low,3,0.06124497991967871,0.9059405940594061,2.7453858976161314,0.06760374832663989,0.32998661311914324
+cibil_score=High & commercial_assets_value=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.07195448460508702,0.8958333333333335,2.7453846153846158,0.08032128514056225,0.32630522088353414
+bank_asset_value=Low & cibil_score=Medium  =>  loan_amount=Low & luxury_assets_value=Low,2,0.08400267737617136,0.7943037974683544,2.7437916148386625,0.10575635876840696,0.2894912985274431
+income_annum=High & loan_term=Medium  =>  loan_amount=High & luxury_assets_value=High,2,0.06760374832663989,0.7013888888888888,2.7431282722513086,0.0963855421686747,0.2556894243641232
+cibil_score=Medium & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.050870147255689425,0.8994082840236687,2.742277502717063,0.056559571619812586,0.3279785809906292
+cibil_score=Medium & income_annum=High  =>  loan_amount=High & luxury_assets_value=High,2,0.0823293172690763,0.7008547008547008,2.741039065646395,0.11746987951807229,0.2556894243641232
+loan_amount=Low & loan_term=Medium  =>  income_annum=Low,2,0.0893574297188755,0.898989898989899,2.7410018552875695,0.09939759036144578,0.3279785809906292
+cibil_score=High & income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.0535475234270415,0.898876404494382,2.7406558128869523,0.059571619812583666,0.3279785809906292
+loan_amount=Low & loan_term=High & self_employed=Yes  =>  income_annum=Low,3,0.0535475234270415,0.898876404494382,2.7406558128869523,0.059571619812583666,0.3279785809906292
+commercial_assets_value=Low & loan_amount=Low & loan_term=Low  =>  bank_asset_value=Low,3,0.06224899598393574,0.8942307692307692,2.740473372781065,0.06961178045515395,0.32630522088353414
+commercial_assets_value=Low & loan_term=High & residential_assets_value=Low  =>  income_annum=Low,3,0.06224899598393574,0.8985507246376812,2.739662821650399,0.06927710843373494,0.3279785809906292
+education=Not Graduate & income_annum=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.07597054886211513,0.8972332015810277,2.7356457207388885,0.08467202141900937,0.3279785809906292
+cibil_score=High & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.09170013386880857,0.8925081433224755,2.735194186920571,0.10274431057563588,0.32630522088353414
+education=Graduate & loan_amount=Low & self_employed=No  =>  income_annum=Low,3,0.07563587684069611,0.896825396825397,2.7344023323615163,0.08433734939759036,0.3279785809906292
+bank_asset_value=Low & loan_term=Medium  =>  income_annum=Low & luxury_assets_value=Low,2,0.07931726907630522,0.8200692041522492,2.731735542928562,0.0967202141900937,0.3002008032128514
+education=Not Graduate & luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.07597054886211513,0.9007936507936509,2.729788467110983,0.08433734939759036,0.32998661311914324
+education=Graduate & loan_amount=Low  =>  income_annum=Low,2,0.142904953145917,0.8951781970649896,2.729380053908356,0.15963855421686746,0.3279785809906292
+income_annum=Low & loan_term=Low  =>  loan_amount=Low,2,0.09404283801874164,0.9006410256410257,2.7293259478857856,0.10441767068273092,0.32998661311914324
+education=Not Graduate & income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.1358768406961178,0.8903508771929823,2.7285829959514167,0.15261044176706828,0.32630522088353414
+education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low,2,0.15093708165997322,0.9001996007984031,2.727988242581773,0.1676706827309237,0.32998661311914324
+bank_asset_value=Low & commercial_assets_value=Medium & loan_amount=Low  =>  luxury_assets_value=Low,3,0.06526104417670683,0.8944954128440367,2.7272982587530423,0.07295850066934405,0.3279785809906292
+income_annum=High & residential_assets_value=High  =>  bank_asset_value=High & luxury_assets_value=High,2,0.13085676037483265,0.6378466557911908,2.7265891380601976,0.20515394912985274,0.23393574297188754
+education=Not Graduate & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.0749665327978581,0.8995983935742972,2.7261663286004056,0.08333333333333333,0.32998661311914324
+income_annum=Low & loan_term=High  =>  loan_amount=Low,2,0.11378848728246319,0.8994708994708994,2.7257799671592773,0.12650602409638553,0.32998661311914324
+bank_asset_value=Low & loan_term=Low  =>  loan_amount=Low & luxury_assets_value=Low,2,0.08132530120481928,0.788961038961039,2.72533593574056,0.10307898259705489,0.2894912985274431
+education=Not Graduate & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.13420348058902276,0.8891352549889137,2.7248575814429477,0.15093708165997322,0.32630522088353414
+cibil_score=Medium & loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,3,0.05053547523427041,0.893491124260355,2.724236203357082,0.056559571619812586,0.3279785809906292
+cibil_score=High & income_annum=Low & self_employed=Yes  =>  loan_amount=Low,3,0.0535475234270415,0.898876404494382,2.7239783941472755,0.059571619812583666,0.32998661311914324
+education=Graduate & loan_amount=Low & self_employed=Yes  =>  income_annum=Low,3,0.06726907630522089,0.8933333333333332,2.7237551020408155,0.07530120481927711,0.3279785809906292
+loan_amount=Low & no_of_dependents=1  =>  luxury_assets_value=Low,2,0.05321285140562249,0.8932584269662921,2.723526714056409,0.059571619812583666,0.3279785809906292
+bank_asset_value=Low & education=Not Graduate  =>  income_annum=Low & loan_amount=Low,2,0.1348728246318608,0.8092369477911647,2.7229729729729732,0.16666666666666666,0.2971887550200803
+education=Graduate & income_annum=High  =>  bank_asset_value=High & luxury_assets_value=High,2,0.10910307898259705,0.63671875,2.721767703862661,0.1713520749665328,0.23393574297188754
+cibil_score=Medium & income_annum=Low  =>  loan_amount=Low,2,0.09437751004016064,0.8980891719745223,2.7215927442797896,0.10508701472556894,0.32998661311914324
+income_annum=Low & loan_term=Medium & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.07931726907630522,0.8876404494382022,2.7202765773552287,0.0893574297188755,0.32630522088353414
+bank_asset_value=Low & cibil_score=High  =>  loan_amount=Low & luxury_assets_value=Low,2,0.09170013386880857,0.7873563218390804,2.7197927048036674,0.11646586345381527,0.2894912985274431
+income_annum=Low & self_employed=No  =>  loan_amount=Low,2,0.15227576974564927,0.8974358974358975,2.719613044156655,0.16967871485943775,0.32998661311914324
+cibil_score=Medium & luxury_assets_value=Low  =>  loan_amount=Low,2,0.09337349397590361,0.8971061093247589,2.7186136457022103,0.10408299866131192,0.32998661311914324
+cibil_score=High & loan_amount=High & luxury_assets_value=High  =>  income_annum=High,3,0.07061579651941098,0.9094827586206897,2.7175344827586208,0.07764390896921017,0.33467202141900937
+loan_amount=Low & self_employed=Yes  =>  income_annum=Low,2,0.14491298527443106,0.8909465020576132,2.7164777021919875,0.16265060240963855,0.3279785809906292
+loan_amount=Low & luxury_assets_value=Low & self_employed=Yes  =>  bank_asset_value=Low,3,0.1251673360107095,0.8862559241706162,2.716033539919796,0.14123159303882196,0.32630522088353414
+bank_asset_value=Low & education=Not Graduate  =>  income_annum=Low & luxury_assets_value=Low,2,0.1358768406961178,0.8152610441767069,2.7157190635451505,0.16666666666666666,0.3002008032128514
+cibil_score=Medium & commercial_assets_value=Low & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.051539491298527446,0.8901734104046243,2.714120561519405,0.05789825970548862,0.3279785809906292
+loan_amount=High & luxury_assets_value=High & residential_assets_value=High  =>  income_annum=High,3,0.14223560910307897,0.9081196581196581,2.7134615384615386,0.1566265060240964,0.33467202141900937
+commercial_assets_value=Medium & luxury_assets_value=Low & residential_assets_value=Medium  =>  income_annum=Low,3,0.05120481927710843,0.8895348837209303,2.712173706691979,0.05756358768406961,0.3279785809906292
+income_annum=High & residential_assets_value=High  =>  loan_amount=High & luxury_assets_value=High,2,0.14223560910307897,0.6933115823817292,2.71153796879137,0.20515394912985274,0.2556894243641232
+cibil_score=High & income_annum=Low  =>  loan_amount=Low,2,0.10809906291834002,0.8947368421052632,2.711433756805808,0.12081659973226239,0.32998661311914324
+bank_asset_value=High & luxury_assets_value=High & residential_assets_value=High  =>  income_annum=High,3,0.13085676037483265,0.9071925754060325,2.710691415313225,0.14424364123159303,0.33467202141900937
+bank_asset_value=High & loan_amount=High & luxury_assets_value=High  =>  income_annum=High,3,0.17336010709504684,0.9071803852889667,2.7106549912434326,0.19109772423025434,0.33467202141900937
+loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,2,0.2560240963855422,0.8843930635838152,2.7103245887060923,0.2894912985274431,0.32630522088353414
+bank_asset_value=Low  =>  loan_amount=Low & luxury_assets_value=Low,1,0.2560240963855422,0.7846153846153847,2.710324588706092,0.32630522088353414,0.2894912985274431
+education=Not Graduate & loan_amount=Low & self_employed=Yes  =>  income_annum=Low,3,0.07764390896921017,0.8888888888888887,2.7102040816326523,0.08734939759036145,0.3279785809906292
+loan_term=High & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.050870147255689425,0.8941176470588236,2.7095573320606134,0.05689424364123159,0.32998661311914324
+cibil_score=Medium & income_annum=Low & self_employed=No  =>  loan_amount=Low,3,0.050870147255689425,0.8941176470588236,2.7095573320606134,0.05689424364123159,0.32998661311914324
+bank_asset_value=Low & loan_term=Low  =>  income_annum=Low & loan_amount=Low,2,0.08299866131191433,0.8051948051948052,2.70937170937171,0.10307898259705489,0.2971887550200803
+commercial_assets_value=Low & loan_term=High & residential_assets_value=Low  =>  bank_asset_value=Low,3,0.06124497991967871,0.8840579710144928,2.7092976588628765,0.06927710843373494,0.32630522088353414
+bank_asset_value=Low & self_employed=Yes  =>  income_annum=Low & loan_amount=Low,2,0.12583668005354753,0.8051391862955033,2.7091845592916264,0.15629183400267738,0.2971887550200803
+cibil_score=Low & loan_amount=Low  =>  luxury_assets_value=Low,2,0.09337349397590361,0.8885350318471338,2.7091251787339137,0.10508701472556894,0.3279785809906292
+bank_asset_value=Low & cibil_score=High  =>  income_annum=Low & luxury_assets_value=Low,2,0.09471218206157965,0.8132183908045977,2.7089147733825394,0.11646586345381527,0.3002008032128514
+income_annum=Low & loan_amount=Low & loan_term=Medium  =>  bank_asset_value=Low,3,0.07898259705488621,0.8838951310861424,2.708798617113224,0.0893574297188755,0.32630522088353414
+cibil_score=Low & education=Not Graduate & luxury_assets_value=Low  =>  loan_amount=Low,3,0.0535475234270415,0.8938547486033519,2.708760637755391,0.05990629183400268,0.32998661311914324
+bank_asset_value=High & loan_term=Low & luxury_assets_value=High  =>  income_annum=High,3,0.06492637215528782,0.9065420560747663,2.708747663551402,0.07161981258366801,0.33467202141900937
+commercial_assets_value=Low & loan_term=High & residential_assets_value=Low  =>  loan_amount=Low,3,0.06191432396251673,0.893719806763285,2.708351706499691,0.06927710843373494,0.32998661311914324
+education=Graduate & loan_amount=Low & loan_term=High  =>  income_annum=Low,3,0.05321285140562249,0.888268156424581,2.7083114810169877,0.05990629183400268,0.3279785809906292
+commercial_assets_value=Medium & luxury_assets_value=Low & self_employed=No  =>  income_annum=Low,3,0.05053547523427041,0.888235294117647,2.7082112845138053,0.05689424364123159,0.3279785809906292
+loan_amount=Low & loan_term=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.08132530120481928,0.8836363636363637,2.7080055944055945,0.09203480589022758,0.32630522088353414
+income_annum=Low & no_of_dependents=4  =>  loan_amount=Low,2,0.05053547523427041,0.893491124260355,2.7076587011054167,0.056559571619812586,0.32998661311914324
+cibil_score=Medium & luxury_assets_value=Low & self_employed=No  =>  loan_amount=Low,3,0.05053547523427041,0.893491124260355,2.7076587011054167,0.056559571619812586,0.32998661311914324
+income_annum=Low & loan_amount=Low & self_employed=No  =>  bank_asset_value=Low,3,0.13453815261044177,0.8835164835164835,2.7076382079459003,0.15227576974564927,0.32630522088353414
+commercial_assets_value=Low & loan_amount=Low & loan_term=High  =>  bank_asset_value=Low,3,0.07095046854082998,0.8833333333333332,2.7070769230769227,0.08032128514056225,0.32630522088353414
+luxury_assets_value=Low & no_of_dependents=0  =>  loan_amount=Low,2,0.05321285140562249,0.8932584269662921,2.706953529183855,0.059571619812583666,0.32998661311914324
+income_annum=Low & loan_amount=Low & residential_assets_value=Medium  =>  luxury_assets_value=Low,3,0.07931726907630522,0.8876404494382022,2.7063976152258653,0.0893574297188755,0.3279785809906292
+luxury_assets_value=Low & no_of_dependents=0  =>  income_annum=Low,2,0.05287817938420348,0.8876404494382022,2.7063976152258653,0.059571619812583666,0.3279785809906292
+commercial_assets_value=Medium & luxury_assets_value=Low  =>  income_annum=Low,2,0.09504685408299866,0.8875,2.705969387755102,0.107095046854083,0.3279785809906292
+loan_amount=Low & luxury_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.13085676037483265,0.8826185101580133,2.7048862649765577,0.14825970548862116,0.32630522088353414
+income_annum=Low & loan_amount=Low & loan_term=Low  =>  bank_asset_value=Low,3,0.08299866131191433,0.8825622775800713,2.70471393375308,0.09404283801874164,0.32630522088353414
+bank_asset_value=Low & cibil_score=Medium  =>  income_annum=Low & loan_amount=Low,2,0.08500669344042838,0.8037974683544303,2.704669859733151,0.10575635876840696,0.2971887550200803
+loan_term=Medium & luxury_assets_value=Low  =>  income_annum=Low,2,0.0893574297188755,0.8870431893687708,2.70457658146315,0.10073627844712182,0.3279785809906292
+income_annum=Low & loan_term=High & self_employed=Yes  =>  luxury_assets_value=Low,3,0.05220883534136546,0.8863636363636364,2.7025046382189237,0.058902275769745646,0.3279785809906292
+education=Not Graduate & loan_amount=Low  =>  luxury_assets_value=Low,2,0.15093708165997322,0.8860510805500981,2.7015516619221356,0.17034805890227578,0.3279785809906292
+education=Graduate & income_annum=Low  =>  loan_amount=Low,2,0.142904953145917,0.8914405010438413,2.7014444392687604,0.16030789825970548,0.32998661311914324
+education=Not Graduate & income_annum=Low & loan_term=High  =>  luxury_assets_value=Low,3,0.0572289156626506,0.8860103626943006,2.7014275140107857,0.0645917001338688,0.3279785809906292
+loan_amount=Low & self_employed=No  =>  luxury_assets_value=Low,2,0.14825970548862116,0.8860000000000001,2.7013959183673473,0.16733601070950468,0.3279785809906292
+income_annum=Low & loan_term=High & self_employed=No  =>  loan_amount=Low,3,0.060240963855421686,0.8910891089108912,2.7003795714257026,0.06760374832663989,0.32998661311914324
+loan_amount=Low & loan_term=Medium  =>  luxury_assets_value=Low,2,0.08801874163319946,0.8855218855218855,2.699938157081014,0.09939759036144578,0.3279785809906292
+commercial_assets_value=High & loan_amount=High & luxury_assets_value=High  =>  income_annum=High,3,0.14089692101740295,0.9034334763948498,2.6994592274678113,0.15595716198125836,0.33467202141900937
+cibil_score=High & income_annum=Low & self_employed=No  =>  loan_amount=Low,3,0.054551539491298526,0.8907103825136612,2.6992318691184782,0.06124497991967871,0.32998661311914324
+cibil_score=Low & income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.08366800535475234,0.8802816901408451,2.697724810400867,0.09504685408299866,0.32630522088353414
+bank_asset_value=Low & cibil_score=High  =>  income_annum=Low & loan_amount=Low,2,0.09337349397590361,0.8017241379310345,2.6976933830382106,0.11646586345381527,0.2971887550200803
+cibil_score=High & luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,3,0.051539491298527446,0.8901734104046243,2.6976046148975836,0.05789825970548862,0.32998661311914324
+cibil_score=Medium & commercial_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.05120481927710843,0.884393063583815,2.696496402029019,0.05789825970548862,0.3279785809906292
+commercial_assets_value=Low & loan_term=High & residential_assets_value=Low  =>  luxury_assets_value=Low,3,0.06124497991967871,0.8840579710144928,2.69547471162378,0.06927710843373494,0.3279785809906292
+cibil_score=Medium & loan_amount=Low  =>  income_annum=Low,2,0.09437751004016064,0.8840125391849529,2.695336190902693,0.10676037483266398,0.3279785809906292
+education=Graduate & loan_amount=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.12182061579651941,0.8792270531400966,2.6944927536231886,0.13855421686746988,0.32630522088353414
+luxury_assets_value=Low & residential_assets_value=Medium & self_employed=No  =>  income_annum=Low,3,0.050870147255689425,0.8837209302325582,2.6944470811580445,0.05756358768406961,0.3279785809906292
+bank_asset_value=Low & loan_term=Low  =>  income_annum=Low & luxury_assets_value=Low,2,0.08333333333333333,0.8084415584415584,2.6930026495243884,0.10307898259705489,0.3002008032128514
+cibil_score=High & commercial_assets_value=Low & residential_assets_value=Low  =>  income_annum=Low,3,0.06325301204819277,0.883177570093458,2.6927903871829106,0.07161981258366801,0.3279785809906292
+luxury_assets_value=Low & self_employed=Yes  =>  loan_amount=Low,2,0.14123159303882196,0.888421052631579,2.692294224404826,0.15896921017402946,0.32998661311914324
+education=Graduate & loan_amount=High & luxury_assets_value=High  =>  income_annum=High,3,0.11546184738955824,0.9007832898172322,2.69154046997389,0.1281793842034806,0.33467202141900937
+education=Graduate & income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low,3,0.12550200803212852,0.8782201405152225,2.6914069537020358,0.142904953145917,0.32630522088353414
+cibil_score=Low & education=Not Graduate & luxury_assets_value=Low  =>  income_annum=Low,3,0.05287817938420348,0.88268156424581,2.691278075476,0.05990629183400268,0.3279785809906292
+cibil_score=Medium & income_annum=Low & luxury_assets_value=Low  =>  bank_asset_value=Low,3,0.08433734939759036,0.8780487804878048,2.690881801125703,0.09605087014725569,0.32630522088353414
+bank_asset_value=Low & self_employed=Yes  =>  income_annum=Low & luxury_assets_value=Low,2,0.12617135207496652,0.8072805139186294,2.6891350898426585,0.15629183400267738,0.3002008032128514
+cibil_score=High & luxury_assets_value=Low  =>  loan_amount=Low,2,0.10274431057563588,0.8872832369942196,2.6888461583557084,0.11579651941097724,0.32998661311914324
+loan_term=Low & luxury_assets_value=Low  =>  loan_amount=Low,2,0.09203480589022758,0.8870967741935484,2.6882810966433293,0.1037483266398929,0.32998661311914324
+loan_amount=Low & loan_term=Low  =>  luxury_assets_value=Low,2,0.09203480589022758,0.8814102564102564,2.687401883830455,0.10441767068273092,0.3279785809906292
+loan_term=High & luxury_assets_value=Low  =>  loan_amount=Low,2,0.10943775100401607,0.8861788617886179,2.6854994310592195,0.12349397590361445,0.32998661311914324
+income_annum=High & self_employed=Yes  =>  loan_amount=High & luxury_assets_value=High,2,0.11880856760374833,0.6866537717601547,2.6854993063080395,0.17302543507362783,0.2556894243641232
+income_annum=Low & loan_amount=Low  =>  bank_asset_value=Low,2,0.2603748326639893,0.8761261261261263,2.6849896049896054,0.2971887550200803,0.32630522088353414
+bank_asset_value=Low  =>  income_annum=Low & loan_amount=Low,1,0.2603748326639893,0.7979487179487179,2.684989604989605,0.32630522088353414,0.2971887550200803
+income_annum=Low & luxury_assets_value=Low & self_employed=No  =>  bank_asset_value=Low,3,0.13654618473895583,0.8755364806866953,2.683182568504457,0.15595716198125836,0.32630522088353414
+education=Graduate & loan_amount=Low & self_employed=Yes  =>  luxury_assets_value=Low,3,0.06626506024096386,0.88,2.683102040816326,0.07530120481927711,0.3279785809906292

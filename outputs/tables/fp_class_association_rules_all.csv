@@ -1,0 +1,352 @@
+﻿consequent_class,rule,antecedent_len,support,confidence,lift,antecedent support,consequent support
+Rejected,cibil_score=Low & loan_term=High  =>  loan_status=Rejected,2,0.12349397590361445,1.0,2.646589902568645,0.12349397590361445,0.37784471218206156
+Rejected,cibil_score=Low & loan_term=Medium  =>  loan_status=Rejected,2,0.10274431057563588,1.0,2.646589902568645,0.10274431057563588,0.37784471218206156
+Rejected,cibil_score=Low & loan_term=High & self_employed=No  =>  loan_status=Rejected,3,0.06626506024096386,1.0,2.646589902568645,0.06626506024096386,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & loan_term=High  =>  loan_status=Rejected,3,0.0642570281124498,1.0,2.646589902568645,0.0642570281124498,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & loan_term=High  =>  loan_status=Rejected,3,0.05923694779116466,1.0,2.646589902568645,0.05923694779116466,0.37784471218206156
+Rejected,cibil_score=Low & loan_term=High & self_employed=Yes  =>  loan_status=Rejected,3,0.0572289156626506,1.0,2.646589902568645,0.0572289156626506,0.37784471218206156
+Rejected,cibil_score=Low & loan_term=Medium & self_employed=Yes  =>  loan_status=Rejected,3,0.05555555555555555,1.0,2.646589902568645,0.05555555555555555,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & loan_term=Medium  =>  loan_status=Rejected,3,0.0535475234270415,1.0,2.646589902568645,0.0535475234270415,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Medium & loan_term=High  =>  loan_status=Rejected,3,0.050200803212851405,1.0,2.646589902568645,0.050200803212851405,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Medium & self_employed=No  =>  loan_status=Rejected,3,0.05421686746987952,0.9152542372881356,2.4223026226899464,0.05923694779116466,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Medium  =>  loan_status=Rejected,2,0.10508701472556894,0.9127906976744186,2.415782643623705,0.11512717536813923,0.37784471218206156
+Rejected,cibil_score=Low & no_of_dependents=4  =>  loan_status=Rejected,2,0.05120481927710843,0.9107142857142857,2.4102872326964446,0.05622489959839357,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Medium & self_employed=Yes  =>  loan_status=Rejected,3,0.050870147255689425,0.9101796407185628,2.4088722466493055,0.055890227576974566,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & education=Not Graduate  =>  loan_status=Rejected,3,0.05053547523427041,0.9096385542168675,2.4074402125775025,0.05555555555555555,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & residential_assets_value=High  =>  loan_status=Rejected,3,0.053882195448460506,0.9096045197740112,2.4073501373646997,0.05923694779116466,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low & loan_amount=Medium  =>  loan_status=Rejected,3,0.053882195448460506,0.9096045197740112,2.4073501373646997,0.05923694779116466,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Medium & luxury_assets_value=Medium  =>  loan_status=Rejected,3,0.06760374832663989,0.9058295964125559,2.3973594633133013,0.07463186077643909,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Medium & self_employed=No  =>  loan_status=Rejected,3,0.05421686746987952,0.9050279329608939,2.3952377889168743,0.05990629183400268,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Medium & luxury_assets_value=Medium  =>  loan_status=Rejected,3,0.07898259705488621,0.9042145593869731,2.3930851226291194,0.08734939759036145,0.37784471218206156
+Rejected,cibil_score=Low & residential_assets_value=High  =>  loan_status=Rejected,2,0.10408299866131192,0.9040697674418605,2.392701917729211,0.11512717536813923,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & self_employed=No  =>  loan_status=Rejected,3,0.050200803212851405,0.9036144578313253,2.3914968999114263,0.05555555555555555,0.37784471218206156
+Rejected,cibil_score=Low & residential_assets_value=Low  =>  loan_status=Rejected,2,0.09538152610441768,0.9018987341772152,2.38695608301286,0.10575635876840696,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & loan_amount=Medium  =>  loan_status=Rejected,3,0.055220883534136546,0.9016393442622951,2.3862695842832045,0.06124497991967871,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Low  =>  loan_status=Rejected,2,0.09471218206157965,0.9012738853503185,2.3853023644169635,0.10508701472556894,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & income_annum=Medium  =>  loan_status=Rejected,3,0.05187416331994645,0.9011627906976745,2.3850083424310466,0.05756358768406961,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & self_employed=No  =>  loan_status=Rejected,3,0.07295850066934405,0.900826446280992,2.384118176694069,0.08099062918340026,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Medium & loan_amount=Medium  =>  loan_status=Rejected,3,0.07597054886211513,0.9007936507936509,2.384031380488423,0.08433734939759036,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=High & luxury_assets_value=High  =>  loan_status=Rejected,3,0.08165997322623829,0.9003690036900369,2.3829075137518427,0.09069611780455154,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low & education=Graduate  =>  loan_status=Rejected,3,0.05120481927710843,0.9,2.3819309123117804,0.05689424364123159,0.37784471218206156
+Rejected,cibil_score=Low & residential_assets_value=High & self_employed=Yes  =>  loan_status=Rejected,3,0.05689424364123159,0.8994708994708994,2.380530600194019,0.06325301204819277,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low  =>  loan_status=Rejected,2,0.10441767068273092,0.899135446685879,2.3796427942403953,0.11613119143239625,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low & self_employed=No  =>  loan_status=Rejected,3,0.05053547523427041,0.8988095238095238,2.378780210046818,0.05622489959839357,0.37784471218206156
+Rejected,cibil_score=Low & no_of_dependents=0  =>  loan_status=Rejected,2,0.05053547523427041,0.8988095238095238,2.378780210046818,0.05622489959839357,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Medium & self_employed=Yes  =>  loan_status=Rejected,3,0.05321285140562249,0.8983050847457628,2.3774451667142067,0.05923694779116466,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & residential_assets_value=High  =>  loan_status=Rejected,3,0.050200803212851405,0.8982035928143712,2.3771765591933938,0.055890227576974566,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=Medium  =>  loan_status=Rejected,2,0.10140562248995984,0.8964497041420119,2.3725347351428976,0.11311914323962517,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=Medium & self_employed=No  =>  loan_status=Rejected,3,0.05187416331994645,0.8959537572254336,2.3712221670412714,0.05789825970548862,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & income_annum=High  =>  loan_status=Rejected,3,0.07463186077643909,0.8955823293172691,2.3702391496899913,0.08333333333333333,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & residential_assets_value=High  =>  loan_status=Rejected,3,0.060240963855421686,0.8955223880597015,2.370080509762966,0.06726907630522089,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & self_employed=Yes  =>  loan_status=Rejected,3,0.05421686746987952,0.8950276243093923,2.3687710730172404,0.06057563587684069,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=High & residential_assets_value=High  =>  loan_status=Rejected,3,0.05990629183400268,0.895,2.368697962798937,0.06693440428380187,0.37784471218206156
+Rejected,cibil_score=Low & self_employed=No  =>  loan_status=Rejected,2,0.14825970548862116,0.894949494949495,2.368564296642242,0.16566265060240964,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=High  =>  loan_status=Rejected,2,0.09906291834002677,0.8942598187311178,2.366739006526643,0.1107764390896921,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low & income_annum=Medium  =>  loan_status=Rejected,3,0.06224899598393574,0.8942307692307692,2.3666621244123456,0.06961178045515395,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Medium  =>  loan_status=Rejected,2,0.10140562248995984,0.8938053097345132,2.3655361076056027,0.11345381526104417,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Medium & education=Graduate  =>  loan_status=Rejected,3,0.05622489959839357,0.8936170212765956,2.365037785274108,0.06291834002677377,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & luxury_assets_value=High  =>  loan_status=Rejected,3,0.07295850066934405,0.8934426229508198,2.364576224426085,0.08165997322623829,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High  =>  loan_status=Rejected,2,0.09805890227576974,0.8932926829268293,2.3641793946726004,0.10977242302543508,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=High  =>  loan_status=Rejected,2,0.09772423025435073,0.8929663608562691,2.363315753975671,0.10943775100401607,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & income_annum=High  =>  loan_status=Rejected,3,0.050200803212851405,0.8928571428571429,2.3630266987220048,0.05622489959839357,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low  =>  loan_status=Rejected,2,0.0997322623828648,0.8922155688622755,2.361328715465438,0.11178045515394913,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Medium  =>  loan_status=Rejected,2,0.10742971887550201,0.8916666666666667,2.359875996457042,0.12048192771084337,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & luxury_assets_value=High  =>  loan_status=Rejected,3,0.05220883534136546,0.8914285714285715,2.3592458560040495,0.05856760374832664,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & luxury_assets_value=Medium  =>  loan_status=Rejected,3,0.05187416331994645,0.8908045977011494,2.357594453437586,0.05823293172690763,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low & education=Not Graduate  =>  loan_status=Rejected,3,0.05187416331994645,0.8908045977011494,2.357594453437586,0.05823293172690763,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Low & loan_amount=Low  =>  loan_status=Rejected,3,0.08433734939759036,0.8904593639575971,2.3566807612978744,0.09471218206157965,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & loan_amount=Low  =>  loan_status=Rejected,3,0.051539491298527446,0.8901734104046243,2.3559239595119728,0.05789825970548862,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate  =>  loan_status=Rejected,2,0.14859437751004015,0.8897795591182364,2.354881596674305,0.16700133868808567,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=High & self_employed=Yes  =>  loan_status=Rejected,3,0.05120481927710843,0.8895348837209303,2.3542340412383878,0.05756358768406961,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & education=Graduate  =>  loan_status=Rejected,3,0.053882195448460506,0.8895027624309392,2.35414902935664,0.06057563587684069,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low & residential_assets_value=Low  =>  loan_status=Rejected,3,0.053882195448460506,0.8895027624309392,2.35414902935664,0.06057563587684069,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & self_employed=No  =>  loan_status=Rejected,3,0.07530120481927711,0.8893280632411068,2.3536866722448426,0.08467202141900937,0.37784471218206156
+Rejected,cibil_score=Low  =>  loan_status=Rejected,1,0.29518072289156627,0.8891129032258064,2.353117231920912,0.3319946452476573,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Low & luxury_assets_value=Low  =>  loan_status=Rejected,3,0.08299866131191433,0.888888888888889,2.3525243578387958,0.09337349397590361,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate  =>  loan_status=Rejected,2,0.1465863453815261,0.8884381338742393,2.3513313941684917,0.16499330655957162,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=High & residential_assets_value=High  =>  loan_status=Rejected,3,0.06124497991967871,0.8883495145631068,2.351096855194476,0.06894243641231593,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & commercial_assets_value=High  =>  loan_status=Rejected,3,0.05555555555555555,0.8877005347593583,2.349379271798904,0.06258366800535475,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & self_employed=Yes  =>  loan_status=Rejected,3,0.071285140562249,0.8875,2.3488485385296722,0.08032128514056225,0.37784471218206156
+Rejected,bank_asset_value=Medium & cibil_score=Low & luxury_assets_value=Medium  =>  loan_status=Rejected,3,0.055220883534136546,0.8870967741935484,2.3477813651818624,0.06224899598393574,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Medium & self_employed=No  =>  loan_status=Rejected,3,0.05421686746987952,0.8852459016393442,2.3428828645689643,0.06124497991967871,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High & education=Not Graduate  =>  loan_status=Rejected,3,0.051539491298527446,0.8850574712643678,2.3423841666412146,0.05823293172690763,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low & loan_amount=Low  =>  loan_status=Rejected,3,0.07463186077643909,0.884920634920635,2.3420220169555868,0.08433734939759036,0.37784471218206156
+Rejected,cibil_score=Low & self_employed=Yes  =>  loan_status=Rejected,2,0.1469210174029451,0.8832997987927567,2.3377323284258256,0.16633199464524764,0.37784471218206156
+Rejected,cibil_score=Low & education=Graduate & income_annum=Medium  =>  loan_status=Rejected,3,0.05555555555555555,0.8829787234042552,2.336882573544654,0.06291834002677377,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Low  =>  loan_status=Rejected,2,0.09002677376171352,0.8819672131147541,2.3342055206261163,0.10207496653279786,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=Low & residential_assets_value=Low  =>  loan_status=Rejected,3,0.059571619812583666,0.8811881188118813,2.3321435775109847,0.06760374832663989,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High & residential_assets_value=High  =>  loan_status=Rejected,3,0.05187416331994645,0.8806818181818182,2.3308036073757954,0.058902275769745646,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Low & luxury_assets_value=Low  =>  loan_status=Rejected,3,0.08366800535475234,0.8802816901408451,2.3297446325428215,0.09504685408299866,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low  =>  loan_status=Rejected,2,0.09571619812583668,0.88,2.3289991142604074,0.10876840696117805,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & self_employed=Yes  =>  loan_status=Rejected,3,0.07563587684069611,0.8793774319066148,2.3273514318307926,0.08601070950468541,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low & income_annum=Low  =>  loan_status=Rejected,3,0.07563587684069611,0.8793774319066148,2.3273514318307926,0.08601070950468541,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High & luxury_assets_value=High  =>  loan_status=Rejected,3,0.055220883534136546,0.877659574468085,2.3228049676799274,0.06291834002677377,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low & residential_assets_value=Low  =>  loan_status=Rejected,3,0.05923694779116466,0.8762376237623763,2.3190416473002484,0.06760374832663989,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=Low  =>  loan_status=Rejected,2,0.09471218206157965,0.8761609907120743,2.318838831043116,0.10809906291834002,0.37784471218206156
+Rejected,cibil_score=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_status=Rejected,3,0.058902275769745646,0.8756218905472637,2.3174120539904552,0.06726907630522089,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low & loan_amount=Low  =>  loan_status=Rejected,3,0.058902275769745646,0.8756218905472637,2.3174120539904552,0.06726907630522089,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low  =>  loan_status=Rejected,2,0.09103078982597054,0.8745980707395499,2.3147024228253104,0.10408299866131192,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=Low & residential_assets_value=Low  =>  loan_status=Rejected,3,0.05823293172690763,0.8743718592964824,2.3141037339042425,0.06659973226238286,0.37784471218206156
+Rejected,bank_asset_value=High & cibil_score=Low & loan_amount=High  =>  loan_status=Rejected,3,0.06927710843373494,0.8734177215189873,2.3115785224966645,0.07931726907630522,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low & luxury_assets_value=Low  =>  loan_status=Rejected,3,0.07530120481927711,0.8720930232558141,2.3080725894494,0.08634538152610442,0.37784471218206156
+Rejected,cibil_score=Low & education=Not Graduate & luxury_assets_value=Low  =>  loan_status=Rejected,3,0.05220883534136546,0.8715083798882681,2.3065252782162493,0.05990629183400268,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low & income_annum=Low  =>  loan_status=Rejected,3,0.05789825970548862,0.8693467336683417,2.3008042871576664,0.06659973226238286,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High & income_annum=High  =>  loan_status=Rejected,3,0.05555555555555555,0.8691099476439791,2.300177611656519,0.0639223560910308,0.37784471218206156
+Rejected,bank_asset_value=Low & cibil_score=Low & commercial_assets_value=Low  =>  loan_status=Rejected,3,0.05789825970548862,0.865,2.2893002657218777,0.06693440428380187,0.37784471218206156
+Rejected,cibil_score=Low & income_annum=High & loan_amount=High  =>  loan_status=Rejected,3,0.07429718875502007,0.8638132295719844,2.2861593710904247,0.08601070950468541,0.37784471218206156
+Rejected,cibil_score=Low & residential_assets_value=Medium & self_employed=No  =>  loan_status=Rejected,3,0.05254350736278447,0.8626373626373627,2.2830473335344905,0.06091030789825971,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=High & luxury_assets_value=High  =>  loan_status=Rejected,3,0.07329317269076305,0.8622047244094488,2.2819023175690285,0.08500669344042838,0.37784471218206156
+Rejected,cibil_score=Low & residential_assets_value=Medium  =>  loan_status=Rejected,2,0.09571619812583668,0.8614457831325302,2.279893711248893,0.1111111111111111,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_status=Rejected,3,0.05823293172690763,0.8613861386138615,2.279735856668041,0.06760374832663989,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=High & residential_assets_value=High  =>  loan_status=Rejected,3,0.05689424364123159,0.8585858585858585,2.2723246638215633,0.06626506024096386,0.37784471218206156
+Rejected,cibil_score=Low & loan_amount=High  =>  loan_status=Rejected,2,0.09538152610441768,0.8532934131736527,2.258317731233724,0.11178045515394913,0.37784471218206156
+Rejected,cibil_score=Low & commercial_assets_value=High & loan_amount=High  =>  loan_status=Rejected,3,0.05254350736278447,0.8440860215053764,2.2339495414154693,0.06224899598393574,0.37784471218206156
+Rejected,cibil_score=Low & loan_term=Low  =>  loan_status=Rejected,2,0.06894243641231593,0.6518987341772152,1.725308607370699,0.10575635876840696,0.37784471218206156
+Approved,bank_asset_value=High & cibil_score=High  =>  loan_status=Approved,2,0.11044176706827309,1.0,1.607315761161915,0.11044176706827309,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Medium  =>  loan_status=Approved,2,0.11044176706827309,1.0,1.607315761161915,0.11044176706827309,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High  =>  loan_status=Approved,2,0.11010709504685408,1.0,1.607315761161915,0.11010709504685408,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Medium  =>  loan_status=Approved,2,0.10508701472556894,1.0,1.607315761161915,0.10508701472556894,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=High  =>  loan_status=Approved,2,0.10475234270414993,1.0,1.607315761161915,0.10475234270414993,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & income_annum=High  =>  loan_status=Approved,3,0.08132530120481928,1.0,1.607315761161915,0.08132530120481928,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & loan_amount=High  =>  loan_status=Approved,3,0.08065595716198126,1.0,1.607315761161915,0.08065595716198126,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & self_employed=No  =>  loan_status=Approved,3,0.07764390896921017,1.0,1.607315761161915,0.07764390896921017,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.071285140562249,1.0,1.607315761161915,0.071285140562249,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & income_annum=High  =>  loan_status=Approved,3,0.06994645247657295,1.0,1.607315761161915,0.06994645247657295,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & loan_amount=High  =>  loan_status=Approved,3,0.06726907630522089,1.0,1.607315761161915,0.06726907630522089,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & commercial_assets_value=High  =>  loan_status=Approved,3,0.06659973226238286,1.0,1.607315761161915,0.06659973226238286,0.6221552878179384
+Approved,cibil_score=High & income_annum=High & residential_assets_value=High  =>  loan_status=Approved,3,0.06526104417670683,1.0,1.607315761161915,0.06526104417670683,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.06358768406961178,1.0,1.607315761161915,0.06358768406961178,0.6221552878179384
+Approved,cibil_score=High & loan_amount=High & residential_assets_value=High  =>  loan_status=Approved,3,0.06191432396251673,1.0,1.607315761161915,0.06191432396251673,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & residential_assets_value=High  =>  loan_status=Approved,3,0.06157965194109773,1.0,1.607315761161915,0.06157965194109773,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=High & residential_assets_value=High  =>  loan_status=Approved,3,0.06157965194109773,1.0,1.607315761161915,0.06157965194109773,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & residential_assets_value=High  =>  loan_status=Approved,3,0.06057563587684069,1.0,1.607315761161915,0.06057563587684069,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & loan_amount=Low  =>  loan_status=Approved,3,0.06057563587684069,1.0,1.607315761161915,0.06057563587684069,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & income_annum=Low  =>  loan_status=Approved,3,0.06057563587684069,1.0,1.607315761161915,0.06057563587684069,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.05923694779116466,1.0,1.607315761161915,0.05923694779116466,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.058902275769745646,1.0,1.607315761161915,0.058902275769745646,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Medium & education=Not Graduate  =>  loan_status=Approved,3,0.058902275769745646,1.0,1.607315761161915,0.058902275769745646,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=4  =>  loan_status=Approved,2,0.058902275769745646,1.0,1.607315761161915,0.058902275769745646,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & education=Graduate  =>  loan_status=Approved,3,0.05856760374832664,1.0,1.607315761161915,0.05856760374832664,0.6221552878179384
+Approved,cibil_score=High & loan_amount=High & self_employed=Yes  =>  loan_status=Approved,3,0.05823293172690763,1.0,1.607315761161915,0.05823293172690763,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Medium & self_employed=No  =>  loan_status=Approved,3,0.0572289156626506,1.0,1.607315761161915,0.0572289156626506,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & self_employed=No  =>  loan_status=Approved,3,0.0572289156626506,1.0,1.607315761161915,0.0572289156626506,0.6221552878179384
+Approved,cibil_score=High & income_annum=High & self_employed=Yes  =>  loan_status=Approved,3,0.0572289156626506,1.0,1.607315761161915,0.0572289156626506,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & education=Not Graduate  =>  loan_status=Approved,3,0.05689424364123159,1.0,1.607315761161915,0.05689424364123159,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & education=Graduate  =>  loan_status=Approved,3,0.056559571619812586,1.0,1.607315761161915,0.056559571619812586,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & self_employed=No  =>  loan_status=Approved,3,0.055890227576974566,1.0,1.607315761161915,0.055890227576974566,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & luxury_assets_value=Low  =>  loan_status=Approved,3,0.055890227576974566,1.0,1.607315761161915,0.055890227576974566,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Medium & self_employed=No  =>  loan_status=Approved,3,0.05555555555555555,1.0,1.607315761161915,0.05555555555555555,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & loan_amount=Medium  =>  loan_status=Approved,3,0.05555555555555555,1.0,1.607315761161915,0.05555555555555555,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & residential_assets_value=High  =>  loan_status=Approved,3,0.055220883534136546,1.0,1.607315761161915,0.055220883534136546,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & self_employed=Yes  =>  loan_status=Approved,3,0.05421686746987952,1.0,1.607315761161915,0.05421686746987952,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=High & self_employed=Yes  =>  loan_status=Approved,3,0.053882195448460506,1.0,1.607315761161915,0.053882195448460506,0.6221552878179384
+Approved,cibil_score=High & loan_term=Low & self_employed=No  =>  loan_status=Approved,3,0.053882195448460506,1.0,1.607315761161915,0.053882195448460506,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & education=Not Graduate  =>  loan_status=Approved,3,0.053882195448460506,1.0,1.607315761161915,0.053882195448460506,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.053882195448460506,1.0,1.607315761161915,0.053882195448460506,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=High & self_employed=Yes  =>  loan_status=Approved,3,0.05321285140562249,1.0,1.607315761161915,0.05321285140562249,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & income_annum=Medium  =>  loan_status=Approved,3,0.05287817938420348,1.0,1.607315761161915,0.05287817938420348,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & residential_assets_value=Medium  =>  loan_status=Approved,3,0.05287817938420348,1.0,1.607315761161915,0.05287817938420348,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & income_annum=High  =>  loan_status=Approved,3,0.05220883534136546,1.0,1.607315761161915,0.05220883534136546,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=High & self_employed=Yes  =>  loan_status=Approved,3,0.05220883534136546,1.0,1.607315761161915,0.05220883534136546,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & residential_assets_value=Medium  =>  loan_status=Approved,3,0.05220883534136546,1.0,1.607315761161915,0.05220883534136546,0.6221552878179384
+Approved,cibil_score=High & income_annum=Medium & self_employed=No  =>  loan_status=Approved,3,0.05187416331994645,1.0,1.607315761161915,0.05187416331994645,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=5  =>  loan_status=Approved,2,0.05187416331994645,1.0,1.607315761161915,0.05187416331994645,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=High & education=Not Graduate  =>  loan_status=Approved,3,0.051539491298527446,1.0,1.607315761161915,0.051539491298527446,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & loan_amount=High  =>  loan_status=Approved,3,0.051539491298527446,1.0,1.607315761161915,0.051539491298527446,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Medium & education=Graduate  =>  loan_status=Approved,3,0.051539491298527446,1.0,1.607315761161915,0.051539491298527446,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Medium & self_employed=No  =>  loan_status=Approved,3,0.05120481927710843,1.0,1.607315761161915,0.05120481927710843,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Medium & self_employed=No  =>  loan_status=Approved,3,0.05120481927710843,1.0,1.607315761161915,0.05120481927710843,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=High & self_employed=No  =>  loan_status=Approved,3,0.050870147255689425,1.0,1.607315761161915,0.050870147255689425,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & luxury_assets_value=High  =>  loan_status=Approved,3,0.050870147255689425,1.0,1.607315761161915,0.050870147255689425,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & loan_term=Medium  =>  loan_status=Approved,3,0.050870147255689425,1.0,1.607315761161915,0.050870147255689425,0.6221552878179384
+Approved,cibil_score=High & loan_term=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.050870147255689425,1.0,1.607315761161915,0.050870147255689425,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate  =>  loan_status=Approved,2,0.16566265060240964,0.9979838709677418,1.6040752051918303,0.16599732262382866,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Medium  =>  loan_status=Approved,2,0.11780455153949129,0.9971671388101983,1.6027624587223628,0.1181392235609103,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Medium  =>  loan_status=Approved,2,0.10910307898259705,0.9969418960244648,1.6024004224427655,0.10943775100401607,0.6221552878179384
+Approved,cibil_score=High & income_annum=High  =>  loan_status=Approved,2,0.10742971887550201,0.9968944099378882,1.6023240973073751,0.10776439089692101,0.6221552878179384
+Approved,cibil_score=High & loan_amount=High  =>  loan_status=Approved,2,0.10676037483266398,0.996875,1.6022928994082841,0.107095046854083,0.6221552878179384
+Approved,cibil_score=High & income_annum=Medium  =>  loan_status=Approved,2,0.10575635876840696,0.9968454258675079,1.602245364439007,0.10609103078982597,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=High  =>  loan_status=Approved,2,0.10040160642570281,0.9966777408637874,1.6019758416896164,0.10073627844712182,0.6221552878179384
+Approved,cibil_score=High & loan_term=Medium  =>  loan_status=Approved,2,0.09571619812583668,0.9965156794425087,1.6017153578129188,0.09605087014725569,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & self_employed=Yes  =>  loan_status=Approved,3,0.08801874163319946,0.9962121212121212,1.6012274438847867,0.08835341365461848,0.6221552878179384
+Approved,cibil_score=High & income_annum=High & loan_amount=High  =>  loan_status=Approved,3,0.08668005354752342,0.9961538461538462,1.6011337774651386,0.08701472556894244,0.6221552878179384
+Approved,cibil_score=High & income_annum=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.0856760374832664,0.9961089494163424,1.601061614231324,0.08601070950468541,0.6221552878179384
+Approved,cibil_score=High & income_annum=Medium & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.08433734939759036,0.9960474308300394,1.600962734437955,0.08467202141900937,0.6221552878179384
+Approved,cibil_score=High & loan_amount=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.07730923694779117,0.9956896551724139,1.6003876759844933,0.07764390896921017,0.6221552878179384
+Approved,cibil_score=High & income_annum=Medium & loan_amount=Medium  =>  loan_status=Approved,3,0.07563587684069611,0.9955947136563876,1.6002350749893957,0.07597054886211513,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Medium & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.07295850066934405,0.9954337899543381,1.5999764197867468,0.07329317269076305,0.6221552878179384
+Approved,cibil_score=High & loan_term=High & self_employed=Yes  =>  loan_status=Approved,3,0.06726907630522089,0.9950495049504952,1.599358752443292,0.06760374832663989,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & loan_term=High  =>  loan_status=Approved,3,0.06526104417670683,0.9948979591836736,1.5991151705437423,0.06559571619812583,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & residential_assets_value=Low  =>  loan_status=Approved,3,0.0639223560910308,0.9947916666666669,1.5989443249058637,0.0642570281124498,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & self_employed=Yes  =>  loan_status=Approved,3,0.06057563587684069,0.9945054945054945,1.5984843558808057,0.06091030789825971,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & loan_amount=Medium  =>  loan_status=Approved,3,0.06057563587684069,0.9945054945054945,1.5984843558808057,0.06091030789825971,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.06057563587684069,0.9945054945054945,1.5984843558808057,0.06091030789825971,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.060240963855421686,0.994475138121547,1.598435563586435,0.06057563587684069,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & income_annum=Medium  =>  loan_status=Approved,3,0.059571619812583666,0.994413407821229,1.5983363435017925,0.05990629183400268,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.058902275769745646,0.9943502824858758,1.5982348811553506,0.05923694779116466,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=2  =>  loan_status=Approved,2,0.055890227576974566,0.9940476190476191,1.5977484054407132,0.05622489959839357,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & loan_amount=High  =>  loan_status=Approved,3,0.055220883534136546,0.9939759036144579,1.5976331360946747,0.05555555555555555,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & income_annum=High  =>  loan_status=Approved,3,0.055220883534136546,0.9939759036144579,1.5976331360946747,0.05555555555555555,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & education=Not Graduate  =>  loan_status=Approved,3,0.055220883534136546,0.9939759036144579,1.5976331360946747,0.05555555555555555,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & education=Not Graduate  =>  loan_status=Approved,3,0.05488621151271754,0.9939393939393939,1.5975744535185095,0.055220883534136546,0.6221552878179384
+Approved,cibil_score=High & self_employed=No  =>  loan_status=Approved,2,0.16265060240963855,0.9938650306748467,1.5974549282713513,0.1636546184738956,0.6221552878179384
+Approved,cibil_score=High & income_annum=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.053882195448460506,0.9938271604938271,1.5973940589325206,0.05421686746987952,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High  =>  loan_status=Approved,2,0.107095046854083,0.9937888198757764,1.597332433452835,0.10776439089692101,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & loan_amount=Medium  =>  loan_status=Approved,3,0.0535475234270415,0.9937888198757764,1.597332433452835,0.053882195448460506,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Medium & self_employed=Yes  =>  loan_status=Approved,3,0.0535475234270415,0.9937888198757764,1.597332433452835,0.053882195448460506,0.6221552878179384
+Approved,cibil_score=High & education=Not Graduate & income_annum=Medium  =>  loan_status=Approved,3,0.05287817938420348,0.9937106918238994,1.5972068570036642,0.05321285140562249,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=High & education=Graduate  =>  loan_status=Approved,3,0.05220883534136546,0.9936305732484076,1.5970780811545144,0.05254350736278447,0.6221552878179384
+Approved,cibil_score=High & loan_term=High & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.05220883534136546,0.9936305732484076,1.5970780811545144,0.05254350736278447,0.6221552878179384
+Approved,cibil_score=High & income_annum=High & self_employed=No  =>  loan_status=Approved,3,0.050200803212851405,0.9933774834437086,1.5966712859224321,0.05053547523427041,0.6221552878179384
+Approved,cibil_score=High  =>  loan_status=Approved,1,0.33232931726907633,0.9930000000000001,1.5960645508337818,0.33467202141900937,0.6221552878179384
+Approved,cibil_score=High & loan_term=High  =>  loan_status=Approved,2,0.13119143239625167,0.9924050632911392,1.5951082996847359,0.1321954484605087,0.6221552878179384
+Approved,cibil_score=High & self_employed=Yes  =>  loan_status=Approved,2,0.16967871485943775,0.9921722113502937,1.5947340330901978,0.17101740294511378,0.6221552878179384
+Approved,cibil_score=High & loan_term=Low  =>  loan_status=Approved,2,0.10542168674698796,0.9905660377358491,1.5921524049245386,0.10642570281124498,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & loan_term=High  =>  loan_status=Approved,3,0.06593038821954485,0.9899497487437185,1.5911618339140565,0.06659973226238286,0.6221552878179384
+Approved,cibil_score=High & loan_term=High & self_employed=No  =>  loan_status=Approved,3,0.0639223560910308,0.9896373056994818,1.5906596392845895,0.0645917001338688,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low & self_employed=No  =>  loan_status=Approved,3,0.06057563587684069,0.9890710382513661,1.5897494686902,0.06124497991967871,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & self_employed=No  =>  loan_status=Approved,3,0.058902275769745646,0.9887640449438202,1.5892560335084105,0.059571619812583666,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Low & self_employed=No  =>  loan_status=Approved,3,0.05856760374832664,0.9887005649717514,1.5891540011487861,0.05923694779116466,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Low & self_employed=No  =>  loan_status=Approved,3,0.0572289156626506,0.9884393063583815,1.5887340760617774,0.05789825970548862,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & self_employed=No  =>  loan_status=Approved,3,0.08500669344042838,0.9883268482490273,1.5885533203701419,0.08601070950468541,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=3  =>  loan_status=Approved,2,0.056559571619812586,0.9883040935672515,1.5885167464114833,0.0572289156626506,0.6221552878179384
+Approved,cibil_score=High & education=Graduate  =>  loan_status=Approved,2,0.16666666666666666,0.9880952380952382,1.5881810497195117,0.1686746987951807,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=1  =>  loan_status=Approved,2,0.05555555555555555,0.9880952380952381,1.5881810497195115,0.05622489959839357,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & self_employed=Yes  =>  loan_status=Approved,3,0.08165997322623829,0.9878542510121457,1.5877937073826205,0.08266398929049532,0.6221552878179384
+Approved,cibil_score=High & no_of_dependents=0  =>  loan_status=Approved,2,0.0535475234270415,0.9876543209876543,1.587472356703126,0.05421686746987952,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low  =>  loan_status=Approved,2,0.11914323962516733,0.9861495844875346,1.585053770010088,0.12081659973226239,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Low  =>  loan_status=Approved,2,0.11646586345381527,0.9858356940509915,1.5845492489641542,0.1181392235609103,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High  =>  loan_status=Approved,2,0.11479250334672021,0.985632183908046,1.5842221439038415,0.11646586345381527,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Low  =>  loan_status=Approved,2,0.1141231593038822,0.9855491329479769,1.584088654786743,0.11579651941097724,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.10742971887550201,0.9846625766871165,1.5826636789355053,0.10910307898259705,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low & loan_amount=Low  =>  loan_status=Approved,3,0.10642570281124498,0.9845201238390093,1.5824347122275202,0.10809906291834002,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.10107095046854082,0.9837133550488599,1.5811379800354994,0.10274431057563588,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Low & self_employed=No  =>  loan_status=Approved,3,0.06057563587684069,0.9836956521739131,1.5811095259255796,0.06157965194109773,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & income_annum=Low  =>  loan_status=Approved,3,0.09772423025435073,0.9831649831649831,1.5802565732635663,0.09939759036144578,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05856760374832664,0.9831460674157303,1.580226169681658,0.059571619812583666,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05789825970548862,0.9829545454545454,1.579918333414837,0.058902275769745646,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & loan_amount=Low  =>  loan_status=Approved,3,0.09504685408299866,0.9826989619377162,1.5795075299999441,0.0967202141900937,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & luxury_assets_value=Low  =>  loan_status=Approved,3,0.09504685408299866,0.9826989619377162,1.5795075299999441,0.0967202141900937,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05689424364123159,0.9826589595375722,1.5794432335117083,0.05789825970548862,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & loan_term=Low  =>  loan_status=Approved,3,0.055890227576974566,0.9823529411764705,1.5789513653767047,0.05689424364123159,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & self_employed=Yes  =>  loan_status=Approved,3,0.055890227576974566,0.9823529411764705,1.5789513653767047,0.05689424364123159,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & self_employed=No  =>  loan_status=Approved,3,0.05555555555555555,0.9822485207100592,1.5787835287152538,0.056559571619812586,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Low  =>  loan_status=Approved,2,0.12248995983935743,0.9812332439678284,1.5771516584055252,0.1248326639892905,0.6221552878179384
+Approved,cibil_score=High & loan_term=Low & self_employed=Yes  =>  loan_status=Approved,3,0.051539491298527446,0.9808917197452229,1.576602721139713,0.05254350736278447,0.6221552878179384
+Approved,cibil_score=High & income_annum=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.08032128514056225,0.9795918367346937,1.5745133986892228,0.0819946452476573,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low  =>  loan_status=Approved,2,0.11178045515394913,0.9794721407624634,1.5743210094665092,0.1141231593038822,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & loan_amount=Low  =>  loan_status=Approved,3,0.07864792503346721,0.9791666666666667,1.5738300161377086,0.08032128514056225,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & income_annum=Low  =>  loan_status=Approved,3,0.0783132530120482,0.9790794979079498,1.5736899084179419,0.07998661311914324,0.6221552878179384
+Approved,cibil_score=High & loan_amount=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.07797858099062918,0.9789915966386553,1.5735486233223788,0.07965194109772424,0.6221552878179384
+Approved,cibil_score=High & residential_assets_value=Low & self_employed=Yes  =>  loan_status=Approved,3,0.06191432396251673,0.9788359788359788,1.5732984963754195,0.06325301204819277,0.6221552878179384
+Approved,cibil_score=High & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.07730923694779117,0.9788135593220338,1.573262461137298,0.07898259705488621,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & residential_assets_value=Low  =>  loan_status=Approved,3,0.07530120481927711,0.9782608695652175,1.5723741141801346,0.07697456492637215,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & commercial_assets_value=Low  =>  loan_status=Approved,3,0.07530120481927711,0.9782608695652175,1.5723741141801346,0.07697456492637215,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.0749665327978581,0.9781659388646288,1.57222153056886,0.07663989290495314,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05622489959839357,0.9767441860465116,1.569936324855824,0.05756358768406961,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & income_annum=Low  =>  loan_status=Approved,3,0.05856760374832664,0.9722222222222222,1.5626681011296397,0.060240963855421686,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & luxury_assets_value=Low  =>  loan_status=Approved,3,0.05823293172690763,0.9720670391061452,1.562418672861303,0.05990629183400268,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=High & education=Graduate  =>  loan_status=Approved,3,0.05789825970548862,0.9719101123595506,1.5621664420281536,0.059571619812583666,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & loan_amount=Low  =>  loan_status=Approved,3,0.055890227576974566,0.9709302325581395,1.5605914657793012,0.05756358768406961,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.06927710843373494,0.9672897196261683,1.55474001196503,0.07161981258366801,0.6221552878179384
+Approved,cibil_score=High & education=Graduate & residential_assets_value=Low  =>  loan_status=Approved,3,0.05856760374832664,0.9668508287292817,1.554034575709034,0.06057563587684069,0.6221552878179384
+Approved,cibil_score=High & commercial_assets_value=Low & education=Graduate  =>  loan_status=Approved,3,0.056559571619812586,0.9657142857142857,1.5522077922077924,0.05856760374832664,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=High & loan_amount=High  =>  loan_status=Approved,3,0.05622489959839357,0.8115942028985508,1.3044881539864819,0.06927710843373494,0.6221552878179384
+Approved,cibil_score=Medium & education=Graduate & self_employed=Yes  =>  loan_status=Approved,3,0.0642570281124498,0.8101265822784809,1.3021292242324374,0.07931726907630522,0.6221552878179384
+Approved,cibil_score=Medium & loan_term=Low  =>  loan_status=Approved,2,0.08366800535475234,0.8090614886731392,1.300417282493459,0.10341365461847389,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=Medium & commercial_assets_value=High  =>  loan_status=Approved,3,0.05187416331994645,0.7989690721649485,1.2841955823716333,0.06492637215528782,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=High & income_annum=High  =>  loan_status=Approved,3,0.05689424364123159,0.7906976744186045,1.2709008344070953,0.07195448460508702,0.6221552878179384
+Approved,cibil_score=Medium & residential_assets_value=Medium  =>  loan_status=Approved,2,0.09170013386880857,0.7828571428571428,1.2582986244524705,0.11713520749665328,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=High  =>  loan_status=Approved,2,0.09069611780455154,0.7787356321839081,1.2516740553875834,0.11646586345381527,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.07262382864792503,0.7777777777777778,1.2501344809037118,0.09337349397590361,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=High  =>  loan_status=Approved,2,0.09036144578313253,0.7758620689655172,1.2470553319359685,0.11646586345381527,0.6221552878179384
+Approved,cibil_score=Medium & education=Graduate  =>  loan_status=Approved,2,0.12951807228915663,0.7755511022044088,1.2465555101596415,0.16700133868808567,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.07396251673360107,0.7700348432055749,1.2376891401281647,0.09605087014725569,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=Medium  =>  loan_status=Approved,2,0.08734939759036145,0.7699115044247787,1.2374908957618285,0.11345381526104417,0.6221552878179384
+Approved,cibil_score=Medium & education=Not Graduate & self_employed=No  =>  loan_status=Approved,3,0.06157965194109773,0.7698744769874477,1.2374313809782107,0.07998661311914324,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=Medium & loan_amount=High  =>  loan_status=Approved,3,0.06124497991967871,0.76890756302521,1.2358772449270186,0.07965194109772424,0.6221552878179384
+Approved,cibil_score=Medium & luxury_assets_value=Low  =>  loan_status=Approved,2,0.07998661311914324,0.7684887459807074,1.2352040736903462,0.10408299866131192,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=Medium & income_annum=High  =>  loan_status=Approved,3,0.06191432396251673,0.7676348547717843,1.2338316008919266,0.08065595716198126,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Low  =>  loan_status=Approved,2,0.08065595716198126,0.767515923566879,1.2336404408917885,0.10508701472556894,0.6221552878179384
+Approved,cibil_score=Medium & luxury_assets_value=Medium  =>  loan_status=Approved,2,0.08165997322623829,0.7672955974842768,1.2332863073066267,0.10642570281124498,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=High  =>  loan_status=Approved,2,0.09002677376171352,0.7663817663817664,1.2318174921725218,0.11746987951807229,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=High & loan_amount=High  =>  loan_status=Approved,3,0.07329317269076305,0.7657342657342657,1.2307767541764314,0.09571619812583668,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=Low & loan_amount=Low  =>  loan_status=Approved,3,0.05220883534136546,0.7647058823529411,1.2291238173591115,0.06827309236947791,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.05488621151271754,0.7627906976744185,1.2260455108397863,0.07195448460508702,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Low & loan_amount=Low  =>  loan_status=Approved,3,0.07195448460508702,0.7624113475177305,1.2254357753539424,0.09437751004016064,0.6221552878179384
+Approved,cibil_score=Medium & self_employed=Yes  =>  loan_status=Approved,2,0.12617135207496652,0.7616161616161615,1.2241576605212967,0.16566265060240964,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=Medium & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.05287817938420348,0.7596153846153845,1.2209417801133775,0.06961178045515395,0.6221552878179384
+Approved,cibil_score=Medium  =>  loan_status=Approved,1,0.25301204819277107,0.7590361445783133,1.220010758472297,0.3333333333333333,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=Medium & income_annum=Low  =>  loan_status=Approved,3,0.0679384203480589,0.7574626865671642,1.2174817146114507,0.08969210174029452,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=Medium & loan_amount=Low  =>  loan_status=Approved,3,0.06760374832663989,0.7565543071161047,1.2160216620026472,0.0893574297188755,0.6221552878179384
+Approved,cibil_score=Medium & self_employed=No  =>  loan_status=Approved,2,0.12684069611780455,0.7564870259481038,1.21591351992089,0.1676706827309237,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=Medium  =>  loan_status=Approved,2,0.07998661311914324,0.7563291139240507,1.2156597054357523,0.10575635876840696,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=High & residential_assets_value=High  =>  loan_status=Approved,3,0.05187416331994645,0.7560975609756097,1.2152875267321794,0.06860776439089693,0.6221552878179384
+Approved,bank_asset_value=Low & cibil_score=Medium & luxury_assets_value=Low  =>  loan_status=Approved,3,0.06626506024096386,0.7557251908396948,1.2146890103437376,0.08768406961178045,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=Low  =>  loan_status=Approved,2,0.08065595716198126,0.7554858934169278,1.2143043838245189,0.10676037483266398,0.6221552878179384
+Approved,income_annum=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.07228915662650602,0.7552447552447552,1.213916798639768,0.09571619812583668,0.6221552878179384
+Approved,loan_term=Low & luxury_assets_value=Low  =>  loan_status=Approved,2,0.0783132530120482,0.7548387096774194,1.2132641551996393,0.1037483266398929,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=Medium  =>  loan_status=Approved,2,0.08500669344042838,0.7537091988130564,1.2114486745849449,0.11278447121820616,0.6221552878179384
+Approved,income_annum=Low & loan_term=Low  =>  loan_status=Approved,2,0.07864792503346721,0.7532051282051283,1.2106384739520837,0.10441767068273092,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=Low & income_annum=Low  =>  loan_status=Approved,3,0.050870147255689425,0.7524752475247526,1.2094653252307481,0.06760374832663989,0.6221552878179384
+Approved,cibil_score=Medium & loan_term=High  =>  loan_status=Approved,2,0.09839357429718876,0.751918158567775,1.2085699073698288,0.13085676037483265,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.06994645247657295,0.7517985611510791,1.2083776765569794,0.09303882195448461,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.05053547523427041,0.7512437810945274,1.2074859698281053,0.06726907630522089,0.6221552878179384
+Approved,bank_asset_value=Medium & cibil_score=Medium  =>  loan_status=Approved,2,0.0856760374832664,0.750733137829912,1.206665204860558,0.1141231593038822,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=High & residential_assets_value=High  =>  loan_status=Approved,3,0.05321285140562249,0.7500000000000001,1.2054868208714364,0.07095046854082998,0.6221552878179384
+Approved,cibil_score=Medium & residential_assets_value=Low  =>  loan_status=Approved,2,0.07597054886211513,0.7491749174917491,1.2041606527516657,0.10140562248995984,0.6221552878179384
+Approved,income_annum=Low & loan_term=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.05187416331994645,0.748792270531401,1.2035456182613373,0.06927710843373494,0.6221552878179384
+Approved,loan_term=Low & luxury_assets_value=Low & residential_assets_value=Low  =>  loan_status=Approved,3,0.050870147255689425,0.7487684729064039,1.2035073679636015,0.0679384203480589,0.6221552878179384
+Approved,bank_asset_value=Low & loan_term=Low  =>  loan_status=Approved,2,0.07697456492637215,0.7467532467532467,1.200268263205326,0.10307898259705489,0.6221552878179384
+Approved,cibil_score=Medium & commercial_assets_value=Low  =>  loan_status=Approved,2,0.07764390896921017,0.7459807073954983,1.199026548519499,0.10408299866131192,0.6221552878179384
+Approved,cibil_score=Medium & education=Graduate & self_employed=No  =>  loan_status=Approved,3,0.06526104417670683,0.7442748091603054,1.1962846313991353,0.08768406961178045,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=High & luxury_assets_value=High  =>  loan_status=Approved,3,0.07295850066934405,0.7440273037542663,1.195886812059036,0.09805890227576974,0.6221552878179384
+Approved,cibil_score=Medium & luxury_assets_value=High  =>  loan_status=Approved,2,0.09136546184738956,0.7438692098092643,1.19563270516949,0.12282463186077644,0.6221552878179384
+Approved,cibil_score=Medium & residential_assets_value=High  =>  loan_status=Approved,2,0.0853413654618474,0.7434402332361517,1.194943204362357,0.11479250334672021,0.6221552878179384
+Approved,loan_term=Low & residential_assets_value=Medium  =>  loan_status=Approved,2,0.08333333333333333,0.7432835820895523,1.1946914165054234,0.11211512717536815,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Medium  =>  loan_status=Approved,2,0.0823293172690763,0.743202416918429,1.1945609584466197,0.1107764390896921,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Medium & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.05789825970548862,0.7424892703862661,1.1934147067854564,0.07797858099062918,0.6221552878179384
+Approved,cibil_score=Medium & education=Not Graduate  =>  loan_status=Approved,2,0.12349397590361445,0.7424547283702214,1.1933591868586453,0.16633199464524764,0.6221552878179384
+Approved,bank_asset_value=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.06358768406961178,0.7421875,1.1929296664873588,0.0856760374832664,0.6221552878179384
+Approved,cibil_score=Medium & luxury_assets_value=High & residential_assets_value=High  =>  loan_status=Approved,3,0.05488621151271754,0.7420814479638009,1.1927592073780728,0.07396251673360107,0.6221552878179384
+Approved,cibil_score=Medium & loan_amount=Medium  =>  loan_status=Approved,2,0.08165997322623829,0.7416413373860182,1.1920518107097486,0.11010709504685408,0.6221552878179384
+Approved,bank_asset_value=High & cibil_score=Medium & luxury_assets_value=High  =>  loan_status=Approved,3,0.05990629183400268,0.7396694214876034,1.1888823192065407,0.08099062918340026,0.6221552878179384
+Approved,loan_amount=Low & loan_term=Low & luxury_assets_value=Low  =>  loan_status=Approved,3,0.0679384203480589,0.7381818181818182,1.1864912709667954,0.09203480589022758,0.6221552878179384
+Approved,bank_asset_value=Low & income_annum=Low & loan_term=Low  =>  loan_status=Approved,3,0.06492637215528782,0.7376425855513308,1.1856245538608803,0.08801874163319946,0.6221552878179384
+Approved,commercial_assets_value=Medium & loan_term=Low  =>  loan_status=Approved,2,0.07663989290495314,0.7363344051446945,1.1835218948748507,0.10408299866131192,0.6221552878179384
+Approved,loan_amount=High & loan_term=Low  =>  loan_status=Approved,2,0.07463186077643909,0.7335526315789473,1.1790507063786417,0.10174029451137885,0.6221552878179384
+Approved,income_annum=Low & loan_amount=Low & loan_term=Low  =>  loan_status=Approved,3,0.06894243641231593,0.7330960854092526,1.1783168925243932,0.09404283801874164,0.6221552878179384
+Approved,bank_asset_value=Low & loan_amount=Low & loan_term=Low  =>  loan_status=Approved,3,0.06291834002677377,0.7315175097276265,1.1757796229511286,0.08601070950468541,0.6221552878179384
+Approved,education=Graduate & loan_term=Low & self_employed=No  =>  loan_status=Approved,3,0.05923694779116466,0.7283950617283951,1.1707608630685555,0.08132530120481928,0.6221552878179384
+Approved,commercial_assets_value=Low & loan_amount=Low & loan_term=Low  =>  loan_status=Approved,3,0.05053547523427041,0.7259615384615383,1.1668494227665824,0.06961178045515395,0.6221552878179384
+Approved,education=Graduate & loan_term=Low  =>  loan_status=Approved,2,0.11613119143239625,0.7259414225941423,1.1668170902158672,0.15997322623828647,0.6221552878179384
+Approved,cibil_score=Medium & income_annum=Medium & loan_amount=Medium  =>  loan_status=Approved,3,0.05622489959839357,0.7241379310344829,1.1639183098069041,0.07764390896921017,0.6221552878179384
+Approved,education=Graduate & loan_term=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05689424364123159,0.7234042553191489,1.1627390612660662,0.07864792503346721,0.6221552878179384
+Approved,loan_term=Low & residential_assets_value=Low  =>  loan_status=Approved,2,0.07362784471218206,0.7213114754098361,1.1593753031331846,0.10207496653279786,0.6221552878179384
+Approved,loan_amount=Low & loan_term=Low  =>  loan_status=Approved,2,0.07530120481927711,0.7211538461538463,1.1591219431456121,0.10441767068273092,0.6221552878179384
+Approved,income_annum=High & loan_amount=High & loan_term=Low  =>  loan_status=Approved,3,0.060240963855421686,0.72,1.157267348036579,0.08366800535475234,0.6221552878179384
+Approved,commercial_assets_value=Low & loan_term=Low  =>  loan_status=Approved,2,0.07463186077643909,0.7193548387096774,1.1562303701261518,0.1037483266398929,0.6221552878179384
+Approved,loan_term=Low & self_employed=Yes  =>  loan_status=Approved,2,0.11178045515394913,0.7182795698924731,1.1545020736087734,0.15562248995983935,0.6221552878179384
+Approved,cibil_score=Medium & education=Not Graduate & self_employed=Yes  =>  loan_status=Approved,3,0.06191432396251673,0.7170542635658915,1.1525326194378074,0.08634538152610442,0.6221552878179384
+Approved,bank_asset_value=High & loan_amount=High & loan_term=Low  =>  loan_status=Approved,3,0.050870147255689425,0.7169811320754718,1.1524150740406185,0.07095046854082998,0.6221552878179384
+Approved,cibil_score=Medium & loan_term=Medium  =>  loan_status=Approved,2,0.07095046854082998,0.7162162162162161,1.1511856127240743,0.09906291834002677,0.6221552878179384
+Approved,loan_term=Low  =>  loan_status=Approved,1,0.22590361445783133,0.7158006362672322,1.1505176445220495,0.3155957161981258,0.6221552878179384
+Approved,loan_term=Low & luxury_assets_value=Medium  =>  loan_status=Approved,2,0.07630522088353414,0.7147335423197493,1.1488024876016196,0.10676037483266398,0.6221552878179384
+Approved,bank_asset_value=Medium & loan_term=Low  =>  loan_status=Approved,2,0.07797858099062918,0.7147239263803681,1.1487870317506939,0.10910307898259705,0.6221552878179384
+Approved,loan_amount=High & loan_term=Low & luxury_assets_value=High  =>  loan_status=Approved,3,0.055890227576974566,0.7136752136752137,1.1471014192907685,0.0783132530120482,0.6221552878179384
+Approved,loan_term=Low & self_employed=No  =>  loan_status=Approved,2,0.1141231593038822,0.7133891213389121,1.1466415785694832,0.15997322623828647,0.6221552878179384
+Approved,education=Not Graduate & loan_term=Low & self_employed=Yes  =>  loan_status=Approved,3,0.05488621151271754,0.7130434782608696,1.146086021002409,0.07697456492637215,0.6221552878179384
+Approved,income_annum=Medium & loan_term=Low  =>  loan_status=Approved,2,0.07396251673360107,0.7129032258064516,1.1458605910218813,0.1037483266398929,0.6221552878179384
+Approved,loan_amount=Medium & loan_term=Low & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.050200803212851405,0.7075471698113208,1.137251717803242,0.07095046854082998,0.6221552878179384
+Approved,income_annum=Medium & loan_term=Low & luxury_assets_value=Medium  =>  loan_status=Approved,3,0.05488621151271754,0.706896551724138,1.136205969097216,0.07764390896921017,0.6221552878179384
+Approved,income_annum=Medium & loan_amount=Medium & loan_term=Low  =>  loan_status=Approved,3,0.05321285140562249,0.7066666666666666,1.1358364712210864,0.07530120481927711,0.6221552878179384
+Approved,education=Not Graduate & loan_term=Low  =>  loan_status=Approved,2,0.10977242302543508,0.7053763440860215,1.1337625154002324,0.15562248995983935,0.6221552878179384
+Approved,education=Not Graduate & loan_term=Low & self_employed=No  =>  loan_status=Approved,3,0.05488621151271754,0.6978723404255318,1.1217012120449108,0.07864792503346721,0.6221552878179384
+Approved,loan_amount=Medium & loan_term=Low  =>  loan_status=Approved,2,0.07597054886211513,0.6941896024464832,1.1157818892469564,0.10943775100401607,0.6221552878179384
+Approved,commercial_assets_value=High & loan_term=Low  =>  loan_status=Approved,2,0.07463186077643909,0.6925465838509317,1.1131410395624444,0.10776439089692101,0.6221552878179384
+Approved,loan_amount=High & luxury_assets_value=Medium  =>  loan_status=Approved,2,0.05488621151271754,0.6890756302521007,1.1075621211367817,0.07965194109772424,0.6221552878179384
+Approved,commercial_assets_value=Low & education=Graduate & income_annum=Low  =>  loan_status=Approved,3,0.07329317269076305,0.6886792452830188,1.1069250053284887,0.10642570281124498,0.6221552878179384
+Approved,commercial_assets_value=High & education=Graduate & loan_amount=High  =>  loan_status=Approved,3,0.06827309236947791,0.6868686868686869,1.1040148662526286,0.09939759036144578,0.6221552878179384
+Approved,commercial_assets_value=High & loan_amount=High & self_employed=No  =>  loan_status=Approved,3,0.06827309236947791,0.6868686868686869,1.1040148662526286,0.09939759036144578,0.6221552878179384
+Approved,bank_asset_value=High & loan_term=Low  =>  loan_status=Approved,2,0.07095046854082998,0.686084142394822,1.102753855554453,0.10341365461847389,0.6221552878179384
+Approved,commercial_assets_value=Low & education=Graduate & loan_amount=Low  =>  loan_status=Approved,3,0.07295850066934405,0.6855345911949686,1.1018705532493633,0.10642570281124498,0.6221552878179384

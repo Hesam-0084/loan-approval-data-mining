@@ -1,0 +1,14 @@
+﻿column,dtype,n_missing,n_unique
+loan_id,int64,0,4269
+no_of_dependents,int64,0,6
+education,str,0,2
+self_employed,str,0,2
+income_annum,int64,0,98
+loan_amount,int64,0,378
+loan_term,int64,0,10
+cibil_score,int64,0,601
+residential_assets_value,int64,0,278
+commercial_assets_value,int64,0,188
+luxury_assets_value,int64,0,379
+bank_asset_value,int64,0,146
+loan_status,str,0,2
